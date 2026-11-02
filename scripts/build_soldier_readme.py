@@ -6,9 +6,10 @@ the style name, a one-line tagline, what the design looks like, search traits,
 and which photos suit it. Everything shared (install, image setup, phrases,
 FAQ, parameters) lives here, so every Soldier explains itself the same way.
 
-Kept from the current README: sample captions, X links on the author's
-samples, and the license section. The advertising block always comes from
-`references/readme-ads/`. No network or model calls.
+Kept from the current README: sample captions and X links on the author's
+samples. The advertising block comes from `references/readme-ads/`, the license
+summary from LICENSE_TEXT, and LICENSE plus COMMERCIAL.md are copied from
+xxd-panel-all. No network or model calls.
 
   python3 scripts/build_soldier_readme.py --root .. --panel 1            # write
   python3 scripts/build_soldier_readme.py --root .. --panel 1 --check    # diff only
@@ -435,6 +436,52 @@ T = {
     },
 }
 
+# The license section, the same in every repository. The terms behind it are
+# LICENSE and COMMERCIAL.md at the root of xxd-panel-all, copied into each Soldier.
+LICENSE_TEXT = {
+    'zh-CN': (
+        '**非商用免费，商用必须单独授权。** 本项目（Skill、原始提示词、脚本和文档）采用 [PolyForm Noncommercial 1.0.0](LICENSE)，源码公开，但不属于 OSI 定义的开源软件。',
+        ['**免费：** 个人学习和兴趣创作；用自己的照片出图，自己留存或发在个人账号上分享（广告、商单、带货除外）；非商用地修改和转发，须附上 LICENSE。',
+         '**个人商用需要授权：** 接单给客户出图、广告和带货内容、小批量周边、付费课程或社群。一般可以谈，以作者的书面确认为准。',
+         '**机构使用必须签协议：** 公司、工作室、MCN、品牌方等的任何商业使用，包括内部使用，以及集成进 App、网站、SaaS 或 API。',
+         '**不授权：** 转卖、改名或打包重新发布 Skill、提示词或样张。',
+         '小小东会员不包含商业授权。样张里的原照片版权归各自拍摄者，只作展示。'],
+        '申请商用：扫码加小小东微信，注明「商用授权」。完整规则和二维码见 [商业授权说明](COMMERCIAL.md)。'),
+    'en': (
+        '**Free for noncommercial use; commercial use needs separate permission.** This project (Skill, original prompts, scripts and documentation) is licensed under [PolyForm Noncommercial 1.0.0](LICENSE). The source is public, but it is not open source as the OSI defines it.',
+        ['**Free:** personal study and hobby work; making images from your own photos to keep or share on your personal accounts (not ads, sponsored posts or product promotion); noncommercial changes and redistribution with the LICENSE included.',
+         '**Commercial use by individuals needs permission:** paid client work, ads and product promotion, small-batch merchandise, paid courses or communities. Usually granted, as the author confirms in writing.',
+         '**Organisations must sign an agreement:** any commercial use by a company, studio, MCN or brand, internal use included, and any integration into an app, website, SaaS or API.',
+         '**Not licensed:** reselling, renaming or repackaging the Skills, prompts or samples.',
+         'The Xiaoxiaodong membership does not include a commercial licence. The original photos in the samples belong to their photographers and are shown for demonstration only.'],
+        'To apply, add Xiaoxiaodong on WeChat and write "commercial licence". Full terms and the QR code: [Commercial licensing](COMMERCIAL.md).'),
+    'ja': (
+        '**非商用は無料、商用には個別の許可が必要です。** 本プロジェクト（Skill、オリジナルプロンプト、スクリプト、ドキュメント）は [PolyForm Noncommercial 1.0.0](LICENSE) で提供しています。ソースは公開していますが、OSI の定義するオープンソースではありません。',
+        ['**無料：** 個人の学習や趣味の制作。自分の写真から画像を作り、手元に残したり個人アカウントで共有したりすること（広告、案件投稿、商品紹介を除く）。LICENSE を添えた非商用の改変と再配布。',
+         '**個人の商用には許可が必要：** 依頼を受けた有償制作、広告や商品紹介のコンテンツ、少量のグッズ販売、有料講座やコミュニティでの利用。通常は相談に応じ、作者の書面での確認を基準とします。',
+         '**組織での利用は契約が必須：** 企業、スタジオ、MCN、ブランドなどによる商用利用すべて。社内利用や、アプリ・ウェブサイト・SaaS・API への組み込みも含みます。',
+         '**許可しないもの：** Skill、プロンプト、サンプルの転売、改名、再パッケージしての公開。',
+         'Xiaoxiaodong の会員には商用ライセンスは含まれません。サンプルの元写真の権利は各撮影者にあり、効果の紹介のためだけに掲載しています。'],
+        '申請は Xiaoxiaodong の WeChat を追加し、「商用ライセンス」とお書きください。詳しい条件と QR コードは [商用ライセンスについて](COMMERCIAL.md)（中国語・英語）にあります。'),
+    'ko': (
+        '**비상업적 이용은 무료이며, 상업적 이용은 별도 허가가 필요합니다.** 이 프로젝트(Skill, 원본 프롬프트, 스크립트, 문서)는 [PolyForm Noncommercial 1.0.0](LICENSE)을 따릅니다. 소스는 공개되어 있지만 OSI가 정의한 오픈 소스는 아닙니다.',
+        ['**무료:** 개인 학습과 취미 창작, 내 사진으로 만든 이미지를 보관하거나 개인 계정에 공유하는 것(광고, 협찬, 상품 홍보 제외), LICENSE를 함께 제공하는 비상업적 수정과 재배포.',
+         '**개인의 상업적 이용은 허가 필요:** 의뢰받은 유료 작업, 광고·상품 홍보 콘텐츠, 소량 굿즈 판매, 유료 강의나 커뮤니티. 대체로 협의할 수 있으며 작성자의 서면 확인을 기준으로 합니다.',
+         '**기관 이용은 계약 필수:** 회사, 스튜디오, MCN, 브랜드 등의 모든 상업적 이용(내부 이용 포함)과 앱, 웹사이트, SaaS, API로의 통합.',
+         '**허가하지 않음:** Skill, 프롬프트, 샘플의 재판매, 이름 변경, 재포장 배포.',
+         'Xiaoxiaodong 멤버십에는 상업 라이선스가 포함되지 않습니다. 샘플의 원본 사진은 각 촬영자에게 권리가 있으며 효과를 보여 주기 위해서만 싣습니다.'],
+        '신청하려면 Xiaoxiaodong의 WeChat을 추가하고 "상업 라이선스"라고 적어 주세요. 전체 조건과 QR 코드는 [상업 라이선스 안내](COMMERCIAL.md)(중국어·영어)에 있습니다.'),
+    'ar': (
+        '**الاستخدام غير التجاري مجاني، والاستخدام التجاري يحتاج إلى إذن مستقل.** يخضع هذا المشروع (الـ Skill والموجّهات الأصلية والسكربتات والتوثيق) لترخيص [PolyForm Noncommercial 1.0.0](LICENSE). الشيفرة المصدرية متاحة للعموم، لكنه ليس مفتوح المصدر بتعريف OSI.',
+        ['**مجاناً:** الدراسة الشخصية والإبداع الهاوي؛ صنع صور من صورك الخاصة للاحتفاظ بها أو مشاركتها على حساباتك الشخصية (باستثناء الإعلانات والمحتوى المموّل والترويج للمنتجات)؛ التعديل وإعادة التوزيع لأغراض غير تجارية مع إرفاق LICENSE.',
+         '**الاستخدام التجاري للأفراد يحتاج إلى إذن:** الأعمال المدفوعة للعملاء، ومحتوى الإعلانات والترويج، والسلع بكميات صغيرة، والدورات أو المجتمعات المدفوعة. يُمنح الإذن عادةً، والمرجع هو تأكيد المؤلف كتابةً.',
+         '**المؤسسات يجب أن توقّع اتفاقية:** أي استخدام تجاري من شركة أو استوديو أو وكالة MCN أو علامة تجارية، بما في ذلك الاستخدام الداخلي، وأي دمج في تطبيق أو موقع أو SaaS أو API.',
+         '**غير مرخّص:** إعادة بيع الـ Skills أو الموجّهات أو العينات، أو إعادة تسميتها أو تغليفها ونشرها.',
+         'عضوية Xiaoxiaodong لا تتضمن ترخيصاً تجارياً. الصور الأصلية في العينات ملك لمصوّريها، وتُعرض للتوضيح فقط.'],
+        'للتقديم، أضف Xiaoxiaodong على WeChat واكتب «ترخيص تجاري». الشروط الكاملة ورمز QR في [الترخيص التجاري](COMMERCIAL.md) (بالصينية والإنجليزية).'),
+}
+TERMS = ('LICENSE', 'COMMERCIAL.md')  # copied from xxd-panel-all into every Soldier
+
 
 def image_size(path: Path) -> tuple[int, int]:
     data = path.read_bytes()
@@ -506,12 +553,10 @@ def anchor(heading: str) -> str:
     return re.sub(r'[^\w\- ]', '', heading.lower()).replace(' ', '-')
 
 
-def license_section(old: str, heading: str) -> str:
-    m = re.search(r'^## ' + re.escape(heading) + r'\s*$', old, re.M)
-    if not m:
-        raise ValueError(f'missing ## {heading}')
-    section = old[m.start():].rstrip()
-    return section.removesuffix('</div>').rstrip() + '\n'  # the Arabic RTL wrapper is added again by render
+def license_section(lang: str) -> str:
+    """The family license summary; the terms themselves are LICENSE and COMMERCIAL.md."""
+    lead, items, apply = LICENSE_TEXT[lang]
+    return f'## {T[lang]["license"]}\n\n{lead}\n\n' + '\n'.join(f'- {x}' for x in items) + f'\n\n{apply}\n'
 
 
 def setup_section(t: dict, probe: str = 'scripts/configured_imagegen.py') -> str:
@@ -580,7 +625,7 @@ def render(directory: Path, lang: str, profile: dict, old: str) -> str:
                '\n'.join(f'- {x}' for x in t['ref_notes']) + '\n')
 
     out.append((ADS / FILES[lang]).read_text().strip() + '\n')
-    out.append(license_section(old, t['license']))
+    out.append(license_section(lang))
     if lang == 'ar':  # right-to-left from the header to the end, ads and license included
         out[0] = out[0].replace('<div align="center">', '<div align="center" dir="rtl">', 1)
         out[1:] = ['<div dir="rtl">\n'] + out[1:] + ['</div>\n']
@@ -661,6 +706,7 @@ def main() -> int:
             targets[path] = render(directory, lang, profile, path.read_text())
         if 'skill_description' in profile and not a.lang:
             targets.update(render_meta(directory, profile))
+            targets.update({directory / name: (HERE.parent / name).read_text() for name in TERMS})
         for path, new in targets.items():
             dest = path.with_name(path.stem + a.out_suffix + path.suffix) if a.out_suffix else path
             if dest.exists() and dest.read_text() == new:

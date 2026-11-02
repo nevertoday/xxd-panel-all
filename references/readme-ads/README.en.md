@@ -5,7 +5,7 @@ XXD is Xiaoxiaodong's abbreviated brand name. This project is created and mainta
 
 ## Xiaoxiaodong multi-platform membership · CNY 699/year
 
-> **Advertising disclosure:** The QR code, membership, and paid-service links below are XXD promotional information. Scanning or purchasing is entirely optional and does not affect access to this open-source project.
+> **Advertising disclosure:** The QR code, membership, and paid-service links below are XXD promotional information. Scanning or purchasing is entirely optional and does not affect access to this project.
 
 One annual membership unlocks three benefits together: **Knowledge Planet + the XXD Member Prompt Library + membership for all General Skills**. They are included in one membership; no separate purchase is required.
 

@@ -16,9 +16,10 @@ class GeneralTests(unittest.TestCase):
             old = (g.ALL / name).read_text()
             new = g.render(lang, entries, old)
             self.assertEqual(g.render(lang, entries, new), new)
-            ads, lic = g.kept_sections(old, lang)
+            ads = g.kept_ads(old, lang)
             self.assertIn(ads, new)
-            self.assertLess(new.index(g.ADS_END), new.index(lic.splitlines()[0]))
+            self.assertLess(new.index(g.ADS_END), new.index('## ' + g.sb.T[lang]['license']))
+            self.assertIn('(COMMERCIAL.md)', new)
             self.assertEqual(new.count('<img src="./assets/roster/'), len(entries) + 3)
 
 

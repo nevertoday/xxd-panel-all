@@ -6,7 +6,8 @@ tagline per language) and shows one left-right sample per Soldier as a thumbnail
 `assets/roster/`. Missing thumbnails are made from the Soldier's first wide sample;
 existing ones are kept unless `--refresh-thumbs`. Install, image setup and the shared
 FAQ answers come from build_soldier_readme.T so the General and Soldiers say the same
-thing. The General's own advertising section and license are kept verbatim.
+thing. The General's own advertising section is kept verbatim; the license summary
+is the family one from build_soldier_readme.LICENSE_TEXT.
 
   python3.14 scripts/build_general_readme.py --root ..          # write
   python3.14 scripts/build_general_readme.py --root .. --check  # report only
@@ -358,16 +359,15 @@ def roster(lang: str, entries: list[tuple[int, Path, dict]]) -> str:
     return '\n\n'.join(blocks)
 
 
-def kept_sections(old: str, lang: str) -> tuple[str, str]:
-    """The General's own advertising section and its license, verbatim."""
-    t = sb.T[lang]
+def kept_ads(old: str, lang: str) -> str:
+    """The General's own advertising section, verbatim."""
     if ADS_START in old:
         ads = old[old.index(ADS_START) + len(ADS_START):old.index(ADS_END)].strip()
     else:  # first run: the section sat between the old roster and the install heading
         a = old.index(ROSTER_END) + len(ROSTER_END)
         b = re.search(r'^## ' + re.escape(LEGACY_AD_END[lang]) + r'\s*$', old[a:], re.M).start() + a
         ads = old[a:b].strip()
-    return ads, sb.license_section(old, t['license'])
+    return ads
 
 
 def render(lang: str, entries: list, old: str) -> str:
@@ -376,7 +376,7 @@ def render(lang: str, entries: list, old: str) -> str:
     c = t['colon']
     links = ' · '.join(f'<strong>{label}</strong>' if code == lang else f'<a href="{file}">{label}</a>'
                        for code, file, label in sb.LANG_LINKS)
-    ads, lic = kept_sections(old, lang)
+    ads = kept_ads(old, lang)
     picks = [e for e in entries if e[0] in (1, 62, 350)] or entries[:3]
     out = [f'<div align="center">\n\n# XXD Panel All｜{g["title"]}\n\n**{g["tagline"].format(n=n)}**\n\n{links}\n\n</div>\n']
     out.append('<table>\n  <tr>\n' + '\n'.join(
@@ -407,7 +407,7 @@ def render(lang: str, entries: list, old: str) -> str:
     out.append(f'## {g["maint"]}\n\n{g["maint_intro"]}\n\n| {mh[0]} | {mh[1]} |\n|---|---|\n' +
                '\n'.join(f'| {a} | {b} |' for a, b in g['maint_rows']) + '\n')
     out.append(f'{ADS_START}\n{ads}\n{ADS_END}\n')
-    out.append(lic)
+    out.append(sb.license_section(lang))
     if lang == 'ar':
         out[0] = out[0].replace('<div align="center">', '<div align="center" dir="rtl">', 1)
         out[1:] = ['<div dir="rtl">\n'] + out[1:] + ['</div>\n']

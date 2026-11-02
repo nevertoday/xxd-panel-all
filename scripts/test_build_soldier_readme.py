@@ -51,7 +51,10 @@ class RenderTests(unittest.TestCase):
             new = b.render(self.d, lang, p, old)
             self.assertIn('<sub>01 · Cat</sub>', new)
             self.assertIn('sample-02.png', new)
-            self.assertTrue(new.rstrip().endswith('</div>') if lang == 'ar' else new.rstrip().endswith('License text.'))
+            self.assertNotIn('License text.', new)  # the family summary replaces whatever was there
+            self.assertIn('(COMMERCIAL.md)', new)
+            if lang == 'ar':
+                self.assertTrue(new.rstrip().endswith('</div>'))
             self.assertEqual(b.render(self.d, lang, p, new), new)
             ads = (b.ADS / name).read_text().strip()
             self.assertIn(ads, new)
