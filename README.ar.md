@@ -2,7 +2,7 @@
 
 # XXD Panel All｜فهرس الأساليب
 
-**مدخل واحد إلى 354 أسلوباً للصور: أرِه الصورة وقل له الغرض، فيختار الأساليب ويقارنها ويعالج الدفعات عنك.**
+**مدخل واحد إلى 364 أسلوباً للصور: أرِه الصورة وقل له الغرض، فيختار الأساليب ويقارنها ويعالج الدفعات عنك.**
 
 <a href="README.md">简体中文</a> · <a href="README.en.md">English</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <strong>العربية</strong>
 
@@ -20,7 +20,7 @@
 
 ## ما هذا
 
-لوحات XXD Panel مهارات ذكاء اصطناعي تعيد رسم الصور ملصقاتٍ ورسوماً وخلفيات، لكل رقم أسلوب مستقل، وعددها حتى الآن 354. و`xxd-panel-all` هو مدخلها الرئيسي، ويعمل مع Claude Code وCodex وغيرهما من الوكلاء الداعمين للمهارات:
+لوحات XXD Panel مهارات ذكاء اصطناعي تعيد رسم الصور ملصقاتٍ ورسوماً وخلفيات، لكل رقم أسلوب مستقل، وعددها حتى الآن 364. و`xxd-panel-all` هو مدخلها الرئيسي، ويعمل مع Claude Code وCodex وغيرهما من الوكلاء الداعمين للمهارات:
 
 - **يختار لك:** أعطه صورة أو موضوعاً فيقترح أسلوباً أو ثلاثة من الأساليب المثبّتة لديك، مع سبب ملاءمة كل منها.
 - **يقارن:** يصنع الصورة نفسها بعدة أساليب لتراها جنباً إلى جنب.
@@ -74,7 +74,7 @@ for n in 001 062 350; do npx skills add https://github.com/nevertoday/xxd-panel-
 
 ## كل الأساليب
 
-المجموع 354. كل صورة نموذج مقارنة جانبية واحد من ذلك الأسلوب (الصورة يساراً والتصميم يميناً). انقر عليها لفتح مستودع الأسلوب ورؤية مزيد من النماذج وطريقة الاستخدام.
+المجموع 364. كل صورة نموذج مقارنة جانبية واحد من ذلك الأسلوب (الصورة يساراً والتصميم يميناً). انقر عليها لفتح مستودع الأسلوب ورؤية مزيد من النماذج وطريقة الاستخدام.
 
 <!-- xxd-soldier-roster:start -->
 
@@ -723,7 +723,7 @@ for n in 001 062 350; do npx skills add https://github.com/nevertoday/xxd-panel-
 </details>
 
 <details>
-<summary><strong>351–354</strong></summary>
+<summary><strong>351–364</strong></summary>
 
 <table>
   <tr>
@@ -733,6 +733,22 @@ for n in 001 062 350; do npx skills add https://github.com/nevertoday/xxd-panel-
   </tr>
   <tr>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-354"><img src="./assets/roster/354.jpg" alt="XXD Panel 354 · خربشة الحبر العريض" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-354"><strong>354</strong> · خربشة الحبر العريض</a><br><sub>يرسم العنصر الرئيسي في صورتك أشكالاً ممتلئة قصيرة بحدود حبر عريضة، تقف على خط أرض أسود عريض واحد.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-355"><img src="./assets/roster/355.jpg" alt="XXD Panel 355 · حروف مضغوطة من الأعلى" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-355"><strong>355</strong> · حروف مضغوطة من الأعلى</a><br><sub>يُصغّر العنصر إلى حبّة على أرض ممتدة، وتُضغط كلمة قصيرة في هذه الأرض كأخاديد كبيرة.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-356"><img src="./assets/roster/356.jpg" alt="XXD Panel 356 · وجه عملاق يختلس النظر" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-356"><strong>356</strong> · وجه عملاق يختلس النظر</a><br><sub>يكبّر عنصر الصورة إلى وجه عملاق يطلّ من خلف الأفق، مع بضعة أشخاص بحجم حبّات الأرز في المقدّمة.</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-357"><img src="./assets/roster/357.jpg" alt="XXD Panel 357 · ضوء واحد في العتمة" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-357"><strong>357</strong> · ضوء واحد في العتمة</a><br><sub>يصغّر العنصر جدًا ويضعه منخفضًا أمام الضوء الناعم الوحيد في حقل يكاد يكون أسود.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-358"><img src="./assets/roster/358.jpg" alt="XXD Panel 358 · أرشيف الطيف" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-358"><strong>358</strong> · أرشيف الطيف</a><br><sub>يحوّل عنصر الصورة إلى ضباب طويل يبرد من ضوء دافئ إلى لون بارد، مع مدار أبيض بالغ الدقّة.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-359"><img src="./assets/roster/359.jpg" alt="XXD Panel 359 · عالم أقلام الشمع" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-359"><strong>359</strong> · عالم أقلام الشمع</a><br><sub>يضع العنصر داخل صورة ظلية كبيرة شاحبة مملوءة بقلم الشمع، ويرسم فيها عالماً صغيراً تختلّ نِسبه.</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-360"><img src="./assets/roster/360.jpg" alt="XXD Panel 360 · بيت المربعات الباستيلية" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-360"><strong>360</strong> · بيت المربعات الباستيلية</a><br><sub>يضع العنصر الأبرز في صورتك داخل مبنى مربّع من مساحات باستيل مسطّحة، مع نباتات تنبت من الجدار.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-361"><img src="./assets/roster/361.jpg" alt="XXD Panel 361 · أيقونة الشرائط المتدرجة" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-361"><strong>361</strong> · أيقونة الشرائط المتدرجة</a><br><sub>يحوّل عنصر الصورة إلى أيقونة مسطّحة تقف أعلى يمين شرائط تتدرج من الدافئ الفاتح إلى البارد الداكن.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-362"><img src="./assets/roster/362.jpg" alt="XXD Panel 362 · عداد الزاوية" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-362"><strong>362</strong> · عداد الزاوية</a><br><sub>يحوّل أوضح عنصر في الصورة إلى شارة بخط رمادي على قرص فاتح يرتفع مائلاً من زاوية سفلية.</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-363"><img src="./assets/roster/363.jpg" alt="XXD Panel 363 · خط الشمع على قصاصة" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-363"><strong>363</strong> · خط الشمع على قصاصة</a><br><sub>يُبقي مكان الصورة، ويستبدل العنصر بقصاصة بيضاء مرسومة بقلم شمع عريض.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-364"><img src="./assets/roster/364.jpg" alt="XXD Panel 364 · عمود النقاط" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-364"><strong>364</strong> · عمود النقاط</a><br><sub>يحوّل العنصر في صورتك إلى نقاط متفاوتة الحجم على شبكة دقيقة، ويثبّتها بعمود ضوء فلوري رفيع.</sub></td>
   </tr>
 </table>
 

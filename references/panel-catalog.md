@@ -358,6 +358,16 @@ Use this index only to search, compare, and route. These summaries are not gener
 | 352 | 黑线小景 | 正面平视黑色细线、不上色、方正略歪的玩具感小景、断续短横线地面、身后一朵大云、中央极小视觉岛与大片留白、下方手写短诗 |
 | 353 | 点描光锥 | 近墨深暗底、细密亮点聚成的巨大三角光锥、下宽上窄越往上越淡、光锥脚下一小块平行刻线剪影、低矮刻线地面、横躺的长刻线、一暗一亮双色、底边古典衬线图号加图注 |
 | 354 | 粗墨涂鸦 | 粗而微抖的黑色墨线圈住平涂色块、圆胖稚拙正面简笔形、横贯画面的粗黑地面线、奶油色空底、哑色加一处亮色点睛、圆胖手写小话 |
+| 355 | 俯拍压出巨字 | 正上方俯拍、单一材质的空地、压出的凹槽巨字、水滴形长拖尾、极小主体和长影子、圆润无衬线的一个词 |
+| 356 | 巨脸偷看 | 地平线后探出的巨脸、柔边平涂色块、米粒大小的前景人、单一色相家族、横向色带满版、粗白无衬线短句 |
+| 357 | 暗室一块光 | 几乎全黑的画面、一块柔边冷光、很小的低位主体、白色十字网格、字距拉开的白字 |
+| 358 | 光谱档案 | 竖长柔焦光雾、由暖沉到冷、极细白色椭圆轨道、十字光芒与细白圆环、光谱读数细线、档案式小号无衬线字 |
+| 359 | 蜡笔小世界 | 淡色蜡笔大剪影、比例错位的小世界、暖白大留白、被画大的两色小物、歪而断开的蜡笔线、细黑手写短诗 |
+| 360 | 粉彩方块房子 | 粉彩平涂色面、几乎撑满的方形楼、极细深色轮廓、墙里长出的植物、浅暖灰底、设计里没有文字 |
+| 361 | 渐变色条图标 | 等高的横向粗色条、从暖亮到冷深、圆润的单色平涂图标、图标里的黑色细线、干净的纯黑底、双语叠放标题 |
+| 362 | 角落仪表盘 | 从下方一角斜斜升起的浅灰圆盘、细灰线与圆点点阵数字、徽章里的灰色线描剪影、上方大片浅冷灰空白、一处信号灯颜色、档案式设备状态短句 |
+| 363 | 白纸线描小人 | 实景空间做底、随手剪的白纸片、粗细跳动的蜡笔线、近黑潦草标注、纯白纸片和薄影、线条不上色 |
+| 364 | 圆点光柱 | 大小不一的圆点主体、铺满的细小圆点网格、荧光暖色细竖光柱、冷浅底与冷色雾晕、展签式小号无衬线字 |
 
 ## Latest repositories
 
@@ -535,6 +545,16 @@ Use this index only to search, compare, and route. These summaries are not gener
 - [Panel 352](https://github.com/nevertoday/xxd-panel-352)
 - [Panel 353](https://github.com/nevertoday/xxd-panel-353)
 - [Panel 354](https://github.com/nevertoday/xxd-panel-354)
+- [Panel 355](https://github.com/nevertoday/xxd-panel-355)
+- [Panel 356](https://github.com/nevertoday/xxd-panel-356)
+- [Panel 357](https://github.com/nevertoday/xxd-panel-357)
+- [Panel 358](https://github.com/nevertoday/xxd-panel-358)
+- [Panel 359](https://github.com/nevertoday/xxd-panel-359)
+- [Panel 360](https://github.com/nevertoday/xxd-panel-360)
+- [Panel 361](https://github.com/nevertoday/xxd-panel-361)
+- [Panel 362](https://github.com/nevertoday/xxd-panel-362)
+- [Panel 363](https://github.com/nevertoday/xxd-panel-363)
+- [Panel 364](https://github.com/nevertoday/xxd-panel-364)
 
 - [Panel 180 · 复古圆章旅行手账志](https://github.com/nevertoday/xxd-panel-180)
 
@@ -613,7 +633,7 @@ Use this index only to search, compare, and route. These summaries are not gener
 - [Panel 157 · 文物墨拓留白志](https://github.com/nevertoday/xxd-panel-157)
 - [Panel 158 · 纸本综合拼贴志](https://github.com/nevertoday/xxd-panel-158)
 
-This catalog contains 354 entries covering numbers 001–354. Panels 159–175 are packaged without generated sample artwork; actual runtime availability still depends on installed Skills.
+This catalog contains 364 entries covering numbers 001–364. Panels 159–175 are packaged without generated sample artwork; actual runtime availability still depends on installed Skills.
 
 ## Matching guidance
 

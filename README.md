@@ -2,7 +2,7 @@
 
 # XXD Panel All｜风格总目录
 
-**354 种照片风格的总入口：给它照片和用途，它帮你挑风格、比风格、批量出图。**
+**364 种照片风格的总入口：给它照片和用途，它帮你挑风格、比风格、批量出图。**
 
 <strong>简体中文</strong> · <a href="README.en.md">English</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.ar.md">العربية</a>
 
@@ -18,7 +18,7 @@
 
 ## 这是什么
 
-XXD Panel 是一组把照片重新画成海报、插画和壁纸的 AI Skill，一个编号一种风格，目前有 354 个，各自独立。`xxd-panel-all` 是它们的总入口，适合 Claude Code、Codex 等支持 Skills 的 Agent：
+XXD Panel 是一组把照片重新画成海报、插画和壁纸的 AI Skill，一个编号一种风格，目前有 364 个，各自独立。`xxd-panel-all` 是它们的总入口，适合 Claude Code、Codex 等支持 Skills 的 Agent：
 
 - **帮你选：** 给一张照片或一个主题，它从你装好的风格里推荐一个或三个，并说明为什么适合这张图。
 - **帮你比：** 同一张照片用几种风格各出一张，放在一起看。
@@ -72,7 +72,7 @@ for n in 001 062 350; do npx skills add https://github.com/nevertoday/xxd-panel-
 
 ## 全部风格
 
-共 354 个。每张图是该风格的一张左右对照样张（左原照片，右设计），点图进入它的仓库，那里有更多样张和用法。
+共 364 个。每张图是该风格的一张左右对照样张（左原照片，右设计），点图进入它的仓库，那里有更多样张和用法。
 
 <!-- xxd-soldier-roster:start -->
 
@@ -721,7 +721,7 @@ for n in 001 062 350; do npx skills add https://github.com/nevertoday/xxd-panel-
 </details>
 
 <details>
-<summary><strong>351–354</strong></summary>
+<summary><strong>351–364</strong></summary>
 
 <table>
   <tr>
@@ -731,6 +731,22 @@ for n in 001 062 350; do npx skills add https://github.com/nevertoday/xxd-panel-
   </tr>
   <tr>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-354"><img src="./assets/roster/354.jpg" alt="XXD Panel 354 · 粗墨涂鸦" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-354"><strong>354</strong> · 粗墨涂鸦</a><br><sub>把照片主体画成粗墨线圈住的圆胖简笔形，站在一条粗黑地面线上。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-355"><img src="./assets/roster/355.jpg" alt="XXD Panel 355 · 俯拍压出巨字" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-355"><strong>355</strong> · 俯拍压出巨字</a><br><sub>从正上方看下去，主体小得像一粒，短词压成横贯地面的凹槽大字。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-356"><img src="./assets/roster/356.jpg" alt="XXD Panel 356 · 巨脸偷看" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-356"><strong>356</strong> · 巨脸偷看</a><br><sub>把照片主体放大成地平线后探出的巨脸，前景只留几个米粒小人。</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-357"><img src="./assets/roster/357.jpg" alt="XXD Panel 357 · 暗室一块光" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-357"><strong>357</strong> · 暗室一块光</a><br><sub>把照片主体缩得很小，低低地放在暗室里唯一一块冷光前面。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-358"><img src="./assets/roster/358.jpg" alt="XXD Panel 358 · 光谱档案" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-358"><strong>358</strong> · 光谱档案</a><br><sub>把照片主体收成一团由暖沉到冷的光雾，斜套一条极细白轨道。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-359"><img src="./assets/roster/359.jpg" alt="XXD Panel 359 · 蜡笔小世界" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-359"><strong>359</strong> · 蜡笔小世界</a><br><sub>把照片主体收进淡色蜡笔大剪影，里面画一个比例全乱的小世界。</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-360"><img src="./assets/roster/360.jpg" alt="XXD Panel 360 · 粉彩方块房子" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-360"><strong>360</strong> · 粉彩方块房子</a><br><sub>把照片主体嵌进粉彩色面拼成的方楼，植物从墙里长出来。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-361"><img src="./assets/roster/361.jpg" alt="XXD Panel 361 · 渐变色条图标" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-361"><strong>361</strong> · 渐变色条图标</a><br><sub>把照片主体收成平涂小图标，立在从暖亮到冷深的一叠横色条上。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-362"><img src="./assets/roster/362.jpg" alt="XXD Panel 362 · 角落仪表盘" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-362"><strong>362</strong> · 角落仪表盘</a><br><sub>把照片里最能认出的主体收成灰色线描徽章，放在从下方一角斜斜升起的浅灰圆盘上。</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-363"><img src="./assets/roster/363.jpg" alt="XXD Panel 363 · 白纸线描小人" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-363"><strong>363</strong> · 白纸线描小人</a><br><sub>照片里的空间留着，主体换成白纸剪片，用粗蜡笔线描出来。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-364"><img src="./assets/roster/364.jpg" alt="XXD Panel 364 · 圆点光柱" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-364"><strong>364</strong> · 圆点光柱</a><br><sub>把照片主体收成大小不一的圆点，用一道细荧光光柱钉在点阵上。</sub></td>
   </tr>
 </table>
 

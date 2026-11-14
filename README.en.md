@@ -2,7 +2,7 @@
 
 # XXD Panel All｜Style Catalog
 
-**One entry point for 354 photo styles: show it a photo and what it is for, and it picks, compares and batches styles for you.**
+**One entry point for 364 photo styles: show it a photo and what it is for, and it picks, compares and batches styles for you.**
 
 <a href="README.md">简体中文</a> · <strong>English</strong> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.ar.md">العربية</a>
 
@@ -18,7 +18,7 @@
 
 ## What it is
 
-XXD Panels are AI Skills that redraw photos as posters, illustrations and wallpapers, one style per number — 354 so far, each independent. `xxd-panel-all` is their front door, for Claude Code, Codex and other agents that support Skills:
+XXD Panels are AI Skills that redraw photos as posters, illustrations and wallpapers, one style per number — 364 so far, each independent. `xxd-panel-all` is their front door, for Claude Code, Codex and other agents that support Skills:
 
 - **Picks for you:** Give it a photo or a theme and it recommends one or three of your installed styles, with the reason each fits.
 - **Compares:** Makes the same photo in several styles so you can see them side by side.
@@ -72,7 +72,7 @@ No parameters to memorise. Say what you want:
 
 ## All styles
 
-354 in total. Each image is one left–right sample of that style (photo left, design right). Click it to open the style's repository for more samples and usage.
+364 in total. Each image is one left–right sample of that style (photo left, design right). Click it to open the style's repository for more samples and usage.
 
 <!-- xxd-soldier-roster:start -->
 
@@ -721,7 +721,7 @@ No parameters to memorise. Say what you want:
 </details>
 
 <details>
-<summary><strong>351–354</strong></summary>
+<summary><strong>351–364</strong></summary>
 
 <table>
   <tr>
@@ -731,6 +731,22 @@ No parameters to memorise. Say what you want:
   </tr>
   <tr>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-354"><img src="./assets/roster/354.jpg" alt="XXD Panel 354 · Chunky Ink Doodle" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-354"><strong>354</strong> · Chunky Ink Doodle</a><br><sub>Draws the subject of your photo as stubby shapes in thick ink outlines, standing on one bold ground line.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-355"><img src="./assets/roster/355.jpg" alt="XXD Panel 355 · Aerial Pressed Word" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-355"><strong>355</strong> · Aerial Pressed Word</a><br><sub>Shrinks the subject to a speck on endless ground, under one short word pressed in as giant grooves.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-356"><img src="./assets/roster/356.jpg" alt="XXD Panel 356 · Giant Face Peek" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-356"><strong>356</strong> · Giant Face Peek</a><br><sub>Enlarges the subject into a giant face peeking over the horizon, with a few rice-grain people below.</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-357"><img src="./assets/roster/357.jpg" alt="XXD Panel 357 · One Light in the Darkroom" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-357"><strong>357</strong> · One Light in the Darkroom</a><br><sub>Shrinks the subject very small and sets it low in front of the only soft light in a near-black field.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-358"><img src="./assets/roster/358.jpg" alt="XXD Panel 358 · Spectral Archive" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-358"><strong>358</strong> · Spectral Archive</a><br><sub>Turns a photo&#x27;s subject into one tall haze cooling from warm light into cold, with a hairline white orbit.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-359"><img src="./assets/roster/359.jpg" alt="XXD Panel 359 · Crayon Little World" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-359"><strong>359</strong> · Crayon Little World</a><br><sub>Places the subject in a large pale crayon silhouette and draws a clumsy little world with the scale all wrong.</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-360"><img src="./assets/roster/360.jpg" alt="XXD Panel 360 · Pastel Block House" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-360"><strong>360</strong> · Pastel Block House</a><br><sub>Sets your photo&#x27;s subject inside a square building of flat pastel patches, with plants growing from the wall.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-361"><img src="./assets/roster/361.jpg" alt="XXD Panel 361 · Gradient Stripe Icon" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-361"><strong>361</strong> · Gradient Stripe Icon</a><br><sub>Turns your photo&#x27;s subject into one flat icon above bars that run from warm and bright to cool and dark.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-362"><img src="./assets/roster/362.jpg" alt="XXD Panel 362 · Corner Industrial Dial" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-362"><strong>362</strong> · Corner Industrial Dial</a><br><sub>Turns the subject of a photo into a grey line badge on a pale dial rising from one lower corner.</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-363"><img src="./assets/roster/363.jpg" alt="XXD Panel 363 · Paper Cut-out Sketch" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-363"><strong>363</strong> · Paper Cut-out Sketch</a><br><sub>Keeps the room in your photo and swaps the subject for a white paper cut-out drawn in thick crayon.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-364"><img src="./assets/roster/364.jpg" alt="XXD Panel 364 · Dot-Matrix Beam" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-364"><strong>364</strong> · Dot-Matrix Beam</a><br><sub>Rebuilds the subject of your photo as mixed-size dots on a fine grid, pinned by one thin fluorescent beam.</sub></td>
   </tr>
 </table>
 
