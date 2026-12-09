@@ -368,6 +368,22 @@ Use this index only to search, compare, and route. These summaries are not gener
 | 362 | 角落仪表盘 | 从下方一角斜斜升起的浅灰圆盘、细灰线与圆点点阵数字、徽章里的灰色线描剪影、上方大片浅冷灰空白、一处信号灯颜色、档案式设备状态短句 |
 | 363 | 白纸线描小人 | 实景空间做底、随手剪的白纸片、粗细跳动的蜡笔线、近黑潦草标注、纯白纸片和薄影、线条不上色 |
 | 364 | 圆点光柱 | 大小不一的圆点主体、铺满的细小圆点网格、荧光暖色细竖光柱、冷浅底与冷色雾晕、展签式小号无衬线字 |
+| 365 | 铅笔框诗页 | 暖白底框中框铅笔长线、框角交叉出头线与小箭头、高调低饱和暖柔影像、风车式环绕诗页小字、无彩手写标题与陪衬英文 |
+| 366 | 竖列点彩 | 竖向重复的大形阵列、硬边平涂与点彩积色、冷色主调与暖色竖线、微小剪影与无框消融下缘、中轴对称的竖纹大字与展签注 |
+| 367 | 出框细线诗页 | 冷调降饱和特写方框、穿框出血的一笔细线、提纯单一点缀色与衬字色块、左下竖排标题与右下两行短诗、暖白整片留白无装饰 |
+| 368 | 文字光锥 | 暖调近黑暗场、喷枪雾化锥形光、逐行加宽三角字阵、底部缩微剪影、高纯度低明单色、方括号导航微字 |
+| 369 | 偏移描边抠像 | 真实质感摄影抠像、夸张动作与异质道具、干擦粗笔偏移描边、高明度浅淡有色底场、粗圆实心刊头大字 |
+| 370 | 厚涂双色域 | 上下两段羽化色域、刮刀厚涂与梳状干擦、起伏平行流线、鲜亮温热的邻近色、中轴反白月历式排字 |
+| 371 | 抠图单线小人 | 实拍抠图与洁净冷白底、指尖大黑色单线白描小人、巨物与小人的尺度错位互动、有彩主体配无彩底线对比、同支笔两行手写字与手绘箭头 |
+| 372 | 颤笔地平线 | 颤笔单线稚拙小形、起伏颤线水平二分、高明度暖调粉彩与干擦、墨线为唯一重色与大留白、同笔手写小标题与两行短诗 |
+| 373 | 彩底反白剪影 | 饱和单色整片色场、无描边反白剪影、细单线与干擦笔触、之字形错位物件、细笔手写标题与短诗 |
+| 374 | 星爆抠图 | 精准摄影抠图特写、暖奶油底平贴无投影、锯齿星爆与渐小圆点、互补色与荧光撞色、斜压马克笔字与票根日期 |
+| 375 | 白边贴纸批注 | 实拍抠像与贴身场景、模切白边与抖动马克笔线、暖白无彩底与强对比墨线、中轴对称与四周引线标注、第一人称心声马克笔大字 |
+| 376 | 原色剪纸大字 | 暖奶油底单色大剪影、红黄蓝绿手剪粗胖字、图文穿插互为图底、硬边平涂与水粉干擦、斜排手写短语与感叹标题 |
+| 377 | 色带半身涂鸦 | 底边满宽饱和色带、只露上半截的稚拙群像、颤抖单线与错位彩铅、暖奶油色大片留白、小面积原色跳色、设计里没有文字 |
+| 378 | 涂鸦穿大字 | 颤动单线简笔涂鸦、线稿穿插圆胖大字、随图而变的鲜亮专色、字行与涂鸦交替网格、马克笔手写口语对白 |
+| 379 | 干刷色块线描 | 等粗黑色单线描、干刷飞白单色色块、线色分离托底不填形、暖白底高纯单主色、跨色块手写粗大字、底部两行小字对白 |
+| 380 | 条纹蜡笔手账 | 冷灰白底与细横条纹色块、蜡笔颤线与局部实心涂黑、大形出框与对角小物配重、高调粉彩弱对比统调、阶梯错位三短行蜡笔手记 |
 
 ## Latest repositories
 
@@ -555,6 +571,22 @@ Use this index only to search, compare, and route. These summaries are not gener
 - [Panel 362](https://github.com/nevertoday/xxd-panel-362)
 - [Panel 363](https://github.com/nevertoday/xxd-panel-363)
 - [Panel 364](https://github.com/nevertoday/xxd-panel-364)
+- [Panel 365](https://github.com/nevertoday/xxd-panel-365)
+- [Panel 366](https://github.com/nevertoday/xxd-panel-366)
+- [Panel 367](https://github.com/nevertoday/xxd-panel-367)
+- [Panel 368](https://github.com/nevertoday/xxd-panel-368)
+- [Panel 369](https://github.com/nevertoday/xxd-panel-369)
+- [Panel 370](https://github.com/nevertoday/xxd-panel-370)
+- [Panel 371](https://github.com/nevertoday/xxd-panel-371)
+- [Panel 372](https://github.com/nevertoday/xxd-panel-372)
+- [Panel 373](https://github.com/nevertoday/xxd-panel-373)
+- [Panel 374](https://github.com/nevertoday/xxd-panel-374)
+- [Panel 375](https://github.com/nevertoday/xxd-panel-375)
+- [Panel 376](https://github.com/nevertoday/xxd-panel-376)
+- [Panel 377](https://github.com/nevertoday/xxd-panel-377)
+- [Panel 378](https://github.com/nevertoday/xxd-panel-378)
+- [Panel 379](https://github.com/nevertoday/xxd-panel-379)
+- [Panel 380](https://github.com/nevertoday/xxd-panel-380)
 
 - [Panel 180 · 复古圆章旅行手账志](https://github.com/nevertoday/xxd-panel-180)
 
@@ -633,7 +665,7 @@ Use this index only to search, compare, and route. These summaries are not gener
 - [Panel 157 · 文物墨拓留白志](https://github.com/nevertoday/xxd-panel-157)
 - [Panel 158 · 纸本综合拼贴志](https://github.com/nevertoday/xxd-panel-158)
 
-This catalog contains 364 entries covering numbers 001–364. Panels 159–175 are packaged without generated sample artwork; actual runtime availability still depends on installed Skills.
+This catalog contains 380 entries covering numbers 001–380. Panels 159–175 are packaged without generated sample artwork; actual runtime availability still depends on installed Skills.
 
 ## Matching guidance
 

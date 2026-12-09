@@ -2,7 +2,7 @@
 
 # XXD Panel All｜فهرس الأساليب
 
-**مدخل واحد إلى 364 أسلوباً للصور: أرِه الصورة وقل له الغرض، فيختار الأساليب ويقارنها ويعالج الدفعات عنك.**
+**مدخل واحد إلى 380 أسلوباً للصور: أرِه الصورة وقل له الغرض، فيختار الأساليب ويقارنها ويعالج الدفعات عنك.**
 
 <a href="README.md">简体中文</a> · <a href="README.en.md">English</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <strong>العربية</strong>
 
@@ -20,7 +20,7 @@
 
 ## ما هذا
 
-لوحات XXD Panel مهارات ذكاء اصطناعي تعيد رسم الصور ملصقاتٍ ورسوماً وخلفيات، لكل رقم أسلوب مستقل، وعددها حتى الآن 364. و`xxd-panel-all` هو مدخلها الرئيسي، ويعمل مع Claude Code وCodex وغيرهما من الوكلاء الداعمين للمهارات:
+لوحات XXD Panel مهارات ذكاء اصطناعي تعيد رسم الصور ملصقاتٍ ورسوماً وخلفيات، لكل رقم أسلوب مستقل، وعددها حتى الآن 380. و`xxd-panel-all` هو مدخلها الرئيسي، ويعمل مع Claude Code وCodex وغيرهما من الوكلاء الداعمين للمهارات:
 
 - **يختار لك:** أعطه صورة أو موضوعاً فيقترح أسلوباً أو ثلاثة من الأساليب المثبّتة لديك، مع سبب ملاءمة كل منها.
 - **يقارن:** يصنع الصورة نفسها بعدة أساليب لتراها جنباً إلى جنب.
@@ -74,7 +74,7 @@ for n in 001 062 350; do npx skills add https://github.com/nevertoday/xxd-panel-
 
 ## كل الأساليب
 
-المجموع 364. كل صورة نموذج مقارنة جانبية واحد من ذلك الأسلوب (الصورة يساراً والتصميم يميناً). انقر عليها لفتح مستودع الأسلوب ورؤية مزيد من النماذج وطريقة الاستخدام.
+المجموع 380. كل صورة نموذج مقارنة جانبية واحد من ذلك الأسلوب (الصورة يساراً والتصميم يميناً). انقر عليها لفتح مستودع الأسلوب ورؤية مزيد من النماذج وطريقة الاستخدام.
 
 <!-- xxd-soldier-roster:start -->
 
@@ -723,7 +723,7 @@ for n in 001 062 350; do npx skills add https://github.com/nevertoday/xxd-panel-
 </details>
 
 <details>
-<summary><strong>351–364</strong></summary>
+<summary><strong>351–380</strong></summary>
 
 <table>
   <tr>
@@ -749,6 +749,32 @@ for n in 001 062 350; do npx skills add https://github.com/nevertoday/xxd-panel-
   <tr>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-363"><img src="./assets/roster/363.jpg" alt="XXD Panel 363 · خط الشمع على قصاصة" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-363"><strong>363</strong> · خط الشمع على قصاصة</a><br><sub>يُبقي مكان الصورة، ويستبدل العنصر بقصاصة بيضاء مرسومة بقلم شمع عريض.</sub></td>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-364"><img src="./assets/roster/364.jpg" alt="XXD Panel 364 · عمود النقاط" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-364"><strong>364</strong> · عمود النقاط</a><br><sub>يحوّل العنصر في صورتك إلى نقاط متفاوتة الحجم على شبكة دقيقة، ويثبّتها بعمود ضوء فلوري رفيع.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-365"><img src="./assets/roster/365.jpg" alt="XXD Panel 365 · صفحة شعر بإطار الرصاص" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-365"><strong>365</strong> · صفحة شعر بإطار الرصاص</a><br><sub>يقصّ صورتك في إطار طولي على صفحة بيضاء دافئة بخطوط رصاص متجاوزة للزوايا وتعليقات بخط اليد.</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-366"><img src="./assets/roster/366.jpg" alt="XXD Panel 366 · صفوف التنقيط الرأسية" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-366"><strong>366</strong> · صفوف التنقيط الرأسية</a><br><sub>يحوّل صورتك إلى صفوف رأسية من أشكال منقّطة باردة ومشرقة مع خطوط رأسية دافئة وعنوان مخطّط متماثل.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-367"><img src="./assets/roster/367.jpg" alt="XXD Panel 367 · قصيدة الخط العابر للإطار" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-367"><strong>367</strong> · قصيدة الخط العابر للإطار</a><br><sub>يقصّ صورتك في إطار قريب بارد اللون يخرج منه خط رفيع إلى الحافة، مع عنوان عمودي وقصيدة قصيرة.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-368"><img src="./assets/roster/368.jpg" alt="XXD Panel 368 · مخروط الكلمات المضيء" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-368"><strong>368</strong> · مخروط الكلمات المضيء</a><br><sub>يضغط عنصر صورتك إلى ظلّ دقيق أسفل أرضية داكنة، ويبني فوقه مخروط ضوء دافئاً من سطور تتّسع صفّاً بعد صف.</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-369"><img src="./assets/roster/369.jpg" alt="XXD Panel 369 · قصاصة صورة بحدّ مزاح" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-369"><strong>369</strong> · قصاصة صورة بحدّ مزاح</a><br><sub>يقصّ عنصر صورتك بملمسه الحقيقي ويبالغ في حركته مع قطعة طريفة، ويرفعه بخط فرشاة جافّة مزاح فوق أرضية فاتحة.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-370"><img src="./assets/roster/370.jpg" alt="XXD Panel 370 · حقلا لون بطلاء كثيف" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-370"><strong>370</strong> · حقلا لون بطلاء كثيف</a><br><sub>يستخلص لوني الصورة الرئيسيين واتجاه فضائها في حقلين لونيين متدرجي الحافة بطلاء كثيف وضربات مشطية جافة.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-371"><img src="./assets/roster/371.jpg" alt="XXD Panel 371 · صورة مقصوصة وطاقم خطي صغير" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-371"><strong>371</strong> · صورة مقصوصة وطاقم خطي صغير</a><br><sub>يقصّ العنصر الرئيس على أرضية بيضاء باردة، ويحيط حوافه بأشخاص خطيين صغار يتسلقونه ويعتنون به.</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-372"><img src="./assets/roster/372.jpg" alt="XXD Panel 372 · أفق الخط المرتعش" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-372"><strong>372</strong> · أفق الخط المرتعش</a><br><sub>يحوّل عنصر صورتك إلى أشكال صغيرة ساذجة على خط أفق مرتعش بألوان باستيل دافئة.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-373"><img src="./assets/roster/373.jpg" alt="XXD Panel 373 · ظلال بيضاء على حقل لوني" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-373"><strong>373</strong> · ظلال بيضاء على حقل لوني</a><br><sub>يحوّل أغراض صورتك البارزة إلى ظلال بيضاء بلا خط خارجي متناثرة بأحجام متباينة على حقل لوني مشبع.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-374"><img src="./assets/roster/374.jpg" alt="XXD Panel 374 · قصاصة النجمة المسنّنة" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-374"><strong>374</strong> · قصاصة النجمة المسنّنة</a><br><sub>يقصّ العنصر الرئيس في صورتك ويكبّره مسطّحاً على أرضية كريمية دافئة وسط نجوم مسنّنة ونقاط متدرّجة وخطّ ماركر مائل.</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-375"><img src="./assets/roster/375.jpg" alt="XXD Panel 375 · ملصق مقصوص بتعليقات" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-375"><strong>375</strong> · ملصق مقصوص بتعليقات</a><br><sub>يقصّ العنصر ومحيطه القريب كملصق بإطار أبيض فوق أرضية بيضاء دافئة، مع عنوان وتعليقات مرحة بقلم تخطيط.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-376"><img src="./assets/roster/376.jpg" alt="XXD Panel 376 · حروف مقصوصة بالألوان الأساسية" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-376"><strong>376</strong> · حروف مقصوصة بالألوان الأساسية</a><br><sub>يحوّل العنصر في صورتك إلى ظلّ مقصوص فاقع يتداخل مع حروف يدوية متراقصة بالألوان الأساسية.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-377"><img src="./assets/roster/377.jpg" alt="XXD Panel 377 · رسوم شريط اللون النصفية" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-377"><strong>377</strong> · رسوم شريط اللون النصفية</a><br><sub>يحوّل الأشخاص والأشياء في صورتك إلى صفّ من الشخصيات العفوية المرحة تطلّ بنصفها العلوي فوق شريط لوني ساطع في الأسفل.</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-378"><img src="./assets/roster/378.jpg" alt="XXD Panel 378 · حروف ضخمة ورسوم متداخلة" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-378"><strong>378</strong> · حروف ضخمة ورسوم متداخلة</a><br><sub>يحوّل فعل صورتك إلى عبارة حوارية بحروف ضخمة ممتلئة بلون مميز تتداخل حولها رسوم خطية مرحة.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-379"><img src="./assets/roster/379.jpg" alt="XXD Panel 379 · رسم خطي فوق مسحة جافة" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-379"><strong>379</strong> · رسم خطي فوق مسحة جافة</a><br><sub>يرسم العنصر الرئيسي بخط أسود متساوي السماكة فوق مسحة لون جافة، مع عنوان عريض بخط اليد وحوار من سطرين.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-380"><img src="./assets/roster/380.jpg" alt="XXD Panel 380 · مفكرة مخططة بأقلام الشمع" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-380"><strong>380</strong> · مفكرة مخططة بأقلام الشمع</a><br><sub>يحوّل العنصر الرئيس وغرضاً واحداً من صورتك إلى رسوم شمعية تخرج عن إطار مستطيل خطوط باستيل ناعمة.</sub></td>
   </tr>
 </table>
 
