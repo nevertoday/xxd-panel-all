@@ -2,7 +2,7 @@
 
 # XXD Panel All｜スタイル総合カタログ
 
-**380 種類の写真スタイルの総合入口。写真と用途を伝えれば、スタイル選び、比較、一括生成を手伝います。**
+**402 種類の写真スタイルの総合入口。写真と用途を伝えれば、スタイル選び、比較、一括生成を手伝います。**
 
 <a href="README.md">简体中文</a> · <a href="README.en.md">English</a> · <strong>日本語</strong> · <a href="README.ko.md">한국어</a> · <a href="README.ar.md">العربية</a>
 
@@ -18,7 +18,7 @@
 
 ## これは何か
 
-XXD Panel は、写真をポスター、イラスト、壁紙に描き直す AI Skill のシリーズで、番号ごとに 1 つのスタイルがあり、現在 380 個、それぞれ独立しています。`xxd-panel-all` はその総合入口で、Claude Code や Codex など Skills 対応のエージェントで使えます：
+XXD Panel は、写真をポスター、イラスト、壁紙に描き直す AI Skill のシリーズで、番号ごとに 1 つのスタイルがあり、現在 402 個、それぞれ独立しています。`xxd-panel-all` はその総合入口で、Claude Code や Codex など Skills 対応のエージェントで使えます：
 
 - **選ぶ：** 写真やテーマを渡すと、インストール済みのスタイルから 1 つか 3 つを、その写真に合う理由とともに勧めます。
 - **比べる：** 同じ写真を複数のスタイルで 1 枚ずつ作り、並べて見比べられます。
@@ -72,7 +72,7 @@ for n in 001 062 350; do npx skills add https://github.com/nevertoday/xxd-panel-
 
 ## 全スタイル
 
-全 380 個。各画像はそのスタイルの左右比較サンプル 1 枚です（左が写真、右がデザイン）。クリックするとリポジトリが開き、ほかのサンプルや使い方を見られます。
+全 402 個。各画像はそのスタイルの左右比較サンプル 1 枚です（左が写真、右がデザイン）。クリックするとリポジトリが開き、ほかのサンプルや使い方を見られます。
 
 <!-- xxd-soldier-roster:start -->
 
@@ -721,7 +721,7 @@ for n in 001 062 350; do npx skills add https://github.com/nevertoday/xxd-panel-
 </details>
 
 <details>
-<summary><strong>351–380</strong></summary>
+<summary><strong>351–400</strong></summary>
 
 <table>
   <tr>
@@ -773,6 +773,52 @@ for n in 001 062 350; do npx skills add https://github.com/nevertoday/xxd-panel-
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-378"><img src="./assets/roster/378.jpg" alt="XXD Panel 378 · 大文字に絡む落書き" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-378"><strong>378</strong> · 大文字に絡む落書き</a><br><sub>写真の動きを丸太い特色の話し言葉にし、揺れる線の落書きを字の前後へ絡ませて描きます。</sub></td>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-379"><img src="./assets/roster/379.jpg" alt="XXD Panel 379 · かすれ色面の線画" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-379"><strong>379</strong> · かすれ色面の線画</a><br><sub>写真の主役を均等な黒線で描き、かすれ縁の鮮やかな色面に浮かべて手書きの大字と対話を添えます。</sub></td>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-380"><img src="./assets/roster/380.jpg" alt="XXD Panel 380 · 横縞クレヨン手帳" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-380"><strong>380</strong> · 横縞クレヨン手帳</a><br><sub>写真の主体と小物をクレヨン画にまとめ、淡い横縞の矩形からはみ出す手帳風に仕立てます。</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-381"><img src="./assets/roster/381.jpg" alt="XXD Panel 381 · 手ぶれ線の四コマ" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-381"><strong>381</strong> · 手ぶれ線の四コマ</a><br><sub>上に写真を残し、下に震える黒線で日常の四コマを描きます。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-382"><img src="./assets/roster/382.jpg" alt="XXD Panel 382 · 三コマ風刺譚" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-382"><strong>382</strong> · 三コマ風刺譚</a><br><sub>写真を上に残し、主体と動きを下の三コマ漫画に描き直します。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-383"><img src="./assets/roster/383.jpg" alt="XXD Panel 383 · ペン線リレー" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-383"><strong>383</strong> · ペン線リレー</a><br><sub>写真の主役と動きを、白黒の線描キャラクターがつなぐ小さな芝居にします。</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-384"><img src="./assets/roster/384.jpg" alt="XXD Panel 384 · 横縞のぞき窓" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-384"><strong>384</strong> · 横縞のぞき窓</a><br><sub>上半分は写真のまま、下半分は単色の横縞の隙間から主体をのぞかせます。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-385"><img src="./assets/roster/385.jpg" alt="XXD Panel 385 · ゆる線の会話漫画" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-385"><strong>385</strong> · ゆる線の会話漫画</a><br><sub>写真の主役を、波打つ地平線に並ぶ簡単なキャラクターに描き替えます。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-386"><img src="./assets/roster/386.jpg" alt="XXD Panel 386 · 白抜き九コマ" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-386"><strong>386</strong> · 白抜き九コマ</a><br><sub>写真の主役を白黒の白抜きキャラクターにし、九つのコマで少しずつ変化させます。</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-387"><img src="./assets/roster/387.jpg" alt="XXD Panel 387 · 行進らくがき" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-387"><strong>387</strong> · 行進らくがき</a><br><sub>写真の主役を、横向きに行進する素朴な小さなキャラクターに描き替えます。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-388"><img src="./assets/roster/388.jpg" alt="XXD Panel 388 · 窓枠の民芸紋章" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-388"><strong>388</strong> · 窓枠の民芸紋章</a><br><sub>写真の空間と主役を、温もりのある民芸風の紋章にまとめます。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-389"><img src="./assets/roster/389.jpg" alt="XXD Panel 389 · 心の声の落書き枠" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-389"><strong>389</strong> · 心の声の落書き枠</a><br><sub>写真の一場面を、大きな心の声と小さな人物の返事で漫画にします。</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-390"><img src="./assets/roster/390.jpg" alt="XXD Panel 390 · クレヨンの不機嫌絵" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-390"><strong>390</strong> · クレヨンの不機嫌絵</a><br><sub>写真を上に残し、主体と小道具を不機嫌な落書きにします。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-391"><img src="./assets/roster/391.jpg" alt="XXD Panel 391 · 三つの描き分けアイコン" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-391"><strong>391</strong> · 三つの描き分けアイコン</a><br><sub>写真の主体を、描き方の異なる三つの単色アイコンにまとめます。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-392"><img src="./assets/roster/392.jpg" alt="XXD Panel 392 · テープ留めコラージュ" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-392"><strong>392</strong> · テープ留めコラージュ</a><br><sub>写真の主体を切り抜き、斜めの銀灰色テープで壁に留めます。</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-393"><img src="./assets/roster/393.jpg" alt="XXD Panel 393 · 奥行き時計画面" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-393"><strong>393</strong> · 奥行き時計画面</a><br><sub>写真の主体を横に広げ、白地の大きな淡色時刻に重ねます。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-394"><img src="./assets/roster/394.jpg" alt="XXD Panel 394 · 寝そべり手描きドゥードゥル" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-394"><strong>394</strong> · 寝そべり手描きドゥードゥル</a><br><sub>写真の主体を、くつろいで寝そべる落書きにし、小さな手書きのひと言を添えます。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-395"><img src="./assets/roster/395.jpg" alt="XXD Panel 395 · 墨だまり三つ子" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-395"><strong>395</strong> · 墨だまり三つ子</a><br><sub>写真の主役を、黒い太ペンで描く三つのむすっとしたミニキャラにします。</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-396"><img src="./assets/roster/396.jpg" alt="XXD Panel 396 · クレヨン日記" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-396"><strong>396</strong> · クレヨン日記</a><br><sub>上には写真を残し、下には主役を幼いクレヨン日記の絵として描きます。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-397"><img src="./assets/roster/397.jpg" alt="XXD Panel 397 · 白影の別れ" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-397"><strong>397</strong> · 白影の別れ</a><br><sub>写真を冷たい灰色の映画スチルにし、ひとつの主体を光る白い不在として浮かび上がらせます。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-398"><img src="./assets/roster/398.jpg" alt="XXD Panel 398 · ゆるいクレヨン劇" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-398"><strong>398</strong> · ゆるいクレヨン劇</a><br><sub>写真を上に残し、下には主体をクレヨンの小さな劇として描きます。</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-399"><img src="./assets/roster/399.jpg" alt="XXD Panel 399 · ゆれる墨線絵本" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-399"><strong>399</strong> · ゆれる墨線絵本</a><br><sub>上には写真を残し、下には揺れる墨線と一色の差し色で描き直します。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-400"><img src="./assets/roster/400.jpg" alt="XXD Panel 400 · 刻み字の格子" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-400"><strong>400</strong> · 刻み字の格子</a><br><sub>写真の主役を単色のシルエットにし、縦組みの大きな文字と罫線の格子に収めます。</sub></td>
+  </tr>
+</table>
+
+</details>
+
+<details>
+<summary><strong>401–402</strong></summary>
+
+<table>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-401"><img src="./assets/roster/401.jpg" alt="XXD Panel 401 · 駅名板の線画" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-401"><strong>401</strong> · 駅名板の線画</a><br><sub>写真を単色の線画旅行ポスターにまとめ、駅名板のような大見出しを添えます。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-402"><img src="./assets/roster/402.jpg" alt="XXD Panel 402 · 白線の測量図" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-402"><strong>402</strong> · 白線の測量図</a><br><sub>写真の主体を、黒地に白線で描く測量図へと置き換えます。</sub></td>
   </tr>
 </table>
 

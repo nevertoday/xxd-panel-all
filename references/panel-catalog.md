@@ -384,6 +384,28 @@ Use this index only to search, compare, and route. These summaries are not gener
 | 378 | 涂鸦穿大字 | 颤动单线简笔涂鸦、线稿穿插圆胖大字、随图而变的鲜亮专色、字行与涂鸦交替网格、马克笔手写口语对白 |
 | 379 | 干刷色块线描 | 等粗黑色单线描、干刷飞白单色色块、线色分离托底不填形、暖白底高纯单主色、跨色块手写粗大字、底部两行小字对白 |
 | 380 | 条纹蜡笔手账 | 冷灰白底与细横条纹色块、蜡笔颤线与局部实心涂黑、大形出框与对角小物配重、高调粉彩弱对比统调、阶梯错位三短行蜡笔手记 |
+| 381 | 手抖单线四格 | 手抖黑色单线、圆钝憨态简笔、出框田字分格、黑白纯白留白、手写碎碎念旁白 |
+| 382 | 三格冷幽默 | 三格步骤分镜、微颤单线墨笔、实黑剪影与排线、浅暖灰白底、包装背面式图注 |
+| 383 | 墨线接力 | 自由钢笔线描、黑白拟人角色接力、中段整黑重心、纯白留白、吊牌式小字 |
+| 384 | 横缝窥影 | 等距平行横条、单处楔形开口、硬边正负形、暖白底与单一浓色、冷幽默标题 |
+| 385 | 单线涂鸦对白 | 黑白单线涂鸦、拟人简笔符号、起伏单线地平线、两端对白气泡、大面积纯白留白 |
+| 386 | 反白九格 | 黑白反白剪影、圆钝萌系大形、九格系列变奏、纯白留空、波浪边反白题签 |
+| 387 | 涂鸦行进 | 横向行进的小角色、夸张放大的思维气泡、抖动干擦粗线、明亮限色平涂、留白式展签排版 |
+| 388 | 窗框徽记 | 框形与主体剪影、正负形镂空小意象、干擦飞白粗边、暖燕麦色留白、题签式双语字样 |
+| 389 | 心声涂框 | 抖动单线手绘大框、居中的多行心声、框边小人与简笔道具、右侧短回话气泡、淡彩纯白漫画底 |
+| 390 | 嫌弃蜡笔画 | 蜡笔抖线与断续轮廓、局部错位浅色垫底、主体半藏在物件后、拟人小道具显出嫌弃、中央小簇与宽留白 |
+| 391 | 三画图标 | 三种图标画法、断续直线几何构成、实心剪影与手绘单线、单一饱和专色、冷白底与大留白 |
+| 392 | 胶带钉物 | 真实质感的主体剪贴、斜向银灰宽胶带、冷灰白低对比底色、中央小簇与宽留白、冷面荒诞的观念拼贴 |
+| 393 | 景深时屏 | 上下双联照片与设计、白底巨型浅色时间数字、主体遮挡数字下部、左侧表盘与月历、柔和低纯度色调 |
+| 394 | 斜躺软线涂鸦 | 灰色软笔颤线、斜躺圆润主体、淡色平涂与干擦排线、大块内部留白、手写物件心声 |
+| 395 | 墨团三连 | 粗马克笔抖线、实黑墨块与干擦飞白、斜睨撇嘴表情、黑白二值涂鸦、中轴竖叠三连 |
+| 396 | 彩笔手账 | 稚拙颤动线条、淡粉暖白底色、主体留白与彩笔排涂、低位居中构图、彩色手写随记 |
+| 397 | 白影怅别 | 冷银灰黑白影调、柔焦低反差画面、发光的白色负形、干刷挥写大标题、电影片头式小字 |
+| 398 | 蜡笔闲剧 | 粗蜡笔自由线稿、错位叠压的线与色块、暖象牙色底、诙谐对角线构图、手写标题与随手记 |
+| 399 | 稚墨点彩 | 颤动断续的黑墨线、毛笔干擦与铅笔排线、暖白纸面、单色鲜亮点缀、中央三角构图 |
+| 400 | 刀刻字格 | 单色硬边剪影、刀刻断口巨字、竖排分栏网格、暖灰白底与照片主色、展签式微字 |
+| 401 | 站牌线描 | 暖象牙白底色、单色实心主体剪影、一点透视几何街景、局部格纹填充、站牌式通栏标题 |
+| 402 | 反白测绘图 | 黑底反白刻线、密集点描与平行排线、等高线和经纬网格、双线框与刻度标尺、档案图签式文字 |
 
 ## Latest repositories
 
@@ -587,6 +609,28 @@ Use this index only to search, compare, and route. These summaries are not gener
 - [Panel 378](https://github.com/nevertoday/xxd-panel-378)
 - [Panel 379](https://github.com/nevertoday/xxd-panel-379)
 - [Panel 380](https://github.com/nevertoday/xxd-panel-380)
+- [Panel 381](https://github.com/nevertoday/xxd-panel-381)
+- [Panel 382](https://github.com/nevertoday/xxd-panel-382)
+- [Panel 383](https://github.com/nevertoday/xxd-panel-383)
+- [Panel 384](https://github.com/nevertoday/xxd-panel-384)
+- [Panel 385](https://github.com/nevertoday/xxd-panel-385)
+- [Panel 386](https://github.com/nevertoday/xxd-panel-386)
+- [Panel 387](https://github.com/nevertoday/xxd-panel-387)
+- [Panel 388](https://github.com/nevertoday/xxd-panel-388)
+- [Panel 389](https://github.com/nevertoday/xxd-panel-389)
+- [Panel 390](https://github.com/nevertoday/xxd-panel-390)
+- [Panel 391](https://github.com/nevertoday/xxd-panel-391)
+- [Panel 392](https://github.com/nevertoday/xxd-panel-392)
+- [Panel 393](https://github.com/nevertoday/xxd-panel-393)
+- [Panel 394](https://github.com/nevertoday/xxd-panel-394)
+- [Panel 395](https://github.com/nevertoday/xxd-panel-395)
+- [Panel 396](https://github.com/nevertoday/xxd-panel-396)
+- [Panel 397](https://github.com/nevertoday/xxd-panel-397)
+- [Panel 398](https://github.com/nevertoday/xxd-panel-398)
+- [Panel 399](https://github.com/nevertoday/xxd-panel-399)
+- [Panel 400](https://github.com/nevertoday/xxd-panel-400)
+- [Panel 401](https://github.com/nevertoday/xxd-panel-401)
+- [Panel 402](https://github.com/nevertoday/xxd-panel-402)
 
 - [Panel 180 · 复古圆章旅行手账志](https://github.com/nevertoday/xxd-panel-180)
 
@@ -665,7 +709,7 @@ Use this index only to search, compare, and route. These summaries are not gener
 - [Panel 157 · 文物墨拓留白志](https://github.com/nevertoday/xxd-panel-157)
 - [Panel 158 · 纸本综合拼贴志](https://github.com/nevertoday/xxd-panel-158)
 
-This catalog contains 380 entries covering numbers 001–380. Panels 159–175 are packaged without generated sample artwork; actual runtime availability still depends on installed Skills.
+This catalog contains 402 entries covering numbers 001–402. Panels 159–175 are packaged without generated sample artwork; actual runtime availability still depends on installed Skills.
 
 ## Matching guidance
 

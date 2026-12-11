@@ -2,7 +2,7 @@
 
 # XXD Panel All｜Style Catalog
 
-**One entry point for 380 photo styles: show it a photo and what it is for, and it picks, compares and batches styles for you.**
+**One entry point for 402 photo styles: show it a photo and what it is for, and it picks, compares and batches styles for you.**
 
 <a href="README.md">简体中文</a> · <strong>English</strong> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.ar.md">العربية</a>
 
@@ -18,7 +18,7 @@
 
 ## What it is
 
-XXD Panels are AI Skills that redraw photos as posters, illustrations and wallpapers, one style per number — 380 so far, each independent. `xxd-panel-all` is their front door, for Claude Code, Codex and other agents that support Skills:
+XXD Panels are AI Skills that redraw photos as posters, illustrations and wallpapers, one style per number — 402 so far, each independent. `xxd-panel-all` is their front door, for Claude Code, Codex and other agents that support Skills:
 
 - **Picks for you:** Give it a photo or a theme and it recommends one or three of your installed styles, with the reason each fits.
 - **Compares:** Makes the same photo in several styles so you can see them side by side.
@@ -72,7 +72,7 @@ No parameters to memorise. Say what you want:
 
 ## All styles
 
-380 in total. Each image is one left–right sample of that style (photo left, design right). Click it to open the style's repository for more samples and usage.
+402 in total. Each image is one left–right sample of that style (photo left, design right). Click it to open the style's repository for more samples and usage.
 
 <!-- xxd-soldier-roster:start -->
 
@@ -721,7 +721,7 @@ No parameters to memorise. Say what you want:
 </details>
 
 <details>
-<summary><strong>351–380</strong></summary>
+<summary><strong>351–400</strong></summary>
 
 <table>
   <tr>
@@ -773,6 +773,52 @@ No parameters to memorise. Say what you want:
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-378"><img src="./assets/roster/378.jpg" alt="XXD Panel 378 · Doodle-Woven Giant Type" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-378"><strong>378</strong> · Doodle-Woven Giant Type</a><br><sub>Turns your photo&#x27;s action into giant chubby spot-colour dialogue wrapped in wobbly hand-drawn doodles.</sub></td>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-379"><img src="./assets/roster/379.jpg" alt="XXD Panel 379 · Dry-Brush Block Doodle" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-379"><strong>379</strong> · Dry-Brush Block Doodle</a><br><sub>Turns your subject into an even black outline over a dry-brushed colour swipe, with bold handwritten words.</sub></td>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-380"><img src="./assets/roster/380.jpg" alt="XXD Panel 380 · Striped Crayon Journal" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-380"><strong>380</strong> · Striped Crayon Journal</a><br><sub>Turns your photo&#x27;s subject and one object into crayon doodles breaking across a pastel striped block.</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-381"><img src="./assets/roster/381.jpg" alt="XXD Panel 381 · Shaky-Line Four-Panel Comic" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-381"><strong>381</strong> · Shaky-Line Four-Panel Comic</a><br><sub>Keeps the photo above and retells its everyday moment in a wobbly black-line comic below.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-382"><img src="./assets/roster/382.jpg" alt="XXD Panel 382 · Deadpan Storyboard" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-382"><strong>382</strong> · Deadpan Storyboard</a><br><sub>Keeps the photo above and retells its subject and action in a three-frame comic below.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-383"><img src="./assets/roster/383.jpg" alt="XXD Panel 383 · Ink Relay" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-383"><strong>383</strong> · Ink Relay</a><br><sub>Turns a photo&#x27;s subject and action into a linked row of playful black-and-white characters.</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-384"><img src="./assets/roster/384.jpg" alt="XXD Panel 384 · Slatted Peek" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-384"><strong>384</strong> · Slatted Peek</a><br><sub>Keeps the photo above and reveals one expressive fragment through a wedge in single-colour bars below.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-385"><img src="./assets/roster/385.jpg" alt="XXD Panel 385 · Playful Doodle Dialogue" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-385"><strong>385</strong> · Playful Doodle Dialogue</a><br><sub>Turns the photo’s subjects into simple characters chatting along a wavy line.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-386"><img src="./assets/roster/386.jpg" alt="XXD Panel 386 · Reverse-Out Nine-Grid Characters" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-386"><strong>386</strong> · Reverse-Out Nine-Grid Characters</a><br><sub>Turns the photo’s subject into a black-and-white reverse-out character with small variations across nine squares.</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-387"><img src="./assets/roster/387.jpg" alt="XXD Panel 387 · Marching Doodle Parade" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-387"><strong>387</strong> · Marching Doodle Parade</a><br><sub>Turns the photo&#x27;s subjects into a little parade of naive, sideways-marching characters.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-388"><img src="./assets/roster/388.jpg" alt="XXD Panel 388 · Folk-Craft Window Emblem" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-388"><strong>388</strong> · Folk-Craft Window Emblem</a><br><sub>Turns a photo’s space and main subject into a warm folk-craft emblem.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-389"><img src="./assets/roster/389.jpg" alt="XXD Panel 389 · Thought-Box Doodle Comic" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-389"><strong>389</strong> · Thought-Box Doodle Comic</a><br><sub>Pairs a photo with a wobbly thought frame, tiny figure and deadpan reply.</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-390"><img src="./assets/roster/390.jpg" alt="XXD Panel 390 · Crayon Side-Eye" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-390"><strong>390</strong> · Crayon Side-Eye</a><br><sub>Keeps the photo above and turns its subject and a prop into a dismissive doodle below.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-391"><img src="./assets/roster/391.jpg" alt="XXD Panel 391 · Three-Draw Icons" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-391"><strong>391</strong> · Three-Draw Icons</a><br><sub>Turns the photo’s subject into a single-colour set of three contrasting icon drawings.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-392"><img src="./assets/roster/392.jpg" alt="XXD Panel 392 · Tape-Pinned Collage" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-392"><strong>392</strong> · Tape-Pinned Collage</a><br><sub>Cuts out the photo’s subject and pins it with a diagonal strip of silver-grey tape.</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-393"><img src="./assets/roster/393.jpg" alt="XXD Panel 393 · Depth-Layer Lock Screen" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-393"><strong>393</strong> · Depth-Layer Lock Screen</a><br><sub>Sets the cut-out subject of your photo across pale oversized time numerals on white.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-394"><img src="./assets/roster/394.jpg" alt="XXD Panel 394 · Lazy Reclining Doodles" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-394"><strong>394</strong> · Lazy Reclining Doodles</a><br><sub>Turns the photo’s subject into a relaxed reclining doodle with a small handwritten thought.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-395"><img src="./assets/roster/395.jpg" alt="XXD Panel 395 · Sulky Ink Trio" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-395"><strong>395</strong> · Sulky Ink Trio</a><br><sub>Turns the photo’s subject into three sulky black-marker chibis stacked in a column.</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-396"><img src="./assets/roster/396.jpg" alt="XXD Panel 396 · Crayon Keepsake" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-396"><strong>396</strong> · Crayon Keepsake</a><br><sub>Keeps the photo above and redraws its subject as a childlike crayon journal below.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-397"><img src="./assets/roster/397.jpg" alt="XXD Panel 397 · Wistful White Silhouette" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-397"><strong>397</strong> · Wistful White Silhouette</a><br><sub>Sets a glowing white absence beside a subject in a cool grey film still.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-398"><img src="./assets/roster/398.jpg" alt="XXD Panel 398 · Lazy Crayon Diptych" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-398"><strong>398</strong> · Lazy Crayon Diptych</a><br><sub>Keeps the photo above and turns its subject into a loose crayon scene below.</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-399"><img src="./assets/roster/399.jpg" alt="XXD Panel 399 · Wobbly Ink Picture Book" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-399"><strong>399</strong> · Wobbly Ink Picture Book</a><br><sub>Keeps the photo above and redraws it below in wobbly ink with one vivid colour accent.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-400"><img src="./assets/roster/400.jpg" alt="XXD Panel 400 · Carved Type Grid" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-400"><strong>400</strong> · Carved Type Grid</a><br><sub>Turns the photo’s subject into a single-colour silhouette beneath a towering vertical title and ruled grid.</sub></td>
+  </tr>
+</table>
+
+</details>
+
+<details>
+<summary><strong>401–402</strong></summary>
+
+<table>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-401"><img src="./assets/roster/401.jpg" alt="XXD Panel 401 · Station-Line Poster" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-401"><strong>401</strong> · Station-Line Poster</a><br><sub>Turns a photo into a single-colour line-art travel poster with a station-sign title.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-402"><img src="./assets/roster/402.jpg" alt="XXD Panel 402 · White-Line Survey Plate" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-402"><strong>402</strong> · White-Line Survey Plate</a><br><sub>Turns the subject of a photograph into a measured white-line survey plate on black.</sub></td>
   </tr>
 </table>
 
