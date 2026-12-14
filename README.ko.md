@@ -2,7 +2,7 @@
 
 # XXD Panel All｜스타일 총목록
 
-**422가지 사진 스타일의 입구. 사진과 용도를 알려 주면 스타일을 고르고, 비교하고, 한꺼번에 만들어 줍니다.**
+**427가지 사진 스타일의 입구. 사진과 용도를 알려 주면 스타일을 고르고, 비교하고, 한꺼번에 만들어 줍니다.**
 
 <a href="README.md">简体中文</a> · <a href="README.en.md">English</a> · <a href="README.ja.md">日本語</a> · <strong>한국어</strong> · <a href="README.ar.md">العربية</a>
 
@@ -18,7 +18,7 @@
 
 ## 무엇인가요
 
-XXD Panel은 사진을 포스터, 일러스트, 배경화면으로 다시 그리는 AI Skill 모음으로, 번호마다 스타일이 하나씩 있고 지금 422개가 서로 독립돼 있습니다. `xxd-panel-all`은 그 입구이며 Claude Code, Codex 등 Skills를 지원하는 에이전트에서 씁니다:
+XXD Panel은 사진을 포스터, 일러스트, 배경화면으로 다시 그리는 AI Skill 모음으로, 번호마다 스타일이 하나씩 있고 지금 427개가 서로 독립돼 있습니다. `xxd-panel-all`은 그 입구이며 Claude Code, Codex 등 Skills를 지원하는 에이전트에서 씁니다:
 
 - **골라 줍니다:** 사진이나 주제를 주면 설치된 스타일 가운데 하나 또는 세 개를 추천하고, 왜 이 사진에 맞는지 알려 줍니다.
 - **비교해 줍니다:** 같은 사진을 여러 스타일로 한 장씩 만들어 나란히 볼 수 있습니다.
@@ -72,7 +72,7 @@ for n in 001 062 350; do npx skills add https://github.com/nevertoday/xxd-panel-
 
 ## 전체 스타일
 
-모두 422개. 각 이미지는 그 스타일의 좌우 비교 샘플 한 장입니다(왼쪽 사진, 오른쪽 디자인). 누르면 저장소가 열려 더 많은 샘플과 사용법을 볼 수 있습니다.
+모두 427개. 각 이미지는 그 스타일의 좌우 비교 샘플 한 장입니다(왼쪽 사진, 오른쪽 디자인). 누르면 저장소가 열려 더 많은 샘플과 사용법을 볼 수 있습니다.
 
 <!-- xxd-soldier-roster:start -->
 
@@ -813,7 +813,7 @@ for n in 001 062 350; do npx skills add https://github.com/nevertoday/xxd-panel-
 </details>
 
 <details>
-<summary><strong>401–422</strong></summary>
+<summary><strong>401–427</strong></summary>
 
 <table>
   <tr>
@@ -853,6 +853,13 @@ for n in 001 062 350; do npx skills add https://github.com/nevertoday/xxd-panel-
   </tr>
   <tr>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-422"><img src="./assets/roster/422.jpg" alt="XXD Panel 422 · 흔들선 흰덩이 군상" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-422"><strong>422</strong> · 흔들선 흰덩이 군상</a><br><sub>사진 속 인물과 사물을 불규칙한 흰 형태 주변의 엉뚱한 만화 캐릭터로 바꿉니다.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-423"><img src="./assets/roster/423.jpg" alt="XXD Panel 423 · 흰바탕 원형 낙서" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-423"><strong>423</strong> · 흰바탕 원형 낙서</a><br><sub>위쪽에는 사진을 남기고 아래쪽에는 주체의 크롭과 원, 가는 낙서선을 엮습니다.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-424"><img src="./assets/roster/424.jpg" alt="XXD Panel 424 · 안개창" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-424"><strong>424</strong> · 안개창</a><br><sub>사진 속 주제를 부드러운 단색 창에 띄우고 가벼운 궤도선을 겹칩니다.</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-425"><img src="./assets/roster/425.jpg" alt="XXD Panel 425 · 탁본 소경" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-425"><strong>425</strong> · 탁본 소경</a><br><sub>사진의 질감을 대각선 탁본 색면으로 펼치고 따뜻한 종이 위에 작은 풍경을 놓습니다.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-426"><img src="./assets/roster/426.jpg" alt="XXD Panel 426 · 크레용 속마음" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-426"><strong>426</strong> · 크레용 속마음</a><br><sub>사진은 위에 남기고, 아래에는 주체를 흔들리는 크레용 선으로 그려 한 곳만 선명하게 칠합니다.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-427"><img src="./assets/roster/427.jpg" alt="XXD Panel 427 · 표면 속 장면" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-427"><strong>427</strong> · 표면 속 장면</a><br><sub>주체 표면의 접사 배경 위에 전체 주체를 중앙에 배치합니다.</sub></td>
   </tr>
 </table>
 

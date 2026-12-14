@@ -2,7 +2,7 @@
 
 # XXD Panel All｜风格总目录
 
-**422 种照片风格的总入口：给它照片和用途，它帮你挑风格、比风格、批量出图。**
+**427 种照片风格的总入口：给它照片和用途，它帮你挑风格、比风格、批量出图。**
 
 <strong>简体中文</strong> · <a href="README.en.md">English</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.ar.md">العربية</a>
 
@@ -18,7 +18,7 @@
 
 ## 这是什么
 
-XXD Panel 是一组把照片重新画成海报、插画和壁纸的 AI Skill，一个编号一种风格，目前有 422 个，各自独立。`xxd-panel-all` 是它们的总入口，适合 Claude Code、Codex 等支持 Skills 的 Agent：
+XXD Panel 是一组把照片重新画成海报、插画和壁纸的 AI Skill，一个编号一种风格，目前有 427 个，各自独立。`xxd-panel-all` 是它们的总入口，适合 Claude Code、Codex 等支持 Skills 的 Agent：
 
 - **帮你选：** 给一张照片或一个主题，它从你装好的风格里推荐一个或三个，并说明为什么适合这张图。
 - **帮你比：** 同一张照片用几种风格各出一张，放在一起看。
@@ -72,7 +72,7 @@ for n in 001 062 350; do npx skills add https://github.com/nevertoday/xxd-panel-
 
 ## 全部风格
 
-共 422 个。每张图是该风格的一张左右对照样张（左原照片，右设计），点图进入它的仓库，那里有更多样张和用法。
+共 427 个。每张图是该风格的一张左右对照样张（左原照片，右设计），点图进入它的仓库，那里有更多样张和用法。
 
 <!-- xxd-soldier-roster:start -->
 
@@ -813,7 +813,7 @@ for n in 001 062 350; do npx skills add https://github.com/nevertoday/xxd-panel-
 </details>
 
 <details>
-<summary><strong>401–422</strong></summary>
+<summary><strong>401–427</strong></summary>
 
 <table>
   <tr>
@@ -853,6 +853,13 @@ for n in 001 062 350; do npx skills add https://github.com/nevertoday/xxd-panel-
   </tr>
   <tr>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-422"><img src="./assets/roster/422.jpg" alt="XXD Panel 422 · 颤线白团" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-422"><strong>422</strong> · 颤线白团</a><br><sub>把照片里的物件和人物画成围绕白色块面的憨萌漫画群像。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-423"><img src="./assets/roster/423.jpg" alt="XXD Panel 423 · 白圆线稿" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-423"><strong>423</strong> · 白圆线稿</a><br><sub>上半保留照片，下半把主体裁切、圆形与单线涂鸦编成生活海报。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-424"><img src="./assets/roster/424.jpg" alt="XXD Panel 424 · 清雾方窗" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-424"><strong>424</strong> · 清雾方窗</a><br><sub>照片主体浮在单色柔雾方窗中，轨道线与像素方格点出轻盈节奏。</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-425"><img src="./assets/roster/425.jpg" alt="XXD Panel 425 · 拓染小景" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-425"><strong>425</strong> · 拓染小景</a><br><sub>把照片的纹理拓成斜向色块，让微缩点景落在暖白纸面上。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-426"><img src="./assets/roster/426.jpg" alt="XXD Panel 426 · 蜡笔心语" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-426"><strong>426</strong> · 蜡笔心语</a><br><sub>保留上方照片，把主体画成暖白纸上的单线蜡笔图，并点染一处亮色。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-427"><img src="./assets/roster/427.jpg" alt="XXD Panel 427 · 幽面图心" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-427"><strong>427</strong> · 幽面图心</a><br><sub>把主体表面的微距铺成底图，再将完整主体置于中央。</sub></td>
   </tr>
 </table>
 

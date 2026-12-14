@@ -2,7 +2,7 @@
 
 # XXD Panel All｜Style Catalog
 
-**One entry point for 422 photo styles: show it a photo and what it is for, and it picks, compares and batches styles for you.**
+**One entry point for 427 photo styles: show it a photo and what it is for, and it picks, compares and batches styles for you.**
 
 <a href="README.md">简体中文</a> · <strong>English</strong> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.ar.md">العربية</a>
 
@@ -18,7 +18,7 @@
 
 ## What it is
 
-XXD Panels are AI Skills that redraw photos as posters, illustrations and wallpapers, one style per number — 422 so far, each independent. `xxd-panel-all` is their front door, for Claude Code, Codex and other agents that support Skills:
+XXD Panels are AI Skills that redraw photos as posters, illustrations and wallpapers, one style per number — 427 so far, each independent. `xxd-panel-all` is their front door, for Claude Code, Codex and other agents that support Skills:
 
 - **Picks for you:** Give it a photo or a theme and it recommends one or three of your installed styles, with the reason each fits.
 - **Compares:** Makes the same photo in several styles so you can see them side by side.
@@ -72,7 +72,7 @@ No parameters to memorise. Say what you want:
 
 ## All styles
 
-422 in total. Each image is one left–right sample of that style (photo left, design right). Click it to open the style's repository for more samples and usage.
+427 in total. Each image is one left–right sample of that style (photo left, design right). Click it to open the style's repository for more samples and usage.
 
 <!-- xxd-soldier-roster:start -->
 
@@ -813,7 +813,7 @@ No parameters to memorise. Say what you want:
 </details>
 
 <details>
-<summary><strong>401–422</strong></summary>
+<summary><strong>401–427</strong></summary>
 
 <table>
   <tr>
@@ -853,6 +853,13 @@ No parameters to memorise. Say what you want:
   </tr>
   <tr>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-422"><img src="./assets/roster/422.jpg" alt="XXD Panel 422 · Wobbly White-Shape Ensemble" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-422"><strong>422</strong> · Wobbly White-Shape Ensemble</a><br><sub>Turns a photo&#x27;s people and objects into a goofy cartoon cast around an irregular white shape.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-423"><img src="./assets/roster/423.jpg" alt="XXD Panel 423 · White Circle Doodles" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-423"><strong>423</strong> · White Circle Doodles</a><br><sub>Keeps the photo above and turns its subject into a crop, circles and fine doodle lines below.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-424"><img src="./assets/roster/424.jpg" alt="XXD Panel 424 · Clear Haze Window" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-424"><strong>424</strong> · Clear Haze Window</a><br><sub>A photo subject floats in a soft monochrome window, crossed by a light orbit line.</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-425"><img src="./assets/roster/425.jpg" alt="XXD Panel 425 · Rubbing Vignette" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-425"><strong>425</strong> · Rubbing Vignette</a><br><sub>Turns a photo’s textures into diagonal rubbing-like forms around a miniature scene on warm paper.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-426"><img src="./assets/roster/426.jpg" alt="XXD Panel 426 · Crayon Whisper" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-426"><strong>426</strong> · Crayon Whisper</a><br><sub>Keeps the photo above and redraws its subject below in loose crayon lines with one bright accent.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-427"><img src="./assets/roster/427.jpg" alt="XXD Panel 427 · Surface Within" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-427"><strong>427</strong> · Surface Within</a><br><sub>A macro detail of the subject fills the lower field behind its centred full cutout.</sub></td>
   </tr>
 </table>
 

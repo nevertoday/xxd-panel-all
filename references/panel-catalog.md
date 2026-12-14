@@ -426,6 +426,11 @@ Use this index only to search, compare, and route. These summaries are not gener
 | 420 | 双色弧线 | 双色粉彩单色色场、中央抠像主体、巨型白字与花体连笔、两侧同心细弧线、档案编号与日期刻度 |
 | 421 | 薄带回旋 | 中轴盘旋的半透明薄带、透光亚克力与折射、照片取色的柔和渐变、高调冷白底与补色圆珠、散排诗句和连笔手书 |
 | 422 | 颤线白团 | 颤抖毛边墨线、憨萌拟人群像、中央不规则白块、暖色底与黑白对比、圆胖描边标题和吐槽对白 |
+| 423 | 白圆线稿 | 竖向摄影裁切、放大几何圆、极细单线涂鸦、暖白与柔淡粉彩、叠压标题与展签小字 |
+| 424 | 清雾方窗 | 冷白底与单色专色、柔雾方形小窗、斜椭圆星点轨道、像素方格与反白字块、Y2K编辑式文字 |
+| 425 | 拓染小景 | 细密纹理拓染、撕边拼贴色块、暖白纸面与罩染、斜向留白框景、微缩工笔点景 |
+| 426 | 蜡笔心语 | 颤动蜡笔线、暖象牙白底、留白主体、单处鲜亮点染、绘本式小字 |
+| 427 | 幽面图心 | 主体表面微距底图、中央完整主体剪影、低调深色色场、细线框与竖排标题、粉彩字线对比 |
 
 ## Latest repositories
 
@@ -671,6 +676,11 @@ Use this index only to search, compare, and route. These summaries are not gener
 - [Panel 420](https://github.com/nevertoday/xxd-panel-420)
 - [Panel 421](https://github.com/nevertoday/xxd-panel-421)
 - [Panel 422](https://github.com/nevertoday/xxd-panel-422)
+- [Panel 423](https://github.com/nevertoday/xxd-panel-423)
+- [Panel 424](https://github.com/nevertoday/xxd-panel-424)
+- [Panel 425](https://github.com/nevertoday/xxd-panel-425)
+- [Panel 426](https://github.com/nevertoday/xxd-panel-426)
+- [Panel 427](https://github.com/nevertoday/xxd-panel-427)
 
 - [Panel 180 · 复古圆章旅行手账志](https://github.com/nevertoday/xxd-panel-180)
 
@@ -749,7 +759,7 @@ Use this index only to search, compare, and route. These summaries are not gener
 - [Panel 157 · 文物墨拓留白志](https://github.com/nevertoday/xxd-panel-157)
 - [Panel 158 · 纸本综合拼贴志](https://github.com/nevertoday/xxd-panel-158)
 
-This catalog contains 422 entries covering numbers 001–422. Panels 159–175 are packaged without generated sample artwork; actual runtime availability still depends on installed Skills.
+This catalog contains 427 entries covering numbers 001–427. Panels 159–175 are packaged without generated sample artwork; actual runtime availability still depends on installed Skills.
 
 ## Matching guidance
 
