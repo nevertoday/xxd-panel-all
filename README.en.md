@@ -2,7 +2,7 @@
 
 # XXD Panel All｜Style Catalog
 
-**One entry point for 427 photo styles: show it a photo and what it is for, and it picks, compares and batches styles for you.**
+**One entry point for 472 photo styles: show it a photo and what it is for, and it picks, compares and batches styles for you.**
 
 <a href="README.md">简体中文</a> · <strong>English</strong> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.ar.md">العربية</a>
 
@@ -18,7 +18,7 @@
 
 ## What it is
 
-XXD Panels are AI Skills that redraw photos as posters, illustrations and wallpapers, one style per number — 427 so far, each independent. `xxd-panel-all` is their front door, for Claude Code, Codex and other agents that support Skills:
+XXD Panels are AI Skills that redraw photos as posters, illustrations and wallpapers, one style per number — 472 so far, each independent. `xxd-panel-all` is their front door, for Claude Code, Codex and other agents that support Skills:
 
 - **Picks for you:** Give it a photo or a theme and it recommends one or three of your installed styles, with the reason each fits.
 - **Compares:** Makes the same photo in several styles so you can see them side by side.
@@ -72,7 +72,7 @@ No parameters to memorise. Say what you want:
 
 ## All styles
 
-427 in total. Each image is one left–right sample of that style (photo left, design right). Click it to open the style's repository for more samples and usage.
+472 in total. Each image is one left–right sample of that style (photo left, design right). Click it to open the style's repository for more samples and usage.
 
 <!-- xxd-soldier-roster:start -->
 
@@ -813,7 +813,7 @@ No parameters to memorise. Say what you want:
 </details>
 
 <details>
-<summary><strong>401–427</strong></summary>
+<summary><strong>401–450</strong></summary>
 
 <table>
   <tr>
@@ -860,6 +860,91 @@ No parameters to memorise. Say what you want:
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-425"><img src="./assets/roster/425.jpg" alt="XXD Panel 425 · Rubbing Vignette" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-425"><strong>425</strong> · Rubbing Vignette</a><br><sub>Turns a photo’s textures into diagonal rubbing-like forms around a miniature scene on warm paper.</sub></td>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-426"><img src="./assets/roster/426.jpg" alt="XXD Panel 426 · Crayon Whisper" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-426"><strong>426</strong> · Crayon Whisper</a><br><sub>Keeps the photo above and redraws its subject below in loose crayon lines with one bright accent.</sub></td>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-427"><img src="./assets/roster/427.jpg" alt="XXD Panel 427 · Surface Within" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-427"><strong>427</strong> · Surface Within</a><br><sub>A macro detail of the subject fills the lower field behind its centred full cutout.</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-428"><img src="./assets/roster/428.jpg" alt="XXD Panel 428 · Two-Colour Seal" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-428"><strong>428</strong> · Two-Colour Seal</a><br><sub>Turns the subject into a two-colour seal on warm off-white, cool for type and rules, warm for the subject.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-429"><img src="./assets/roster/429.jpg" alt="XXD Panel 429 · Woodcut Ticket Stub" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-429"><strong>429</strong> · Woodcut Ticket Stub</a><br><sub>Turns a photo&#x27;s subject into a black-and-white woodcut on a perforated white ticket against pure black.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-430"><img src="./assets/roster/430.jpg" alt="XXD Panel 430 · Ink-Pen Almanac" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-430"><strong>430</strong> · Ink-Pen Almanac</a><br><sub>Redraws the photo below as a black-and-white ink almanac of silhouettes, icons and column notes.</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-431"><img src="./assets/roster/431.jpg" alt="XXD Panel 431 · Colour-Ground Card" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-431"><strong>431</strong> · Colour-Ground Card</a><br><sub>Turns your photo&#x27;s subject into a two-colour flat form on a white card over a vivid ground.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-432"><img src="./assets/roster/432.jpg" alt="XXD Panel 432 · Clay Boot Screen" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-432"><strong>432</strong> · Clay Boot Screen</a><br><sub>Turns the lower half into a glossy clay symbol on cool white, with extruded bitmap type and diagonal bands.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-433"><img src="./assets/roster/433.jpg" alt="XXD Panel 433 · Relief-Line Stamp" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-433"><strong>433</strong> · Relief-Line Stamp</a><br><sub>Turns the subject into a square stamp: bold lines in one colour sit on stippled masses in the other.</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-434"><img src="./assets/roster/434.jpg" alt="XXD Panel 434 · Perforated Wash Stamp" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-434"><strong>434</strong> · Perforated Wash Stamp</a><br><sub>Turns a photo&#x27;s scene into one pale perforated stamp, with a month postmark and short margin notes.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-435"><img src="./assets/roster/435.jpg" alt="XXD Panel 435 · Pale-Grid Silhouette" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-435"><strong>435</strong> · Pale-Grid Silhouette</a><br><sub>Turns the subject into a solid silhouette on a pale same-hue grid, beside a large number and spec-card notes.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-436"><img src="./assets/roster/436.jpg" alt="XXD Panel 436 · Pill-Bar Stickers" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-436"><strong>436</strong> · Pill-Bar Stickers</a><br><sub>Keeps the photo above and turns its objects into flat stickers on pill bars over a cool white grid.</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-437"><img src="./assets/roster/437.jpg" alt="XXD Panel 437 · Hollow Monoline" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-437"><strong>437</strong> · Hollow Monoline</a><br><sub>Keeps the photo above and draws a hollow monoline doodle on white, with one stacked inner-voice word.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-438"><img src="./assets/roster/438.jpg" alt="XXD Panel 438 · Ultramarine Open Line" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-438"><strong>438</strong> · Ultramarine Open Line</a><br><sub>Redraws the subject and one object as open ultramarine doodles, with a short game-screen line.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-439"><img src="./assets/roster/439.jpg" alt="XXD Panel 439 · Dialogue Horizon" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-439"><strong>439</strong> · Dialogue Horizon</a><br><sub>Turns people and things in a photo into talking line symbols that ask and answer on a wavy horizon.</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-440"><img src="./assets/roster/440.jpg" alt="XXD Panel 440 · Scissor-Cut Stickers" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-440"><strong>440</strong> · Scissor-Cut Stickers</a><br><sub>Turns the objects, action and scene in your photo into a small cluster of naive stickers on white.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-441"><img src="./assets/roster/441.jpg" alt="XXD Panel 441 · Dot-Eyed Colour Band" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-441"><strong>441</strong> · Dot-Eyed Colour Band</a><br><sub>Turns a photo&#x27;s subject and one object into round, dot-eyed characters peeking over a colour band.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-442"><img src="./assets/roster/442.jpg" alt="XXD Panel 442 · Concentric Ring Miniature" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-442"><strong>442</strong> · Concentric Ring Miniature</a><br><sub>Shrinks the subject of a photo into a small matte figure on a black-and-white concentric-ring plane.</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-443"><img src="./assets/roster/443.jpg" alt="XXD Panel 443 · Silhouette Disc" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-443"><strong>443</strong> · Silhouette Disc</a><br><sub>Cuts the subject into a monochrome high-contrast silhouette, tilted over a flat disc on warm white.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-444"><img src="./assets/roster/444.jpg" alt="XXD Panel 444 · Arched White Orbit" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-444"><strong>444</strong> · Arched White Orbit</a><br><sub>Crops the most emotional fragment into an arched window on near-black, crossed by a thin white orbit.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-445"><img src="./assets/roster/445.jpg" alt="XXD Panel 445 · Vermilion Giant Numeral" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-445"><strong>445</strong> · Vermilion Giant Numeral</a><br><sub>Keeps the photo above and turns the lower half into a vermilion tear-off calendar led by one giant numeral.</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-446"><img src="./assets/roster/446.jpg" alt="XXD Panel 446 · Monochrome Frame Roster" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-446"><strong>446</strong> · Monochrome Frame Roster</a><br><sub>Turns the things in a photo into equal monochrome line frames, each with a small vertical badge label.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-447"><img src="./assets/roster/447.jpg" alt="XXD Panel 447 · Looping Frame Break" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-447"><strong>447</strong> · Looping Frame Break</a><br><sub>Places a small black-and-white snapshot on a grey ground, crossed by a cream word that breaks the frame.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-448"><img src="./assets/roster/448.jpg" alt="XXD Panel 448 · Warm-White Two-Colour Grid" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-448"><strong>448</strong> · Warm-White Two-Colour Grid</a><br><sub>Redraws a photo as close-cropped two-colour diary panels on warm white, coloured and blank in a checkerboard.</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-449"><img src="./assets/roster/449.jpg" alt="XXD Panel 449 · Hollow Tremble Line" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-449"><strong>449</strong> · Hollow Tremble Line</a><br><sub>Reduces the subject of your photo to one trembling hollow black line, with archive words and numbers below.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-450"><img src="./assets/roster/450.jpg" alt="XXD Panel 450 · Fluorescent Dot Type" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-450"><strong>450</strong> · Fluorescent Dot Type</a><br><sub>Cuts the subject out in one fluorescent warm hue and weaves it through black dot-matrix type on cool grey.</sub></td>
+  </tr>
+</table>
+
+</details>
+
+<details>
+<summary><strong>451–472</strong></summary>
+
+<table>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-451"><img src="./assets/roster/451.jpg" alt="XXD Panel 451 · Isometric Cutaway" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-451"><strong>451</strong> · Isometric Cutaway</a><br><sub>Redraws the subject as monochrome isometric lines, with one colour band and a specification table.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-452"><img src="./assets/roster/452.jpg" alt="XXD Panel 452 · Reversal Stripe Labels" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-452"><strong>452</strong> · Reversal Stripe Labels</a><br><sub>Turns a photo into small oblique stripe icons on warm white, with the middle icon reversed.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-453"><img src="./assets/roster/453.jpg" alt="XXD Panel 453 · Six-Cell Dissolve" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-453"><strong>453</strong> · Six-Cell Dissolve</a><br><sub>Turns the subject into a reversed silhouette in one vivid band, then dissolves it into a geometric block.</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-454"><img src="./assets/roster/454.jpg" alt="XXD Panel 454 · Dotted Pictogram" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-454"><strong>454</strong> · Dotted Pictogram</a><br><sub>Turns a photo&#x27;s subject, actions and objects into single-colour pictograms strung on a dotted line.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-455"><img src="./assets/roster/455.jpg" alt="XXD Panel 455 · Checkerboard Fragments" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-455"><strong>455</strong> · Checkerboard Fragments</a><br><sub>Turns the subject into checkerboard pixels and a central grid block on a cool white screen.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-456"><img src="./assets/roster/456.jpg" alt="XXD Panel 456 · White Silhouette Blocks" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-456"><strong>456</strong> · White Silhouette Blocks</a><br><sub>Presses the subject into pure white shapes on warm geometric blocks, set like a periodical cover.</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-457"><img src="./assets/roster/457.jpg" alt="XXD Panel 457 · Compartment Cutaway" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-457"><strong>457</strong> · Compartment Cutaway</a><br><sub>Turns the subject into one symmetrical white cutaway, sliced into icon compartments on a single vivid colour.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-458"><img src="./assets/roster/458.jpg" alt="XXD Panel 458 · Fluorescent Hatch" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-458"><strong>458</strong> · Fluorescent Hatch</a><br><sub>Rebuilds the subject as straight lines, circles and arcs on two fluorescent hatch fields.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-459"><img src="./assets/roster/459.jpg" alt="XXD Panel 459 · Warm Beige Frieze" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-459"><strong>459</strong> · Warm Beige Frieze</a><br><sub>Turns the photo into a hard-edge colour frieze on a warm beige ground, with people as tiny silhouettes.</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-460"><img src="./assets/roster/460.jpg" alt="XXD Panel 460 · Pastel Guide Map" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-460"><strong>460</strong> · Pastel Guide Map</a><br><sub>Keeps the photo above and redraws below it a pastel flat-line guide map, with a title and one short line.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-461"><img src="./assets/roster/461.jpg" alt="XXD Panel 461 · Cutaway Compartments" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-461"><strong>461</strong> · Cutaway Compartments</a><br><sub>Keeps the photo above and cuts the rest into staggered ink rooms of tiny daily life, on a shop-sign title.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-462"><img src="./assets/roster/462.jpg" alt="XXD Panel 462 · Overlapping Line Mesh" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-462"><strong>462</strong> · Overlapping Line Mesh</a><br><sub>Turns the subject into slabs and thin rods of overlapping coloured line mesh on a black ground line.</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-463"><img src="./assets/roster/463.jpg" alt="XXD Panel 463 · Warm-Grey Negative" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-463"><strong>463</strong> · Warm-Grey Negative</a><br><sub>Reduces the subject to two-value geometric fragments on a warm grey ground that completes the volumes.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-464"><img src="./assets/roster/464.jpg" alt="XXD Panel 464 · Line-Net Silhouette" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-464"><strong>464</strong> · Line-Net Silhouette</a><br><sub>Rebuilds the subject of your photo as a black silhouette on a thin line-and-node network.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-465"><img src="./assets/roster/465.jpg" alt="XXD Panel 465 · Cobalt Elevation" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-465"><strong>465</strong> · Cobalt Elevation</a><br><sub>Redraws the photo as a small eye-level elevation in one vivid cobalt line on a warm pale ground.</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-466"><img src="./assets/roster/466.jpg" alt="XXD Panel 466 · Isometric Cutaway Cells" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-466"><strong>466</strong> · Isometric Cutaway Cells</a><br><sub>Opens the photo into isometric ink cells on a warm grey-beige ground, with one title on a slanted facade.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-467"><img src="./assets/roster/467.jpg" alt="XXD Panel 467 · Monochrome Elevation" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-467"><strong>467</strong> · Monochrome Elevation</a><br><sub>Rebuilds the photo as a single-ink front elevation on warm greige, with the title printed on the objects.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-468"><img src="./assets/roster/468.jpg" alt="XXD Panel 468 · Knockout Dot Block" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-468"><strong>468</strong> · Knockout Dot Block</a><br><sub>Turns the subject into one-hue geometric masses on warm off-white, cut with knockout lines and dots.</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-469"><img src="./assets/roster/469.jpg" alt="XXD Panel 469 · Three-Scene Monoline" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-469"><strong>469</strong> · Three-Scene Monoline</a><br><sub>Turns a photo into three single-colour line scenes on one ground line, under a bold rounded wordmark.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-470"><img src="./assets/roster/470.jpg" alt="XXD Panel 470 · Vermilion Line Sketch" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-470"><strong>470</strong> · Vermilion Line Sketch</a><br><sub>Turns the lower half into a small vermilion line sketch on a warm beige ground.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-471"><img src="./assets/roster/471.jpg" alt="XXD Panel 471 · Staggered Isometric" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-471"><strong>471</strong> · Staggered Isometric</a><br><sub>Turns a photo into a single-colour isometric chart of staggered platforms on warm off-white.</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-472"><img src="./assets/roster/472.jpg" alt="XXD Panel 472 · Cool-White Line Stack" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-472"><strong>472</strong> · Cool-White Line Stack</a><br><sub>Redraws the photo as one vivid hue of even line on cool white, stacked into a bright city panorama.</sub></td>
   </tr>
 </table>
 

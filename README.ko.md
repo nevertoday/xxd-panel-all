@@ -2,7 +2,7 @@
 
 # XXD Panel All｜스타일 총목록
 
-**427가지 사진 스타일의 입구. 사진과 용도를 알려 주면 스타일을 고르고, 비교하고, 한꺼번에 만들어 줍니다.**
+**472가지 사진 스타일의 입구. 사진과 용도를 알려 주면 스타일을 고르고, 비교하고, 한꺼번에 만들어 줍니다.**
 
 <a href="README.md">简体中文</a> · <a href="README.en.md">English</a> · <a href="README.ja.md">日本語</a> · <strong>한국어</strong> · <a href="README.ar.md">العربية</a>
 
@@ -18,7 +18,7 @@
 
 ## 무엇인가요
 
-XXD Panel은 사진을 포스터, 일러스트, 배경화면으로 다시 그리는 AI Skill 모음으로, 번호마다 스타일이 하나씩 있고 지금 427개가 서로 독립돼 있습니다. `xxd-panel-all`은 그 입구이며 Claude Code, Codex 등 Skills를 지원하는 에이전트에서 씁니다:
+XXD Panel은 사진을 포스터, 일러스트, 배경화면으로 다시 그리는 AI Skill 모음으로, 번호마다 스타일이 하나씩 있고 지금 472개가 서로 독립돼 있습니다. `xxd-panel-all`은 그 입구이며 Claude Code, Codex 등 Skills를 지원하는 에이전트에서 씁니다:
 
 - **골라 줍니다:** 사진이나 주제를 주면 설치된 스타일 가운데 하나 또는 세 개를 추천하고, 왜 이 사진에 맞는지 알려 줍니다.
 - **비교해 줍니다:** 같은 사진을 여러 스타일로 한 장씩 만들어 나란히 볼 수 있습니다.
@@ -72,7 +72,7 @@ for n in 001 062 350; do npx skills add https://github.com/nevertoday/xxd-panel-
 
 ## 전체 스타일
 
-모두 427개. 각 이미지는 그 스타일의 좌우 비교 샘플 한 장입니다(왼쪽 사진, 오른쪽 디자인). 누르면 저장소가 열려 더 많은 샘플과 사용법을 볼 수 있습니다.
+모두 472개. 각 이미지는 그 스타일의 좌우 비교 샘플 한 장입니다(왼쪽 사진, 오른쪽 디자인). 누르면 저장소가 열려 더 많은 샘플과 사용법을 볼 수 있습니다.
 
 <!-- xxd-soldier-roster:start -->
 
@@ -813,7 +813,7 @@ for n in 001 062 350; do npx skills add https://github.com/nevertoday/xxd-panel-
 </details>
 
 <details>
-<summary><strong>401–427</strong></summary>
+<summary><strong>401–450</strong></summary>
 
 <table>
   <tr>
@@ -860,6 +860,91 @@ for n in 001 062 350; do npx skills add https://github.com/nevertoday/xxd-panel-
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-425"><img src="./assets/roster/425.jpg" alt="XXD Panel 425 · 탁본 소경" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-425"><strong>425</strong> · 탁본 소경</a><br><sub>사진의 질감을 대각선 탁본 색면으로 펼치고 따뜻한 종이 위에 작은 풍경을 놓습니다.</sub></td>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-426"><img src="./assets/roster/426.jpg" alt="XXD Panel 426 · 크레용 속마음" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-426"><strong>426</strong> · 크레용 속마음</a><br><sub>사진은 위에 남기고, 아래에는 주체를 흔들리는 크레용 선으로 그려 한 곳만 선명하게 칠합니다.</sub></td>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-427"><img src="./assets/roster/427.jpg" alt="XXD Panel 427 · 표면 속 장면" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-427"><strong>427</strong> · 표면 속 장면</a><br><sub>주체 표면의 접사 배경 위에 전체 주체를 중앙에 배치합니다.</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-428"><img src="./assets/roster/428.jpg" alt="XXD Panel 428 · 두색 인장" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-428"><strong>428</strong> · 두색 인장</a><br><sub>사진의 주체를 따뜻한 회백색 바탕의 사각 인장으로 모으고, 차가운 색은 글자와 선, 따뜻한 색은 주체에 씁니다.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-429"><img src="./assets/roster/429.jpg" alt="XXD Panel 429 · 목판 반권" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-429"><strong>429</strong> · 목판 반권</a><br><sub>사진 속 주제를 흑백 목판으로 새겨 구멍 난 흰 반권으로 만들고 순흑 바닥에 띄웁니다.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-430"><img src="./assets/roster/430.jpg" alt="XXD Panel 430 · 먹붓 황력" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-430"><strong>430</strong> · 먹붓 황력</a><br><sub>위쪽은 사진을 남기고, 아래쪽은 흰 바탕의 먹붓 황력으로 주체를 먹 실루엣으로 모읍니다.</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-431"><img src="./assets/roster/431.jpg" alt="XXD Panel 431 · 색바탕 흰 카드" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-431"><strong>431</strong> · 색바탕 흰 카드</a><br><sub>사진 속 주체를 두 색의 평면으로 줄여, 선명한 색 바탕 위의 흰 카드에 올립니다.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-432"><img src="./assets/roster/432.jpg" alt="XXD Panel 432 · 점토 부팅 화면" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-432"><strong>432</strong> · 점토 부팅 화면</a><br><sub>사진 아래쪽을 광택 점토 상징으로 만들고, 돌출 도트 글자와 비스듬한 글자 띠를 얹습니다.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-433"><img src="./assets/roster/433.jpg" alt="XXD Panel 433 · 선각 각인" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-433"><strong>433</strong> · 선각 각인</a><br><sub>사진 속 주체를 사각 도장의 기하 문장으로 모아, 굵은 양각선을 다른 색 점묘 위에 올립니다.</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-434"><img src="./assets/roster/434.jpg" alt="XXD Panel 434 · 천공 담채" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-434"><strong>434</strong> · 천공 담채</a><br><sub>사진 속 장면을 옅은 담채 천공 우표로 모으고, 달 소인과 짧은 주를 붙입니다.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-435"><img src="./assets/roster/435.jpg" alt="XXD Panel 435 · 옅은 격자 실루엣" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-435"><strong>435</strong> · 옅은 격자 실루엣</a><br><sub>위에는 사진을 두고, 아래는 같은 색의 옅은 격자 위 꽉 찬 실루엣으로 바꿉니다.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-436"><img src="./assets/roster/436.jpg" alt="XXD Panel 436 · 캡슐 라벨" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-436"><strong>436</strong> · 캡슐 라벨</a><br><sub>위쪽은 사진을 두고, 아래쪽은 차가운 흰 모눈 위에 사물을 납작한 스티커와 캡슐 색띠로 줄입니다.</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-437"><img src="./assets/roster/437.jpg" alt="XXD Panel 437 · 속 빈 단선" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-437"><strong>437</strong> · 속 빈 단선</a><br><sub>위쪽은 사진을 두고, 아래쪽은 순백 위에 떠 있는 속 빈 단선과 겹쳐 쓴 속마음으로 줄입니다.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-438"><img src="./assets/roster/438.jpg" alt="XXD Panel 438 · 군청 빈선" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-438"><strong>438</strong> · 군청 빈선</a><br><sub>사진의 주체와 곁의 물건 하나를 군청 한 색의 빈 선으로 줄이고, 작은 게임 화면 같은 짧은 대사를 붙입니다.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-439"><img src="./assets/roster/439.jpg" alt="XXD Panel 439 · 문답 지평선" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-439"><strong>439</strong> · 문답 지평선</a><br><sub>사진 속 사람과 사물을 말하는 간결한 선으로 모아, 물결 지평선 위에서 묻고 답하게 합니다.</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-440"><img src="./assets/roster/440.jpg" alt="XXD Panel 440 · 가위 오린 스티커" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-440"><strong>440</strong> · 가위 오린 스티커</a><br><sub>사진 속 사물과 동작과 장면을 흰 바탕 위의 소박한 스티커 뭉치로 바꿉니다.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-441"><img src="./assets/roster/441.jpg" alt="XXD Panel 441 · 점눈 색띠" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-441"><strong>441</strong> · 점눈 색띠</a><br><sub>사진 속 주체와 전형적인 물건을 둥근 점눈 캐릭터로 바꿔, 색띠 위로 상반신만 내밉니다.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-442"><img src="./assets/roster/442.jpg" alt="XXD Panel 442 · 동심원 소상" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-442"><strong>442</strong> · 동심원 소상</a><br><sub>사진 속 주체를 무광의 작은 상으로 줄여 옅은 따뜻한 회색 위 흑백 동심원 한가운데 세웁니다.</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-443"><img src="./assets/roster/443.jpg" alt="XXD Panel 443 · 원반 실루엣" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-443"><strong>443</strong> · 원반 실루엣</a><br><sub>사진의 주체를 단색 실루엣으로 잘라 따뜻한 흰 바탕의 단단한 원반 위에 비스듬히 겹칩니다.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-444"><img src="./assets/roster/444.jpg" alt="XXD Panel 444 · 아치창 흰 궤도" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-444"><strong>444</strong> · 아치창 흰 궤도</a><br><sub>사진에서 가장 분위기 있는 한 조각을 거의 검은 아치 창에 넣고, 가는 흰 궤도를 비스듬히 가로지르게 합니다.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-445"><img src="./assets/roster/445.jpg" alt="XXD Panel 445 · 주홍 거대 숫자" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-445"><strong>445</strong> · 주홍 거대 숫자</a><br><sub>위에는 사진을 남기고, 아래는 흰 바탕의 주홍 일력으로 바꾸며 왼쪽에 큰 숫자를 둡니다.</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-446"><img src="./assets/roster/446.jpg" alt="XXD Panel 446 · 칸 명부" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-446"><strong>446</strong> · 칸 명부</a><br><sub>사진 속 물건을 같은 크기의 단색 선화 칸으로 나누고, 명찰처럼 세로 글자를 붙입니다.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-447"><img src="./assets/roster/447.jpg" alt="XXD Panel 447 · 틀밖 고리글" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-447"><strong>447</strong> · 틀밖 고리글</a><br><sub>사진을 가운데 작은 흑백으로 오리고, 크림색 고리 글자가 틀을 넘어 가로지릅니다.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-448"><img src="./assets/roster/448.jpg" alt="XXD Panel 448 · 따뜻한 두색 칸" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-448"><strong>448</strong> · 따뜻한 두색 칸</a><br><sub>사진을 따뜻한 흰 바탕 위의 두 색 칸으로 나누고, 색칠과 여백을 바둑판처럼 엇갈리게 둡니다.</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-449"><img src="./assets/roster/449.jpg" alt="XXD Panel 449 · 속 빈 떨림선" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-449"><strong>449</strong> · 속 빈 떨림선</a><br><sub>사진 속 주체를 속이 빈 떨리는 선으로 줄이고, 아래에 기록 카드의 짧은 낱말과 번호를 둡니다.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-450"><img src="./assets/roster/450.jpg" alt="XXD Panel 450 · 형광 도트 글자" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-450"><strong>450</strong> · 형광 도트 글자</a><br><sub>사진 속 주체를 단일한 형광 따뜻한 색으로 오려 내 차가운 회색 위의 검은 도트 글자에 엮습니다.</sub></td>
+  </tr>
+</table>
+
+</details>
+
+<details>
+<summary><strong>451–472</strong></summary>
+
+<table>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-451"><img src="./assets/roster/451.jpg" alt="XXD Panel 451 · 등각 단면도" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-451"><strong>451</strong> · 등각 단면도</a><br><sub>사진 속 주체를 단색 등각 선화로 줄이고, 왼쪽 색띠와 규격표로 균형을 잡습니다.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-452"><img src="./assets/roster/452.jpg" alt="XXD Panel 452 · 반전 줄무늬표" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-452"><strong>452</strong> · 반전 줄무늬표</a><br><sub>사진의 주체와 사물을 따뜻한 흰 바탕의 빗축 줄무늬 아이콘으로 모으고, 가운데를 양음으로 뒤집습니다.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-453"><img src="./assets/roster/453.jpg" alt="XXD Panel 453 · 여섯 칸 소멸" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-453"><strong>453</strong> · 여섯 칸 소멸</a><br><sub>사진의 주체를 한 색 띠 속 흰 실루엣으로 줄이고, 칸마다 부서뜨려 기하학적 면으로 녹입니다.</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-454"><img src="./assets/roster/454.jpg" alt="XXD Panel 454 · 점선 상형" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-454"><strong>454</strong> · 점선 상형</a><br><sub>사진 속 주체와 동작과 사물을 단색 상형으로 모아 점선 꺾은선으로 잇습니다.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-455"><img src="./assets/roster/455.jpg" alt="XXD Panel 455 · 바둑판 픽셀" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-455"><strong>455</strong> · 바둑판 픽셀</a><br><sub>사진 속 주체를 차가운 흰 화면 위의 초기 컴퓨터 비트맵으로 모으고, 중심축에 격자 덩어리를 놓습니다.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-456"><img src="./assets/roster/456.jpg" alt="XXD Panel 456 · 흰 실루엣 색면" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-456"><strong>456</strong> · 흰 실루엣 색면</a><br><sub>사진 속 주체를 순백 실루엣으로 누르고, 따뜻한 기하 색면으로 잡지 표지처럼 구성합니다.</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-457"><img src="./assets/roster/457.jpg" alt="XXD Panel 457 · 칸 단면도" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-457"><strong>457</strong> · 칸 단면도</a><br><sub>주체와 전형적인 물건을 대칭의 흰 형태로 모아 단색 바탕에서 칸으로 나눕니다.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-458"><img src="./assets/roster/458.jpg" alt="XXD Panel 458 · 형광 빗금" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-458"><strong>458</strong> · 형광 빗금</a><br><sub>사진 속 주체를 직선과 원과 반원호로 줄여 형광 빗금의 색면 위에 올립니다.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-459"><img src="./assets/roster/459.jpg" alt="XXD Panel 459 · 베이지 가로띠" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-459"><strong>459</strong> · 베이지 가로띠</a><br><sub>사진의 주체와 공간을 따뜻한 베이지 바탕의 단단한 색띠로 모읍니다.</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-460"><img src="./assets/roster/460.jpg" alt="XXD Panel 460 · 담채 안내도" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-460"><strong>460</strong> · 담채 안내도</a><br><sub>사진의 위쪽은 두고, 아래쪽을 담채 평칠의 선묘 안내도로 바꿉니다.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-461"><img src="./assets/roster/461.jpg" alt="XXD Panel 461 · 단면 칸막이" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-461"><strong>461</strong> · 단면 칸막이</a><br><sub>위는 사진을 두고, 아래는 들쭉날쭉한 칸으로 잘라 작은 일상을 담고, 간판형 제목을 받칩니다.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-462"><img src="./assets/roster/462.jpg" alt="XXD Panel 462 · 겹친 선망" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-462"><strong>462</strong> · 겹친 선망</a><br><sub>사진의 주체를 판과 가는 막대로 모아, 색 선망을 겹쳐 굵은 검은 지평선 위에 세웁니다.</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-463"><img src="./assets/roster/463.jpg" alt="XXD Panel 463 · 온회색 음형" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-463"><strong>463</strong> · 온회색 음형</a><br><sub>사진 속 주체를 따뜻한 회색 바탕 위의 단색 기하 조각으로 모으고, 바탕색이 부피를 채웁니다.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-464"><img src="./assets/roster/464.jpg" alt="XXD Panel 464 · 노드선 실루엣" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-464"><strong>464</strong> · 노드선 실루엣</a><br><sub>사진 속 주체를 짙은 검은 실루엣으로 모으고, 주변 사물은 가는 선과 마디의 그물로 풉니다.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-465"><img src="./assets/roster/465.jpg" alt="XXD Panel 465 · 코발트 입면" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-465"><strong>465</strong> · 코발트 입면</a><br><sub>사진을 눈높이 정면 소경으로 모아 선명한 코발트 선으로만 그립니다.</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-466"><img src="./assets/roster/466.jpg" alt="XXD Panel 466 · 등각 절개" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-466"><strong>466</strong> · 등각 절개</a><br><sub>사진 속 공간을 위에서 열어 따뜻한 회베이지 바닥에 등각 선묘의 칸으로 놓습니다.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-467"><img src="./assets/roster/467.jpg" alt="XXD Panel 467 · 단색 입면" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-467"><strong>467</strong> · 단색 입면</a><br><sub>사진을 따뜻한 회색 바탕의 단색 정면 선묘로 줄이고, 제목 글자를 사물 위에 다시 새깁니다.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-468"><img src="./assets/roster/468.jpg" alt="XXD Panel 468 · 음각 점판" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-468"><strong>468</strong> · 음각 점판</a><br><sub>사진 속 주체를 따뜻한 미색 바탕의 단색 기하 형태로 모으고, 파낸 흰 선과 점으로 새깁니다.</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-469"><img src="./assets/roster/469.jpg" alt="XXD Panel 469 · 한 줄 세 장면" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-469"><strong>469</strong> · 한 줄 세 장면</a><br><sub>사진을 한 지평선 위의 단색 세 장면으로 줄이고, 아래에 굵은 둥근 글자를 둡니다.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-470"><img src="./assets/roster/470.jpg" alt="XXD Panel 470 · 주홍 선묘" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-470"><strong>470</strong> · 주홍 선묘</a><br><sub>아래쪽을 따뜻한 베이지 바탕 위의 작은 주홍 선묘로 바꿉니다.</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-471"><img src="./assets/roster/471.jpg" alt="XXD Panel 471 · 엇단 등각" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-471"><strong>471</strong> · 엇단 등각</a><br><sub>위쪽은 사진을 두고, 아래쪽은 따뜻한 흰 바탕의 단색 등각 엇단으로 다시 그립니다.</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-472"><img src="./assets/roster/472.jpg" alt="XXD Panel 472 · 차가운 흰 겹선" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-472"><strong>472</strong> · 차가운 흰 겹선</a><br><sub>사진을 차가운 흰 바탕의 단색 선으로 모아 밝은 도시 전경으로 겹칩니다.</sub></td>
   </tr>
 </table>
 

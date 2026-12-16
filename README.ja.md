@@ -2,7 +2,7 @@
 
 # XXD Panel All｜スタイル総合カタログ
 
-**427 種類の写真スタイルの総合入口。写真と用途を伝えれば、スタイル選び、比較、一括生成を手伝います。**
+**472 種類の写真スタイルの総合入口。写真と用途を伝えれば、スタイル選び、比較、一括生成を手伝います。**
 
 <a href="README.md">简体中文</a> · <a href="README.en.md">English</a> · <strong>日本語</strong> · <a href="README.ko.md">한국어</a> · <a href="README.ar.md">العربية</a>
 
@@ -18,7 +18,7 @@
 
 ## これは何か
 
-XXD Panel は、写真をポスター、イラスト、壁紙に描き直す AI Skill のシリーズで、番号ごとに 1 つのスタイルがあり、現在 427 個、それぞれ独立しています。`xxd-panel-all` はその総合入口で、Claude Code や Codex など Skills 対応のエージェントで使えます：
+XXD Panel は、写真をポスター、イラスト、壁紙に描き直す AI Skill のシリーズで、番号ごとに 1 つのスタイルがあり、現在 472 個、それぞれ独立しています。`xxd-panel-all` はその総合入口で、Claude Code や Codex など Skills 対応のエージェントで使えます：
 
 - **選ぶ：** 写真やテーマを渡すと、インストール済みのスタイルから 1 つか 3 つを、その写真に合う理由とともに勧めます。
 - **比べる：** 同じ写真を複数のスタイルで 1 枚ずつ作り、並べて見比べられます。
@@ -72,7 +72,7 @@ for n in 001 062 350; do npx skills add https://github.com/nevertoday/xxd-panel-
 
 ## 全スタイル
 
-全 427 個。各画像はそのスタイルの左右比較サンプル 1 枚です（左が写真、右がデザイン）。クリックするとリポジトリが開き、ほかのサンプルや使い方を見られます。
+全 472 個。各画像はそのスタイルの左右比較サンプル 1 枚です（左が写真、右がデザイン）。クリックするとリポジトリが開き、ほかのサンプルや使い方を見られます。
 
 <!-- xxd-soldier-roster:start -->
 
@@ -813,7 +813,7 @@ for n in 001 062 350; do npx skills add https://github.com/nevertoday/xxd-panel-
 </details>
 
 <details>
-<summary><strong>401–427</strong></summary>
+<summary><strong>401–450</strong></summary>
 
 <table>
   <tr>
@@ -860,6 +860,91 @@ for n in 001 062 350; do npx skills add https://github.com/nevertoday/xxd-panel-
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-425"><img src="./assets/roster/425.jpg" alt="XXD Panel 425 · 拓染の小景" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-425"><strong>425</strong> · 拓染の小景</a><br><sub>写真の質感を斜めに広がる拓染風の色面にし、暖かな紙色に小さな景を添えます。</sub></td>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-426"><img src="./assets/roster/426.jpg" alt="XXD Panel 426 · クレヨンのひとこと" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-426"><strong>426</strong> · クレヨンのひとこと</a><br><sub>写真を上に残し、下には主体を揺れるクレヨン線で描き、一か所だけ鮮やかに彩ります。</sub></td>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-427"><img src="./assets/roster/427.jpg" alt="XXD Panel 427 · 表面の中景" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-427"><strong>427</strong> · 表面の中景</a><br><sub>主体の表面を拡大した背景に、全体の切り抜きを中央に重ねます。</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-428"><img src="./assets/roster/428.jpg" alt="XXD Panel 428 · 二色の記念印" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-428"><strong>428</strong> · 二色の記念印</a><br><sub>写真の主体を暖かな灰白の方形印にまとめ、冷色は文字と線、暖色は主体に使います。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-429"><img src="./assets/roster/429.jpg" alt="XXD Panel 429 · 木版の半券" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-429"><strong>429</strong> · 木版の半券</a><br><sub>写真の主体を白黒の木版に刻み、ミシン目の白い半券にして黒地に浮かせます。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-430"><img src="./assets/roster/430.jpg" alt="XXD Panel 430 · 墨筆の黄暦" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-430"><strong>430</strong> · 墨筆の黄暦</a><br><sub>写真の上半分を残し、下を白地の墨筆黄暦にして、主体を墨の影にまとめます。</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-431"><img src="./assets/roster/431.jpg" alt="XXD Panel 431 · 色地の白カード" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-431"><strong>431</strong> · 色地の白カード</a><br><sub>写真の主体を二色の平塗りにし、鮮やかな色地に浮く白いカードへまとめます。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-432"><img src="./assets/roster/432.jpg" alt="XXD Panel 432 · 粘土の起動画面" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-432"><strong>432</strong> · 粘土の起動画面</a><br><sub>写真の下半分を光沢のある粘土の記号にし、ドット文字と斜めの文字帯を添えます。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-433"><img src="./assets/roster/433.jpg" alt="XXD Panel 433 · 線刻の角印" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-433"><strong>433</strong> · 線刻の角印</a><br><sub>写真の主体を角印の幾何紋にまとめ、太い陽刻線を別の色の点描の上に重ねます。</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-434"><img src="./assets/roster/434.jpg" alt="XXD Panel 434 · 目打ち淡彩" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-434"><strong>434</strong> · 目打ち淡彩</a><br><sub>写真の場面を淡い水彩の目打ち切手に収め、月の消印と短い注を添えます。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-435"><img src="./assets/roster/435.jpg" alt="XXD Panel 435 · 淡い格子のシルエット" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-435"><strong>435</strong> · 淡い格子のシルエット</a><br><sub>上半分に写真を残し、下半分では被写体を同色の淡い格子の上の塗りつぶしの影にします。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-436"><img src="./assets/roster/436.jpg" alt="XXD Panel 436 · カプセルのラベル" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-436"><strong>436</strong> · カプセルのラベル</a><br><sub>上半分は写真のまま、下半分は冷たい白地の方眼に、物を平たいシールとカプセルの色帯へ収めます。</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-437"><img src="./assets/roster/437.jpg" alt="XXD Panel 437 · 中抜きの単線" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-437"><strong>437</strong> · 中抜きの単線</a><br><sub>上半分は写真のまま、下半分は純白の地に浮かぶ中抜きの単線と、重ねた心の声になります。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-438"><img src="./assets/roster/438.jpg" alt="XXD Panel 438 · 群青の空線" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-438"><strong>438</strong> · 群青の空線</a><br><sub>写真の主体と隣の一つを、群青一色の開いた線描にし、小さなゲーム画面のような短いセリフを添えます。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-439"><img src="./assets/roster/439.jpg" alt="XXD Panel 439 · 地平線の問答" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-439"><strong>439</strong> · 地平線の問答</a><br><sub>写真の人や物を話せる簡筆にし、波打つ地平線の上で問いと答えにします。</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-440"><img src="./assets/roster/440.jpg" alt="XXD Panel 440 · はさみ切りシール" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-440"><strong>440</strong> · はさみ切りシール</a><br><sub>写真の物と動作と場面を、白い地の上の素朴なシールの小さな塊にします。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-441"><img src="./assets/roster/441.jpg" alt="XXD Panel 441 · 点目の色帯" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-441"><strong>441</strong> · 点目の色帯</a><br><sub>写真の主体と典型的な物を、丸い点目のキャラクターにして、色帯から上半身だけ出します。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-442"><img src="./assets/roster/442.jpg" alt="XXD Panel 442 · 同心環の小像" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-442"><strong>442</strong> · 同心環の小像</a><br><sub>写真の主体を小さなつや消しの像に縮め、薄い暖灰の同心環の中央に立たせます。</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-443"><img src="./assets/roster/443.jpg" alt="XXD Panel 443 · 円盤のシルエット" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-443"><strong>443</strong> · 円盤のシルエット</a><br><sub>写真の主体を単色のシルエットに切り、暖かな白地の硬い円盤へ斜めに重ねます。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-444"><img src="./assets/roster/444.jpg" alt="XXD Panel 444 · アーチ窓の白軌道" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-444"><strong>444</strong> · アーチ窓の白軌道</a><br><sub>写真でいちばん気配の強い断片を近黒のアーチ窓に切り取り、細い白い軌道を斜めに通します。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-445"><img src="./assets/roster/445.jpg" alt="XXD Panel 445 · 朱の巨大数字" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-445"><strong>445</strong> · 朱の巨大数字</a><br><sub>上に写真を残し、下を白い地の朱色日めくりにして、左に巨大な数字を置きます。</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-446"><img src="./assets/roster/446.jpg" alt="XXD Panel 446 · 枠の名簿" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-446"><strong>446</strong> · 枠の名簿</a><br><sub>写真の物を同じ大きさの単色線描の枠に分け、名札のような縦書きを添えます。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-447"><img src="./assets/roster/447.jpg" alt="XXD Panel 447 · 輪字の破枠" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-447"><strong>447</strong> · 輪字の破枠</a><br><sub>写真を中央の小さな白黒に切り、クリーム色の輪書きが枠を破って横切ります。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-448"><img src="./assets/roster/448.jpg" alt="XXD Panel 448 · 暖白の二色格子" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-448"><strong>448</strong> · 暖白の二色格子</a><br><sub>写真を暖白の地の二色小画面に分け、塗りと余白を市松に並べます。</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-449"><img src="./assets/roster/449.jpg" alt="XXD Panel 449 · 中空の震え線" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-449"><strong>449</strong> · 中空の震え線</a><br><sub>写真の主体を、中の空いた震える線にまとめ、下に記録カードの短い語と番号を置きます。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-450"><img src="./assets/roster/450.jpg" alt="XXD Panel 450 · 蛍光ドット文字" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-450"><strong>450</strong> · 蛍光ドット文字</a><br><sub>写真の主体を単一の蛍光暖色で切り抜き、冷たい灰地の黒いドット文字に絡めます。</sub></td>
+  </tr>
+</table>
+
+</details>
+
+<details>
+<summary><strong>451–472</strong></summary>
+
+<table>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-451"><img src="./assets/roster/451.jpg" alt="XXD Panel 451 · 等角断面" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-451"><strong>451</strong> · 等角断面</a><br><sub>写真の主体を単色の等角線画にまとめ、左端の色帯と仕様表で釣り合わせます。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-452"><img src="./assets/roster/452.jpg" alt="XXD Panel 452 · 反転の縞札" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-452"><strong>452</strong> · 反転の縞札</a><br><sub>写真の主体と物を、暖かい白地の斜軸測の縞アイコンにまとめ、中央を正負で反転させます。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-453"><img src="./assets/roster/453.jpg" alt="XXD Panel 453 · 六コマ溶解" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-453"><strong>453</strong> · 六コマ溶解</a><br><sub>写真の主体を単色の横帯に白抜きのシルエットで収め、コマごとに崩して幾何の面へ溶かします。</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-454"><img src="./assets/roster/454.jpg" alt="XXD Panel 454 · 点線の象形" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-454"><strong>454</strong> · 点線の象形</a><br><sub>写真の主体と動作と物を一色の象形にまとめ、点線の折れ線でつなぎます。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-455"><img src="./assets/roster/455.jpg" alt="XXD Panel 455 · 市松の画素" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-455"><strong>455</strong> · 市松の画素</a><br><sub>写真の主体を冷たい白地の初期パソコン画素にまとめ、中軸へ整った格子の塊を置きます。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-456"><img src="./assets/roster/456.jpg" alt="XXD Panel 456 · 白い剪影色面" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-456"><strong>456</strong> · 白い剪影色面</a><br><sub>写真の主体を純白の負形にし、暖色の幾何色面で雑誌の表紙のように組みます。</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-457"><img src="./assets/roster/457.jpg" alt="XXD Panel 457 · 仕切り断面" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-457"><strong>457</strong> · 仕切り断面</a><br><sub>主体と典型的な物を対称の白い形にまとめ、一色の色面で仕切ります。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-458"><img src="./assets/roster/458.jpg" alt="XXD Panel 458 · 蛍光斜線" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-458"><strong>458</strong> · 蛍光斜線</a><br><sub>写真の主体を直線と円と半円弧にまとめ、蛍光の斜線で織った色面の上に置きます。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-459"><img src="./assets/roster/459.jpg" alt="XXD Panel 459 · ベージュ横帯" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-459"><strong>459</strong> · ベージュ横帯</a><br><sub>写真の主体と空間を、暖かいベージュ地の硬いかど色帯にまとめます。</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-460"><img src="./assets/roster/460.jpg" alt="XXD Panel 460 · 淡彩案内図" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-460"><strong>460</strong> · 淡彩案内図</a><br><sub>写真の上半分を残し、下半分を淡彩の平塗り線描で案内図にします。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-461"><img src="./assets/roster/461.jpg" alt="XXD Panel 461 · 断面の小部屋" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-461"><strong>461</strong> · 断面の小部屋</a><br><sub>写真を上に残し、下を高低の小部屋に切って、店先の題字を台座にします。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-462"><img src="./assets/roster/462.jpg" alt="XXD Panel 462 · 透かし線網" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-462"><strong>462</strong> · 透かし線網</a><br><sub>写真の主体を板と細い棒にまとめ、色の線網を透かして太い黒の地平線の上に立たせます。</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-463"><img src="./assets/roster/463.jpg" alt="XXD Panel 463 · 暖灰の負形" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-463"><strong>463</strong> · 暖灰の負形</a><br><sub>写真の主体を暖かい灰の地の上の単色幾何のかけらにまとめ、地の色で体積を補います。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-464"><img src="./assets/roster/464.jpg" alt="XXD Panel 464 · 線網の黒影" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-464"><strong>464</strong> · 線網の黒影</a><br><sub>写真の主体を濃い黒のシルエットに収め、周りの物を細い線と節点の網にほどきます。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-465"><img src="./assets/roster/465.jpg" alt="XXD Panel 465 · コバルト立面" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-465"><strong>465</strong> · コバルト立面</a><br><sub>写真を目線の正面小景にまとめ、鮮やかなコバルトブルーの均一な線だけで描きます。</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-466"><img src="./assets/roster/466.jpg" alt="XXD Panel 466 · 軸測の小間" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-466"><strong>466</strong> · 軸測の小間</a><br><sub>写真の空間を上から切り開き、暖かな灰ベージュの地に等軸測の白描で置きます。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-467"><img src="./assets/roster/467.jpg" alt="XXD Panel 467 · 単色の立面" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-467"><strong>467</strong> · 単色の立面</a><br><sub>写真を暖灰の地の単色正面線描にまとめ、題字を物の上に繰り返します。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-468"><img src="./assets/roster/468.jpg" alt="XXD Panel 468 · 陰刻の点版" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-468"><strong>468</strong> · 陰刻の点版</a><br><sub>写真の主体を、暖かい生成り地の単色の幾何にまとめ、白抜きの線と点で刻みます。</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-469"><img src="./assets/roster/469.jpg" alt="XXD Panel 469 · 一本線の三景" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-469"><strong>469</strong> · 一本線の三景</a><br><sub>写真を、一本の地平線に並ぶ三つの単色線画にし、下に太い丸字を置きます。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-470"><img src="./assets/roster/470.jpg" alt="XXD Panel 470 · 朱線スケッチ" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-470"><strong>470</strong> · 朱線スケッチ</a><br><sub>下半分を、暖かなベージュ地の小さな朱色の線描にします。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-471"><img src="./assets/roster/471.jpg" alt="XXD Panel 471 · ずれ段の等角" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-471"><strong>471</strong> · ずれ段の等角</a><br><sub>写真の上半分を残し、下半分を暖白地の単色等角のずれ段に描き換えます。</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-472"><img src="./assets/roster/472.jpg" alt="XXD Panel 472 · 冷白の重ね線" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-472"><strong>472</strong> · 冷白の重ね線</a><br><sub>写真を冷たい白地の等幅単色線画にまとめ、明るい都市の全景へ重ねます。</sub></td>
   </tr>
 </table>
 

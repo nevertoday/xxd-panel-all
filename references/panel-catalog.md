@@ -431,6 +431,51 @@ Use this index only to search, compare, and route. These summaries are not gener
 | 425 | 拓染小景 | 细密纹理拓染、撕边拼贴色块、暖白纸面与罩染、斜向留白框景、微缩工笔点景 |
 | 426 | 蜡笔心语 | 颤动蜡笔线、暖象牙白底、留白主体、单处鲜亮点染、绘本式小字 |
 | 427 | 幽面图心 | 主体表面微距底图、中央完整主体剪影、低调深色色场、细线框与竖排标题、粉彩字线对比 |
+| 428 | 双色钤印 | 冷暖双色专色方印、斜向错位的几何大形、点画飞白与平行线带、暖灰白底与宽页边、展签式图注 |
+| 429 | 木刻票根 | 黑白木刻刀刻、齿孔白票反白、纯黑底无灰阶、右主票左三连、电影票式编号 |
+| 430 | 墨笔黄历 | 实心墨剪影、反白线显形、手绘黄历格栅、纯白底黑白墨笔、栏目批注配英文词 |
+| 431 | 色底白卡 | 双色硬边平涂大形、鲜亮色底上的白卡片、互补色错位硬投影、圆角胶囊模块、票据式展签标题 |
+| 432 | 黏土开机 | 光泽黏土中心符号、像素体素图标、主色阶梯等轴点阵字、斜向交叉的循环字带、冷白渐变与开机屏标题 |
+| 433 | 线刻方章 | 互补色线刻方章、阳刻粗线压点描大形、盖章飞白、暖浅灰白底与匀齐页边、沿弧小字与章下展签 |
+| 434 | 齿孔淡彩 | 钢笔齿孔框、湿画淡彩与墨点、破框的邮戳注销线、高调同类色淡彩、手账页边短注 |
+| 435 | 浅格剪影 | 同色浅底上的实心剪影、发丝细线切出的不等模块、大号编号与主形左右配重、中调含灰的弱对比、规格卡式小字与疏排英文 |
+| 436 | 胶囊标签贴 | 冷白底浅细方格、扁平贴纸等粗黑描边、胶囊色带与歪斜标签、高调粉彩冷暖对照、闪光符号对角配重、清单题签式标签字 |
+| 437 | 空心单线 | 等粗微颤的空心单线、一处实心墨块、隔隙悬浮的简笔、纯白底与大留白、叠写的波浪号心声 |
+| 438 | 群青空线 | 电光群青等粗单线、轮廓留空与点阵、一处乱线重色、冷灰底上的小簇留白、小游戏屏幕对白 |
+| 439 | 问答地平 | 等粗稚拙单线、纯白底上的黑白、波浪地平线上的简笔、一问一答小气泡、地平线下的引号小字、局部实黑与反白字 |
+| 440 | 剪边四贴 | 颤笔黑色单线、剪刀直切的柔色衬底、高调粉彩与补色点缀、错位田字格小簇、色条手写物件形容词 |
+| 441 | 点眼色带 | 圆钝点眼的憨趣角色、等粗黑线与硬边平涂、底部色带遮住下半身、高调浅底对高纯色带、手账随记与同色标题 |
+| 442 | 同心微塑 | 哑光单色黏土小像、黑白同心环平面、浅暖灰无缝色域、脚下镜面倒影、极粗到极细的短标题 |
+| 443 | 剪影圆盘 | 单色高反差剪影、硬边平涂圆盘、发丝线与斜线排线、暖白底与单一饱和色、左缘竖题与出血色条、图纸式序号图注 |
+| 444 | 拱窗白轨 | 近黑底上的拱形窗、斜穿的细白椭圆轨道、星芒与喷溅细白点、窗内含灰的照片色、描空块面大标题、唱片侧标式随手记 |
+| 445 | 朱红巨号 | 单一朱红平涂、巨大阿拉伯数字、回纹框与分栏表格、格内单线小图、旧台历页小字 |
+| 446 | 框格名册 | 同大单色线描方框、平涂与斜向排线、缺格靠左上、出血斜线圆块、工牌式竖排小字 |
+| 447 | 圈字破框 | 居中黑白小相片、奶油白连笔破框、含灰中调单色底、对角错落的手账小字、唱片封套式拼贴 |
+| 448 | 暖白双色格 | 暖白底上的双色小格、冷色颤动的单线框、满色与留白交错、马克笔平涂配彩铅干擦、上下拆开的随笔小字 |
+| 449 | 空心颤线 | 颤笔单线空心大形、纯白底上的零填色、等距竖列与大留白、档案编号与物件短词、稚拙而理性的手绘 |
+| 450 | 荧光穿字 | 单一荧光暖色抠像、冷灰中调底与纯黑、点阵等宽字前后穿插、中轴断开的展签字、空白多于图文 |
+| 451 | 等轴剖视 | 单色等轴测线稿、局部剖视与引线圆点、发丝线模块网格、左缘高纯度色带、规格档案式铭牌字 |
+| 452 | 反相条纹标 | 斜轴测小图标、居中正负反相、粗黑轮廓与黑侧面、照片色平行条纹、暖白底宽页边、档案编号侧标 |
+| 453 | 六格消融 | 六格反白剪影、单色专色横带、像素化碎裂消融、高调冷灰白底、出头交叉线框题签 |
+| 454 | 虚点象形 | 单色象形剪影、等距虚点引导线、细线框标、浅冷灰白底、左上折向右下 |
+| 455 | 棋盘碎块 | 早期电脑位图像素、棋盘格代替明暗、中轴上的规则网格块、冷色阶梯线与暖色点睛、纯白冷底上的中央小簇 |
+| 456 | 白剪影色块 | 纯白负形、直线圆弧斜切色块、低明度暖调底、硬边平涂与图底互叠、刊名标题与竖排导语 |
+| 457 | 剖视分格 | 满版单色色场、对称反白大形、剖切分格与同色简笔、重心下沉、底边出血、展签式反白细字 |
+| 458 | 荧光排线 | 等宽黑色单线、斜排线与菱形网线、荧光硬边色面、冷灰白底与大留白、同笔一行题签 |
+| 459 | 暖米横带 | 暖米色浅底、硬边平涂色块、同一基线横带、微小人物剪影、窄长居中标题 |
+| 460 | 淡彩导览 | 等粗单线封边、无渐变硬边平涂、高调粉彩邻近色、谷形起伏景物带、标题、副题与气泡对白 |
+| 461 | 剖面格群 | 高低错落的咬合隔间、黑墨单线与点描阴影、少数铺色其余透底、参差剪影与骑边小物、同宽的店招题签 |
+| 462 | 线网透叠 | 多色线网透叠、板片与细杆、黑线压骨、粗黑地平线、冷灰白底与左侧重簇 |
+| 463 | 暖灰负形 | 暖浅灰底、单色深浅两阶、图底反转补体、硬边几何碎片、中央小簇大留白 |
+| 464 | 线网剪影 | 浓黑硬边剪影、细线节点网、暖沙米色底、反白点刻、暖色小圆点、无字宽留白 |
+| 465 | 钴蓝立面 | 鲜亮钴蓝等粗单线、平视正立面小景、尺规直线对涂鸦线、点描斜投影、店招式题签 |
+| 466 | 剖切格间 | 等轴测剖切小间、针管笔等粗单线、大块立面留白、暖灰米色底、斜立面透视题签 |
+| 467 | 单色立面 | 等线宽单线正立面、暖灰米色底、照片取色的饱和墨、网格与硬边平涂、宽扁标题印回物件 |
+| 468 | 阴刻点阵 | 暖白底上的单色硬边平涂、阴刻反白结构线、点阵明暗、几何大形与碎叶剪影、工程图签式微字 |
+| 469 | 单线三景 | 等粗单色单线、同一地平线的三段小景、浅暖底与开放轮廓、居中的粗圆字标、一行两字图注 |
+| 470 | 朱红速写 | 朱红颤线轮廓、暖米底与大留白、断笔和短划速记、斜侧透视的小簇、少量实心平涂 |
+| 471 | 错层等轴 | 单色等轴错层、悬浮微缩平台、等粗单线与平涂、同色坐标网格、刊头标题与自嘲旁白 |
+| 472 | 冷白叠线 | 冷白底单色线描、等宽单线与局部实心、前中后景纵向层叠、中轴对称与框中框、实心标题与底部展签、轻快的城市图鉴 |
 
 ## Latest repositories
 
@@ -681,6 +726,51 @@ Use this index only to search, compare, and route. These summaries are not gener
 - [Panel 425](https://github.com/nevertoday/xxd-panel-425)
 - [Panel 426](https://github.com/nevertoday/xxd-panel-426)
 - [Panel 427](https://github.com/nevertoday/xxd-panel-427)
+- [Panel 428](https://github.com/nevertoday/xxd-panel-428)
+- [Panel 429](https://github.com/nevertoday/xxd-panel-429)
+- [Panel 430](https://github.com/nevertoday/xxd-panel-430)
+- [Panel 431](https://github.com/nevertoday/xxd-panel-431)
+- [Panel 432](https://github.com/nevertoday/xxd-panel-432)
+- [Panel 433](https://github.com/nevertoday/xxd-panel-433)
+- [Panel 434](https://github.com/nevertoday/xxd-panel-434)
+- [Panel 435](https://github.com/nevertoday/xxd-panel-435)
+- [Panel 436](https://github.com/nevertoday/xxd-panel-436)
+- [Panel 437](https://github.com/nevertoday/xxd-panel-437)
+- [Panel 438](https://github.com/nevertoday/xxd-panel-438)
+- [Panel 439](https://github.com/nevertoday/xxd-panel-439)
+- [Panel 440](https://github.com/nevertoday/xxd-panel-440)
+- [Panel 441](https://github.com/nevertoday/xxd-panel-441)
+- [Panel 442](https://github.com/nevertoday/xxd-panel-442)
+- [Panel 443](https://github.com/nevertoday/xxd-panel-443)
+- [Panel 444](https://github.com/nevertoday/xxd-panel-444)
+- [Panel 445](https://github.com/nevertoday/xxd-panel-445)
+- [Panel 446](https://github.com/nevertoday/xxd-panel-446)
+- [Panel 447](https://github.com/nevertoday/xxd-panel-447)
+- [Panel 448](https://github.com/nevertoday/xxd-panel-448)
+- [Panel 449](https://github.com/nevertoday/xxd-panel-449)
+- [Panel 450](https://github.com/nevertoday/xxd-panel-450)
+- [Panel 451](https://github.com/nevertoday/xxd-panel-451)
+- [Panel 452](https://github.com/nevertoday/xxd-panel-452)
+- [Panel 453](https://github.com/nevertoday/xxd-panel-453)
+- [Panel 454](https://github.com/nevertoday/xxd-panel-454)
+- [Panel 455](https://github.com/nevertoday/xxd-panel-455)
+- [Panel 456](https://github.com/nevertoday/xxd-panel-456)
+- [Panel 457](https://github.com/nevertoday/xxd-panel-457)
+- [Panel 458](https://github.com/nevertoday/xxd-panel-458)
+- [Panel 459](https://github.com/nevertoday/xxd-panel-459)
+- [Panel 460](https://github.com/nevertoday/xxd-panel-460)
+- [Panel 461](https://github.com/nevertoday/xxd-panel-461)
+- [Panel 462](https://github.com/nevertoday/xxd-panel-462)
+- [Panel 463](https://github.com/nevertoday/xxd-panel-463)
+- [Panel 464](https://github.com/nevertoday/xxd-panel-464)
+- [Panel 465](https://github.com/nevertoday/xxd-panel-465)
+- [Panel 466](https://github.com/nevertoday/xxd-panel-466)
+- [Panel 467](https://github.com/nevertoday/xxd-panel-467)
+- [Panel 468](https://github.com/nevertoday/xxd-panel-468)
+- [Panel 469](https://github.com/nevertoday/xxd-panel-469)
+- [Panel 470](https://github.com/nevertoday/xxd-panel-470)
+- [Panel 471](https://github.com/nevertoday/xxd-panel-471)
+- [Panel 472](https://github.com/nevertoday/xxd-panel-472)
 
 - [Panel 180 · 复古圆章旅行手账志](https://github.com/nevertoday/xxd-panel-180)
 
@@ -759,7 +849,7 @@ Use this index only to search, compare, and route. These summaries are not gener
 - [Panel 157 · 文物墨拓留白志](https://github.com/nevertoday/xxd-panel-157)
 - [Panel 158 · 纸本综合拼贴志](https://github.com/nevertoday/xxd-panel-158)
 
-This catalog contains 427 entries covering numbers 001–427. Panels 159–175 are packaged without generated sample artwork; actual runtime availability still depends on installed Skills.
+This catalog contains 472 entries covering numbers 001–472. Panels 159–175 are packaged without generated sample artwork; actual runtime availability still depends on installed Skills.
 
 ## Matching guidance
 
