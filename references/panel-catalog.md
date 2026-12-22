@@ -476,6 +476,27 @@ Use this index only to search, compare, and route. These summaries are not gener
 | 470 | 朱红速写 | 朱红颤线轮廓、暖米底与大留白、断笔和短划速记、斜侧透视的小簇、少量实心平涂 |
 | 471 | 错层等轴 | 单色等轴错层、悬浮微缩平台、等粗单线与平涂、同色坐标网格、刊头标题与自嘲旁白 |
 | 472 | 冷白叠线 | 冷白底单色线描、等宽单线与局部实心、前中后景纵向层叠、中轴对称与框中框、实心标题与底部展签、轻快的城市图鉴 |
+| 473 | 白缝彩纹 | 纯白底民俗几何、放射扇与菱格点阵、白缝镂空逐格跳色、无轮廓硬边平涂、顶部极细淡彩波浪线、重心下沉无字留白 |
+| 476 | 颤线错色 | 颤抖断续黑墨单线、内廓留空与错位平涂、高调粉彩溢边点亮、中央小簇与大片纯白、微拱弧线手账短标题 |
+| 477 | 回环分镜 | 暖白极简矢量信息图、错落圆角分镜框、连续回环串联细线、无彩淡块与单一鲜亮点、展签字体与勾选图注表 |
+| 478 | 扁笔框格 | 浅暖平底单色徽章、扁笔粗细抽象主形、遇形断线的细线框格、顶角对称星标、中央小簇与大面积留白、铭牌式标题与档案注释 |
+| 484 | 叠色拼块 | 纯白底包豪斯几何、无轮廓硬边平涂、相交叠色与嵌套圆点、水平中轴齐底小簇、右旁竖排书脊微字 |
+| 485 | 斜切点彩 | 斜切撞色双色域、极细透底墨线、硬边平涂与点彩渐隐、高调明快强对比、展签标题与环形徽标、双线竖框档案编号 |
+| 486 | 脱框色块简笔 | 纯白底粗黑等线简笔、错位脱框折角硬边色块、空隙里的无填色小符号、高调鲜亮的有限强对比分色、隐性网格与对角箭头骨架、居中展签标题与左下档案号 |
+| 474 | 彩块拱格 | 纯白外框套暖白底、层叠矩形与拱形格室、无轮廓硬边平涂与干擦罩染、鲜亮高纯冷暖强对比、框中框中轴对称分格、白框四边标牌展签小字 |
+| 475 | 暖白影面 | 暖白底负空间矢量、无描边硬边平涂、受光留白与阴影切面、高饱和单色阶梯、中央小簇无字大留白 |
+| 479 | 标尺色块 | 暖白底硬边平涂、矢量锚点框与斜线标尺带、角度弧与导向虚线、高纯鲜亮冷暖撞色、对角非对称网格构图、粗重标题与撞色指针浮标 |
+| 480 | 几何剪贴页 | 暖白底几何剪贴、曲直对置的梯形与圆弧、无轮廓硬边实色叠压、高调粉彩与鲜亮点缀、中轴偏下小块与宽页边、对角书脊展签式排字 |
+| 481 | 折面切片 | 纯白底折面切片、悬浮多边形轴测体块、无轮廓平涂与锐利投影、高明度冷暖色面对置、底部重色暗面、左上细框展签标题 |
+| 482 | 色场正负形 | 饱和纯色场满版出血、硬边平涂几何剪影、垂直浅亮负空间、底色反透细线与微倾线、深色底带与书脊排字 |
+| 483 | 白缝黑块 | 纯白底斜轴测黑块、无描边负空间白缝、紧行距跨缝叠字、高调黑白配单亮色、左下重心与左上整片留白、阶梯标题与展签图录字 |
+| 487 | 叠圆波条 | 纯白底无轮廓平涂、叠圆波状横条阵列、异色圆点与顶端尖芒、分裂互补鲜亮撞色、双栏非对称网格、竖排书脊标题与展签 |
+| 488 | 反白木刻 | 暖白底北欧木刻、微斜单色实色块、阴刻反白与正形反刻、钝切刀痕与干擦透底、左对齐画册扉页字、质朴现代民艺 |
+| 489 | 双色剖面 | 高明度鲜亮纯色底、纯白几何大形与梯形基座、错落正交分格与极细单线、中轴对称、仅基座出血、白字展签与档案编号 |
+| 490 | 破框平涂票券 | 无轮廓平涂圆润造型、浅底圆角票与撞色副券、主体破框与多边形角标、高纯鲜亮主色底场、中轴框中框与对角竖注、车票展签式现代平面 |
+| 491 | 绒边油画棒 | 浅暖白底油画棒、无轮廓平涂与干擦绒边、豆眼弧线拟人大形、前景斜块半掩与破框、高调鲜亮互补色、斜块上手绘下划线标题 |
+| 492 | 彩底平涂绘本 | 饱和有色纯底、无轮廓硬边平涂与干擦、同色椭圆底影、手绘格纹、散点与短虚线、中高调鲜亮纯度、中央小簇与无字宽留白 |
+| 493 | 粉彩巨物环抱 | 暖奶油底高调粉彩、无轮廓平涂与干擦柔雾、巨幅物象环抱小核心、纤细彩线内勾、中轴对称与天头符号、满版出血且不配文字 |
 
 ## Latest repositories
 
@@ -771,6 +792,27 @@ Use this index only to search, compare, and route. These summaries are not gener
 - [Panel 470](https://github.com/nevertoday/xxd-panel-470)
 - [Panel 471](https://github.com/nevertoday/xxd-panel-471)
 - [Panel 472](https://github.com/nevertoday/xxd-panel-472)
+- [Panel 473](https://github.com/nevertoday/xxd-panel-473)
+- [Panel 476](https://github.com/nevertoday/xxd-panel-476)
+- [Panel 477](https://github.com/nevertoday/xxd-panel-477)
+- [Panel 478](https://github.com/nevertoday/xxd-panel-478)
+- [Panel 484](https://github.com/nevertoday/xxd-panel-484)
+- [Panel 485](https://github.com/nevertoday/xxd-panel-485)
+- [Panel 486](https://github.com/nevertoday/xxd-panel-486)
+- [Panel 474](https://github.com/nevertoday/xxd-panel-474)
+- [Panel 475](https://github.com/nevertoday/xxd-panel-475)
+- [Panel 479](https://github.com/nevertoday/xxd-panel-479)
+- [Panel 480](https://github.com/nevertoday/xxd-panel-480)
+- [Panel 481](https://github.com/nevertoday/xxd-panel-481)
+- [Panel 482](https://github.com/nevertoday/xxd-panel-482)
+- [Panel 483](https://github.com/nevertoday/xxd-panel-483)
+- [Panel 487](https://github.com/nevertoday/xxd-panel-487)
+- [Panel 488](https://github.com/nevertoday/xxd-panel-488)
+- [Panel 489](https://github.com/nevertoday/xxd-panel-489)
+- [Panel 490](https://github.com/nevertoday/xxd-panel-490)
+- [Panel 491](https://github.com/nevertoday/xxd-panel-491)
+- [Panel 492](https://github.com/nevertoday/xxd-panel-492)
+- [Panel 493](https://github.com/nevertoday/xxd-panel-493)
 
 - [Panel 180 · 复古圆章旅行手账志](https://github.com/nevertoday/xxd-panel-180)
 
@@ -849,7 +891,7 @@ Use this index only to search, compare, and route. These summaries are not gener
 - [Panel 157 · 文物墨拓留白志](https://github.com/nevertoday/xxd-panel-157)
 - [Panel 158 · 纸本综合拼贴志](https://github.com/nevertoday/xxd-panel-158)
 
-This catalog contains 472 entries covering numbers 001–472. Panels 159–175 are packaged without generated sample artwork; actual runtime availability still depends on installed Skills.
+This catalog contains 493 entries covering numbers 001–493. Panels 159–175 are packaged without generated sample artwork; actual runtime availability still depends on installed Skills.
 
 ## Matching guidance
 
