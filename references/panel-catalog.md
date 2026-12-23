@@ -497,6 +497,27 @@ Use this index only to search, compare, and route. These summaries are not gener
 | 491 | 绒边油画棒 | 浅暖白底油画棒、无轮廓平涂与干擦绒边、豆眼弧线拟人大形、前景斜块半掩与破框、高调鲜亮互补色、斜块上手绘下划线标题 |
 | 492 | 彩底平涂绘本 | 饱和有色纯底、无轮廓硬边平涂与干擦、同色椭圆底影、手绘格纹、散点与短虚线、中高调鲜亮纯度、中央小簇与无字宽留白 |
 | 493 | 粉彩巨物环抱 | 暖奶油底高调粉彩、无轮廓平涂与干擦柔雾、巨幅物象环抱小核心、纤细彩线内勾、中轴对称与天头符号、满版出血且不配文字 |
+| 494 | 柔焦弧线图解 | 有色负空间柔雾底影、光学失焦朦胧大形、浓墨极细交错半圆弧线、高调粉彩弱对比单色统调、中轴弧组与双栏虚线网格、车票展签式瑞士档案排字 |
+| 495 | 飞白马克笔 | 亮白底与鲜亮单色、粗马克笔急促排线、干擦飞白与笔隙透白、中轴稚拙大形、错落同笔手写心声、大留白与档案微字 |
+| 496 | 单线破框 | 纯白底概念编辑插画、等粗单线与无阴影平涂、细黑几何框与破框绕线、尺度错位与拉弧牵连、高纯主色与极少纯黑、非对称大留白且不配文字 |
+| 497 | 墨线单彩 | 纯白底微颤断续墨线、单色高调粉彩与局部实黑、圆润简笔紧挨并置、中轴偏下小簇与大片留白、顶端居中同笔手写心声、诙谐日系生活志插画 |
+| 498 | 钝线跳色 | 冷白底钝拙干擦黑线、主形留空与一处撤边跳色、无轮廓叠切平涂高纯撞色、中央小簇与天头大于地脚、空白远多于图文无装饰、画下居中两行展签图注 |
+| 499 | 平涂线格图鉴 | 暖白底日式图鉴插画、无轮廓平涂与底色留空细部、单色白描几何线格、高调鲜亮限色与黑线对比、偏右十字网格与细框底栏、标本卡式标题与展签档案注 |
+| 500 | 干笔蜡彩手记 | 纯白底断续炭线、干擦排线与飞白蜡彩、微脱线与淡灰扁影、高调低纯度少许限色、左字右画中央小簇、同支炭笔微斜手账字 |
+| 501 | 黑白蜡笔小景 | 纯白底黑白蜡笔、粗钝干擦与断续飞白、黑块与空心轮廓交替、摒弃灰阶白多黑少、疏朗小簇与宽大地脚、开放单线且不配文字 |
+| 502 | 点阵抖线手账 | 暖白微点阵底色、钝笔抖线与微错位平涂、扁平简笔与趣味符号、高调含灰柔调邻近色、对角构图与页边留白、反白标记与同笔随手记 |
+| 503 | 点阵白边拼贴 | 浅冷灰白底波普拼贴、黑白粗点阵与宽白边粗剪、硬边弧带与锐角动势符号、黑白强对比配单一鲜亮色、底边出血仰角主体群、顶线档案号与中轴展签字 |
+| 504 | 双色排线手记 | 暖白底双色马克笔线描、开放钝头黑线透底不填色、单色平行横排线留缝织面、黑与单一鲜亮色高调强对比、左下重心与下右边出血、界线上方同笔手账随手记 |
+| 505 | 单线字框 | 暖白浅底与单一重色、等宽单线与无填色镂空、去阴影扁平几何大形、中轴对称与疏朗大留白、居中阶梯叠排字框标题、双栏错落逐词套框展签 |
+| 506 | 点阵条窗 | 暖白底单色粗点阵、错落竖向圆角条窗、圆窗与镂空粗块标题、无轮廓点径显影、非对称网格与展签小字 |
+| 507 | 单线点色涂鸦 | 暖白底粗黑单线白描、干擦平涂仅着彩焦点、高调鲜亮少量邻近色、中央小簇与对角彩符、上下分行手账短标题 |
+| 508 | 波点透底漏版 | 错排波点纯白底、无描线平涂与手切钝边、负形镂空波点透底、高调顶冠与粉彩主块、左偏主块与右沿竖排编号、刻刀错落标题与车票细字 |
+| 509 | 颤线展签 | 浅暖素底大留白、徒手颤线透底白描、高调低纯度单色墨迹、极小中轴简笔符号、同笔手写标题与展签 |
+| 510 | 点阵抠像拼贴 | 黑白点阵摄影抠像、嫁接手绘小物与涂鸦、油画棒干擦与水彩薄染、左圆点框与右竖纹长块、暖白底高调粉彩与鲜亮点缀、左窗黑色油画棒手账大字 |
+| 511 | 波普色片涂鸦 | 暖白底与不规则平涂色片、粗黑墨线与实黑块涂鸦、纯色碎切与斜置嵌字贴片、高调鲜亮有限色撞浓黑、弧形主标题配双斜撇、中轴展签与票券式排字 |
+| 512 | 黑底雾影星芒 | 纯黑负空间发光雾影、喷枪雾化与漫射羽化、高纯锐角星芒纵刺、极低调消色强明暗对比、中轴底部出血与黄金重心、仪器读数与档案规格微字 |
+| 513 | 波普棋盘拼贴 | 纯白底写实抠像与投影、双弧棋盘格衬底、硬边扁平插画与拟人涂鸦、高调单色亮彩与浓黑对比、高亮色条与弯箭头对白、街头贴签排字与细线胶囊图注 |
+| 514 | 乱线折带 | 纯白底彩黑乱线团、折角色带与干笔收边、中段素白单线空腔、断续墨线与粗黑圆点、含灰雅调冷暖并置、单侧线尾与无字留白 |
 
 ## Latest repositories
 
@@ -813,6 +834,27 @@ Use this index only to search, compare, and route. These summaries are not gener
 - [Panel 491](https://github.com/nevertoday/xxd-panel-491)
 - [Panel 492](https://github.com/nevertoday/xxd-panel-492)
 - [Panel 493](https://github.com/nevertoday/xxd-panel-493)
+- [Panel 494](https://github.com/nevertoday/xxd-panel-494)
+- [Panel 495](https://github.com/nevertoday/xxd-panel-495)
+- [Panel 496](https://github.com/nevertoday/xxd-panel-496)
+- [Panel 497](https://github.com/nevertoday/xxd-panel-497)
+- [Panel 498](https://github.com/nevertoday/xxd-panel-498)
+- [Panel 499](https://github.com/nevertoday/xxd-panel-499)
+- [Panel 500](https://github.com/nevertoday/xxd-panel-500)
+- [Panel 501](https://github.com/nevertoday/xxd-panel-501)
+- [Panel 502](https://github.com/nevertoday/xxd-panel-502)
+- [Panel 503](https://github.com/nevertoday/xxd-panel-503)
+- [Panel 504](https://github.com/nevertoday/xxd-panel-504)
+- [Panel 505](https://github.com/nevertoday/xxd-panel-505)
+- [Panel 506](https://github.com/nevertoday/xxd-panel-506)
+- [Panel 507](https://github.com/nevertoday/xxd-panel-507)
+- [Panel 508](https://github.com/nevertoday/xxd-panel-508)
+- [Panel 509](https://github.com/nevertoday/xxd-panel-509)
+- [Panel 510](https://github.com/nevertoday/xxd-panel-510)
+- [Panel 511](https://github.com/nevertoday/xxd-panel-511)
+- [Panel 512](https://github.com/nevertoday/xxd-panel-512)
+- [Panel 513](https://github.com/nevertoday/xxd-panel-513)
+- [Panel 514](https://github.com/nevertoday/xxd-panel-514)
 
 - [Panel 180 · 复古圆章旅行手账志](https://github.com/nevertoday/xxd-panel-180)
 
@@ -891,7 +933,7 @@ Use this index only to search, compare, and route. These summaries are not gener
 - [Panel 157 · 文物墨拓留白志](https://github.com/nevertoday/xxd-panel-157)
 - [Panel 158 · 纸本综合拼贴志](https://github.com/nevertoday/xxd-panel-158)
 
-This catalog contains 493 entries covering numbers 001–493. Panels 159–175 are packaged without generated sample artwork; actual runtime availability still depends on installed Skills.
+This catalog contains 514 entries covering numbers 001–514. Panels 159–175 are packaged without generated sample artwork; actual runtime availability still depends on installed Skills.
 
 ## Matching guidance
 

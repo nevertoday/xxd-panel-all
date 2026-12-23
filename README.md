@@ -2,7 +2,7 @@
 
 # XXD Panel All｜风格总目录
 
-**493 种照片风格的总入口：给它照片和用途，它帮你挑风格、比风格、批量出图。**
+**514 种照片风格的总入口：给它照片和用途，它帮你挑风格、比风格、批量出图。**
 
 <strong>简体中文</strong> · <a href="README.en.md">English</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.ar.md">العربية</a>
 
@@ -18,7 +18,7 @@
 
 ## 这是什么
 
-XXD Panel 是一组把照片重新画成海报、插画和壁纸的 AI Skill，一个编号一种风格，目前有 493 个，各自独立。`xxd-panel-all` 是它们的总入口，适合 Claude Code、Codex 等支持 Skills 的 Agent：
+XXD Panel 是一组把照片重新画成海报、插画和壁纸的 AI Skill，一个编号一种风格，目前有 514 个，各自独立。`xxd-panel-all` 是它们的总入口，适合 Claude Code、Codex 等支持 Skills 的 Agent：
 
 - **帮你选：** 给一张照片或一个主题，它从你装好的风格里推荐一个或三个，并说明为什么适合这张图。
 - **帮你比：** 同一张照片用几种风格各出一张，放在一起看。
@@ -72,7 +72,7 @@ for n in 001 062 350; do npx skills add https://github.com/nevertoday/xxd-panel-
 
 ## 全部风格
 
-共 493 个。每张图是该风格的一张左右对照样张（左原照片，右设计），点图进入它的仓库，那里有更多样张和用法。
+共 514 个。每张图是该风格的一张左右对照样张（左原照片，右设计），点图进入它的仓库，那里有更多样张和用法。
 
 <!-- xxd-soldier-roster:start -->
 
@@ -905,7 +905,7 @@ for n in 001 062 350; do npx skills add https://github.com/nevertoday/xxd-panel-
 </details>
 
 <details>
-<summary><strong>451–493</strong></summary>
+<summary><strong>451–500</strong></summary>
 
 <table>
   <tr>
@@ -980,6 +980,49 @@ for n in 001 062 350; do npx skills add https://github.com/nevertoday/xxd-panel-
   </tr>
   <tr>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-493"><img src="./assets/roster/493.jpg" alt="XXD Panel 493 · 粉彩巨物环抱" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-493"><strong>493</strong> · 粉彩巨物环抱</a><br><sub>把照片里的景物变成暖奶油底上的柔雾粉彩，用巨幅物象环抱缩小的核心。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-494"><img src="./assets/roster/494.jpg" alt="XXD Panel 494 · 柔焦弧线图解" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-494"><strong>494</strong> · 柔焦弧线图解</a><br><sub>把照片主体化成柔雾粉彩底影，用浓墨细弧线和虚线排成瑞士档案图解。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-495"><img src="./assets/roster/495.jpg" alt="XXD Panel 495 · 飞白马克笔" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-495"><strong>495</strong> · 飞白马克笔</a><br><sub>把照片主体画成亮白底上的鲜亮单色马克笔涂鸦，排线透白，周围错落写着同笔心声。</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-496"><img src="./assets/roster/496.jpg" alt="XXD Panel 496 · 单线破框" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-496"><strong>496</strong> · 单线破框</a><br><sub>把照片提炼成纯白底上的极简轮廓，用细黑框里破框打圈的鲜亮单线牵连小主体。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-497"><img src="./assets/roster/497.jpg" alt="XXD Panel 497 · 墨线单彩" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-497"><strong>497</strong> · 墨线单彩</a><br><sub>把照片主体和物件画成纯白底上的微颤墨线单彩简笔，配局部实黑与顶上一句心声。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-498"><img src="./assets/roster/498.jpg" alt="XXD Panel 498 · 钝线跳色" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-498"><strong>498</strong> · 钝线跳色</a><br><sub>把照片主体收成冷白底上的钝拙黑线简笔，一处焦点撤边跳出亮彩，下配两行展签图注。</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-499"><img src="./assets/roster/499.jpg" alt="XXD Panel 499 · 平涂线格图鉴" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-499"><strong>499</strong> · 平涂线格图鉴</a><br><sub>把照片提炼成暖白底上的无轮廓平涂主图与白描线格，配偏右十字栏线排成日式图鉴。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-500"><img src="./assets/roster/500.jpg" alt="XXD Panel 500 · 干笔蜡彩手记" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-500"><strong>500</strong> · 干笔蜡彩手记</a><br><sub>把照片主体去背画成纯白底上的断续炭线干笔蜡彩，左旁斜排手账短标题。</sub></td>
+  </tr>
+</table>
+
+</details>
+
+<details>
+<summary><strong>501–514</strong></summary>
+
+<table>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-501"><img src="./assets/roster/501.jpg" alt="XXD Panel 501 · 黑白蜡笔小景" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-501"><strong>501</strong> · 黑白蜡笔小景</a><br><sub>把照片里的日常景物画成纯白底上的黑白蜡笔小簇，黑块与空心轮廓交替显形。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-502"><img src="./assets/roster/502.jpg" alt="XXD Panel 502 · 点阵抖线手账" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-502"><strong>502</strong> · 点阵抖线手账</a><br><sub>把照片主体和物件画在暖白微点阵底上，用钝笔抖线、微错位平涂与随手记做成手账。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-503"><img src="./assets/roster/503.jpg" alt="XXD Panel 503 · 点阵白边拼贴" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-503"><strong>503</strong> · 点阵白边拼贴</a><br><sub>把照片主体做成黑白粗点阵宽白边抠像，配单一亮色弧带、动势符号与展签排字。</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-504"><img src="./assets/roster/504.jpg" alt="XXD Panel 504 · 双色排线手记" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-504"><strong>504</strong> · 双色排线手记</a><br><sub>把照片画成暖白底上的粗黑线与单色横排线马克笔插画，上方配一句手写随记。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-505"><img src="./assets/roster/505.jpg" alt="XXD Panel 505 · 单线字框" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-505"><strong>505</strong> · 单线字框</a><br><sub>把照片收成暖白底上的单色镂空等宽单线，上下配逐词套框的标题与展签。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-506"><img src="./assets/roster/506.jpg" alt="XXD Panel 506 · 点阵条窗" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-506"><strong>506</strong> · 点阵条窗</a><br><sub>把照片主体近景切进错落圆角竖条与圆窗，用单色粗点阵和展签小字印在暖白底上。</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-507"><img src="./assets/roster/507.jpg" alt="XXD Panel 507 · 单线点色涂鸦" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-507"><strong>507</strong> · 单线点色涂鸦</a><br><sub>把照片主体画成暖白底粗黑单线简笔，仅用干擦平涂点亮焦点，上下各排一行手账短句。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-508"><img src="./assets/roster/508.jpg" alt="XXD Panel 508 · 波点透底漏版" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-508"><strong>508</strong> · 波点透底漏版</a><br><sub>把照片化成错排波点白底上的日式漏版平涂，波点从镂空处连续透出。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-509"><img src="./assets/roster/509.jpg" alt="XXD Panel 509 · 颤线展签" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-509"><strong>509</strong> · 颤线展签</a><br><sub>把照片主体收成浅暖素底上的极小颤线白描，用同一支颤笔写下疏朗标题和展签注释。</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-510"><img src="./assets/roster/510.jpg" alt="XXD Panel 510 · 点阵抠像拼贴" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-510"><strong>510</strong> · 点阵抠像拼贴</a><br><sub>把照片主体抠成黑白点阵剪贴并嫁接手绘小物，撞进暖白底上的粉彩拼贴与手账大字。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-511"><img src="./assets/roster/511.jpg" alt="XXD Panel 511 · 波普色片涂鸦" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-511"><strong>511</strong> · 波普色片涂鸦</a><br><sub>把照片主体画成粗黑墨线简笔，垫在不规则平涂色片上聚成明快拼贴簇。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-512"><img src="./assets/roster/512.jpg" alt="XXD Panel 512 · 黑底雾影星芒" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-512"><strong>512</strong> · 黑底雾影星芒</a><br><sub>把照片主体化为纯黑底上的发光雾影剪影，用一道亮色锐角星芒纵刺定焦。</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-513"><img src="./assets/roster/513.jpg" alt="XXD Panel 513 · 波普棋盘拼贴" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-513"><strong>513</strong> · 波普棋盘拼贴</a><br><sub>把照片主体写实抠出叠在纯白底的双弧棋盘格前，穿插扁平涂鸦与街头贴签字。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-514"><img src="./assets/roster/514.jpg" alt="XXD Panel 514 · 乱线折带" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-514"><strong>514</strong> · 乱线折带</a><br><sub>把照片焦点解构成彩黑乱线团，其余化作折角色带，中段留出素白空腔。</sub></td>
   </tr>
 </table>
 
