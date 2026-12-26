@@ -60,6 +60,20 @@ class RenderTests(unittest.TestCase):
             self.assertIn(ads, new)
             self.assertLess(new.index(ads), new.index('## ' + b.T[lang]['license']))
 
+    def test_guided_introduction(self):
+        p = profile(7)
+        p['zh-CN'].update(name='彩条三联牌·正负反相·旧商品侧标', old_name='旧名字', open='开场。', trick='一招。', trick_prompt='可抄。', when='用途。',
+                          points=[{'title': '甲', 'text': '讲 <1> 号', 'sample': 'sample-01.png'}, {'title': '乙', 'text': '讲二', 'sample': 'sample-02.png'}])
+        self.assertEqual(b.validate(p, 7), [])
+        new = b.render(self.d, 'zh-CN', p, (self.d / 'README.md').read_text())
+        for x in ('开场。', '<strong>甲</strong><br>讲 &lt;1&gt; 号', '旧名字', '### 用之前知道', 'alt="甲"'):
+            self.assertIn(x, new)
+        self.assertNotIn('Look.', new)
+        self.assertEqual(b.render(self.d, 'zh-CN', p, new), new)  # captions survive the extra tables
+        self.assertIn('Look.', b.render(self.d, 'en', p, (self.d / 'README.en.md').read_text()))
+        p['zh-CN']['name'] = '旧名字'
+        self.assertTrue(b.validate(p, 7))
+
     def test_validate(self):
         self.assertEqual(b.validate(profile(7), 7), [])
         bad = profile(7)

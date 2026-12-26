@@ -18,6 +18,7 @@ xxd-panel-all. No network or model calls.
 from __future__ import annotations
 
 import argparse
+import html
 import json
 import re
 import struct
@@ -38,6 +39,7 @@ T = {
         'license': '许可证', 'colon': '：', 'locale': 'zh-CN', 'locale2': 'en-US',
         'hero_note': '上半是原照片，下半是这个风格画出来的样子。',
         'what': '这是什么',
+        'points': '看点', 'trick': '偷学一招', 'copy': '这句能直接抄走：', 'when': '什么时候用它', 'formerly': '原名', 'before': '用之前知道',
         'what_intro': '一个给 AI Agent（Claude Code、Codex 等）用的 Skill。你给它一张照片，它按 Panel {nnn} 的原始提示词画出一张 PNG 成品。',
         'look': '画成什么样', 'traits': '关键词',
         'modes': '能出哪些图',
@@ -118,6 +120,7 @@ T = {
         'license': 'License', 'colon': ':', 'locale': 'en-US', 'locale2': 'ja-JP',
         'hero_note': 'Top: the original photo. Bottom: the same photo in this style.',
         'what': 'What it is',
+        'points': 'What to look for', 'trick': 'Steal this trick', 'copy': 'Copy this line:', 'when': 'When to use it', 'formerly': 'Formerly', 'before': 'Good to know',
         'what_intro': 'A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel {nnn} prompt.',
         'look': 'What it looks like', 'traits': 'Keywords',
         'modes': 'What you can make',
@@ -198,6 +201,7 @@ T = {
         'license': 'ライセンス', 'colon': '：', 'locale': 'ja-JP', 'locale2': 'en-US',
         'hero_note': '上が元の写真、下がこのスタイルで描き直したものです。',
         'what': 'これは何か',
+        'points': '見どころ', 'trick': '盗める一手', 'copy': 'そのまま使える一文：', 'when': 'こんなときに', 'formerly': '旧名', 'before': '使う前に',
         'what_intro': 'Claude Code や Codex などの AI エージェント向け Skill です。写真を 1 枚渡すと、Panel {nnn} の原文プロンプトに沿って PNG の完成作品を描きます。',
         'look': 'どんな絵になるか', 'traits': 'キーワード',
         'modes': '作れるもの',
@@ -278,6 +282,7 @@ T = {
         'license': '라이선스', 'colon': ':', 'locale': 'ko-KR', 'locale2': 'en-US',
         'hero_note': '위는 원본 사진, 아래는 이 스타일로 다시 그린 모습입니다.',
         'what': '무엇인가요',
+        'points': '볼거리', 'trick': '훔쳐 배우는 한 수', 'copy': '그대로 가져다 쓰는 문장:', 'when': '이럴 때 쓰세요', 'formerly': '이전 이름', 'before': '쓰기 전에',
         'what_intro': 'Claude Code, Codex 같은 AI 에이전트용 Skill입니다. 사진 한 장을 주면 Panel {nnn}의 원본 프롬프트대로 완성된 PNG를 그립니다.',
         'look': '어떤 그림이 되나요', 'traits': '키워드',
         'modes': '만들 수 있는 것',
@@ -358,6 +363,7 @@ T = {
         'license': 'الترخيص', 'colon': ':', 'locale': 'ar', 'locale2': 'en-US',
         'hero_note': 'في الأعلى الصورة الأصلية، وفي الأسفل الصورة نفسها بهذا الأسلوب.',
         'what': 'ما هذا',
+        'points': 'ما يلفت النظر', 'trick': 'حيلة تتعلّمها', 'copy': 'جملة جاهزة للنسخ:', 'when': 'متى تستخدمه', 'formerly': 'الاسم السابق', 'before': 'قبل الاستخدام',
         'what_intro': 'مهارة (Skill) لوكلاء الذكاء الاصطناعي مثل Claude Code وCodex. أعطها صورة فترسم عملاً نهائياً بصيغة PNG وفق الموجّه الأصلي للوحة {nnn}.',
         'look': 'كيف تبدو النتيجة', 'traits': 'كلمات مفتاحية',
         'modes': 'ما يمكنك صنعه',
@@ -567,6 +573,21 @@ def setup_section(t: dict, probe: str = 'scripts/configured_imagegen.py') -> str
             f'{t["setup_check"]}\n\n```bash\npython3 {probe} probe\n```\n\n{t["setup_ok"]}\n')
 
 
+def guide(directory: Path, t: dict, p: dict, groups: dict, alt: str) -> str:
+    """The style's own introduction: an opening, points shown beside the sample each one talks about, one trick to take away."""
+    c = t['colon']
+    items = {Path(it['src']).name: it for key in groups for it in groups[key]}
+    named = lambda x: re.sub(r'alt="[^"]*"', lambda _: f'alt="{html.escape(x["title"])}"', cell(items[x['sample']], alt), count=1)
+    cells = [named(x).removesuffix('</td>') +
+             f'<br><strong>{html.escape(x["title"], quote=False)}</strong><br>{html.escape(x["text"], quote=False)}</td>' for x in p['points']]
+    out = [p['open'], f'**{t["points"]}**', '<table>\n  <tr>\n' + '\n'.join(x.replace('<td ', '<td valign="top" ', 1) for x in cells) + '\n  </tr>\n</table>',
+           f'**{t["trick"]}{c}** {p["trick"]}', f'{t["copy"]}\n\n> {p["trick_prompt"]}', f'**{t["when"]}{c}** {p["when"]}']
+    tail = f'**{t["traits"]}{c}** {" · ".join(p["traits"])}'
+    if p.get('old_name'):
+        tail = f'**{t["formerly"]}{c}** {p["old_name"]}<br>' + tail
+    return '\n\n'.join(out + [tail])
+
+
 def render(directory: Path, lang: str, profile: dict, old: str) -> str:
     t, p = T[lang], profile[lang]
     nnn = directory.name.removeprefix('xxd-panel-')
@@ -581,10 +602,15 @@ def render(directory: Path, lang: str, profile: dict, old: str) -> str:
         if hero_items[0] in g['tb']:
             out.append(f'<p align="center"><sub>{t["hero_note"]}</sub></p>\n')
 
-    out.append(f'## {t["what"]}\n\n{t["what_intro"].format(nnn=nnn)}\n')
     c = t['colon']
-    out.append(f'- **{t["look"]}{c}** {p["look"]}\n- **{t["traits"]}{c}** {" · ".join(p["traits"])}\n'
-               f'- **{t["modes"]}{c}** {t["modes_text"]}\n- **{t["not"]}{c}** {t["not_text"]}\n')
+    shared = f'- **{t["modes"]}{c}** {t["modes_text"]}\n- **{t["not"]}{c}** {t["not_text"]}\n'
+    if 'open' in p:  # a language whose guided introduction is written
+        out.append(f'## {t["what"]}\n\n{guide(directory, t, p, g, alt)}\n')
+        out.append(f'### {t["before"]}\n\n{t["what_intro"].format(nnn=nnn)}\n\n{shared}')
+    else:
+        out.append(f'## {t["what"]}\n\n{t["what_intro"].format(nnn=nnn)}\n')
+        old_name = f'- **{t["formerly"]}{c}** {p["old_name"]}\n' if p.get('old_name') else ''
+        out.append(f'- **{t["look"]}{c}** {p["look"]}\n- **{t["traits"]}{c}** {" · ".join(p["traits"])}\n{old_name}{shared}')
 
     setup_anchor, ref_anchor = anchor(t['setup']), anchor(t['ref'])
     out.append(f'## {t["start"]}\n\n{t["step1"]}\n\n```bash\nnpx skills add https://github.com/nevertoday/xxd-panel-{nnn} --skill xxd-panel-{nnn}\n```\n\n'
@@ -675,6 +701,15 @@ def validate(profile: dict, nnn: int) -> list[str]:
             v = p.get(key)
             if not isinstance(v, list) or not lo <= len(v) <= hi or not all(isinstance(x, str) and x.strip() for x in v):
                 errs.append(f'{lang}.{key}: {lo}-{hi} non-empty strings')
+        if 'open' in p:
+            errs += [f'{lang}.{key}: missing' for key in ('old_name', 'trick', 'trick_prompt', 'when') if not str(p.get(key, '')).strip()]
+            pts = p.get('points')
+            if not isinstance(pts, list) or len(pts) != 2 or any(not all(x.get(k) for k in ('title', 'text', 'sample')) for x in pts):
+                errs.append(f'{lang}.points: 2 items with title, text and sample (a file name in assets/examples)')
+        if lang == 'zh-CN' and p.get('old_name'):
+            parts = p.get('name', '').split('·')
+            if len(parts) != 3 or not 10 <= sum(map(len, parts)) <= 16 or any(not 3 <= len(x) <= 6 for x in parts):
+                errs.append('zh-CN.name: three parts joined by ·, 3-6 characters each, 10-16 in all')
         text = ' '.join(str(v) for v in p.values())
         errs += [f'{lang}: internal jargon "{j}"' for j in JARGON if j in text]
         if '|' in text:
