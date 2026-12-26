@@ -136,7 +136,7 @@ for n in 001 062 350; do npx skills add https://github.com/nevertoday/xxd-panel-
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-033"><img src="./assets/roster/033.jpg" alt="XXD Panel 033 · 鲜彩拼贴志" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-033"><strong>033</strong> · 鲜彩拼贴志</a><br><sub>把一张照片变成鲜明、浓郁、层次清楚的现代杂志封面拼贴。</sub></td>
   </tr>
   <tr>
-    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-034"><img src="./assets/roster/034.jpg" alt="XXD Panel 034 · 旅行章印" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-034"><strong>034</strong> · 旅行章印</a><br><sub>把照片提炼成一枚小小的多色橡皮章，配上一段安静的田野注释。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-034"><img src="./assets/roster/034.jpg" alt="XXD Panel 034 · 断墨橡皮章·专色套印·田野采集标签" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-034"><strong>034</strong> · 断墨橡皮章·专色套印·田野采集标签</a><br><sub>把照片提炼成一枚小小的多色橡皮章，配上一段安静的田野注释。</sub></td>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-035"><img src="./assets/roster/035.jpg" alt="XXD Panel 035 · 积木重构" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-035"><strong>035</strong> · 积木重构</a><br><sub>把照片主体搭成一件明艳、一眼能认出来的像素积木收藏品。</sub></td>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-036"><img src="./assets/roster/036.jpg" alt="XXD Panel 036 · 流线绘本" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-036"><strong>036</strong> · 流线绘本</a><br><sub>用几根连续细线画出照片里的关系，让透明的色彩在纸上慢慢流动。</sub></td>
   </tr>
@@ -437,7 +437,7 @@ for n in 001 062 350; do npx skills add https://github.com/nevertoday/xxd-panel-
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-198"><img src="./assets/roster/198.jpg" alt="XXD Panel 198 · 限色失重时装拼贴" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-198"><strong>198</strong> · 限色失重时装拼贴</a><br><sub>把照片主体画成漂浮失重的概念时装插画，用拼贴、网点和限定色印出来。</sub></td>
   </tr>
   <tr>
-    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-199"><img src="./assets/roster/199.jpg" alt="XXD Panel 199 · 明快留白时装拼贴" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-199"><strong>199</strong> · 明快留白时装拼贴</a><br><sub>把照片主体缩成几枚漂浮的小尺度时装插画形象，放在大片明亮的暖白里。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-199"><img src="./assets/roster/199.jpg" alt="XXD Panel 199 · 清亮大色块·半调网点·创意市集海报" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-199"><strong>199</strong> · 清亮大色块·半调网点·创意市集海报</a><br><sub>把照片主体缩成几枚漂浮的小尺度时装插画形象，放在大片明亮的暖白里。</sub></td>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-200"><img src="./assets/roster/200.jpg" alt="XXD Panel 200 · 蓝灰单色手绘线描" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-200"><strong>200</strong> · 蓝灰单色手绘线描</a><br><sub>只用一种蓝灰色松弛线条，把照片画成一个带草图痕迹的小小线描。</sub></td>
   </tr>
 </table>
