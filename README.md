@@ -577,7 +577,7 @@ for n in 001 062 350; do npx skills add https://github.com/nevertoday/xxd-panel-
   </tr>
   <tr>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-272"><img src="./assets/roster/272.jpg" alt="XXD Panel 272 · 黑墨小角色·手绘简笔画·画师签绘" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-272"><strong>272</strong> · 黑墨小角色·手绘简笔画·画师签绘</a><br><sub>把照片主体收成一个有一点表情和脾气的黑白手绘小角色。</sub></td>
-    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-273"><img src="./assets/roster/273.jpg" alt="XXD Panel 273 · 新艺术纹章" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-273"><strong>273</strong> · 新艺术纹章</a><br><sub>把照片主体收成一枚新艺术风格的细线纹章，只点一种颜色。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-273"><img src="./assets/roster/273.jpg" alt="XXD Panel 273 · 枝叶金圆框·新艺术线描·庄园纹章" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-273"><strong>273</strong> · 枝叶金圆框·新艺术线描·庄园纹章</a><br><sub>把照片主体收成一枚新艺术风格的细线纹章，只点一种颜色。</sub></td>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-274"><img src="./assets/roster/274.jpg" alt="XXD Panel 274 · 夜色蜡笔" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-274"><strong>274</strong> · 夜色蜡笔</a><br><sub>在黑色纸面上，用发光般的彩色蜡笔线条把照片主体画成一枚小标志。</sub></td>
   </tr>
   <tr>
@@ -596,7 +596,7 @@ for n in 001 062 350; do npx skills add https://github.com/nevertoday/xxd-panel-
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-283"><img src="./assets/roster/283.jpg" alt="XXD Panel 283 · 宽边大圆环·有限色套印·航天臂章" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-283"><strong>283</strong> · 宽边大圆环·有限色套印·航天臂章</a><br><sub>把照片主体收成一枚像被太空时代某个机构正式发行过的徽章。</sub></td>
   </tr>
   <tr>
-    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-284"><img src="./assets/roster/284.jpg" alt="XXD Panel 284 · 文明徽记" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-284"><strong>284</strong> · 文明徽记</a><br><sub>把照片主体放进几何框里，印成一枚冷暖对撞的微型纪念碑。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-284"><img src="./assets/roster/284.jpg" alt="XXD Panel 284 · 日月大圆章·半调网点印刷·科考站铁牌" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-284"><strong>284</strong> · 日月大圆章·半调网点印刷·科考站铁牌</a><br><sub>把照片主体放进几何框里，印成一枚冷暖对撞的微型纪念碑。</sub></td>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-285"><img src="./assets/roster/285.jpg" alt="XXD Panel 285 · 科学纪念章" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-285"><strong>285</strong> · 科学纪念章</a><br><sub>把照片主体印成一枚粗轮廓、带网点油墨的邮票式科学纪念章。</sub></td>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-286"><img src="./assets/roster/286.jpg" alt="XXD Panel 286 · 粉彩图腾" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-286"><strong>286</strong> · 粉彩图腾</a><br><sub>把照片里最值得留下的一个意象，收成一枚轻盈、略带奇异感的粉彩小图腾。</sub></td>
   </tr>
@@ -613,7 +613,7 @@ for n in 001 062 350; do npx skills add https://github.com/nevertoday/xxd-panel-
   <tr>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-293"><img src="./assets/roster/293.jpg" alt="XXD Panel 293 · 圆滚日常物件·蜡笔干擦·搪瓷小托盘" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-293"><strong>293</strong> · 圆滚日常物件·蜡笔干擦·搪瓷小托盘</a><br><sub>把照片主体压成旧纸上一枚略笨、有一点小表情的诗意小章。</sub></td>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-294"><img src="./assets/roster/294.jpg" alt="XXD Panel 294 · 一小团黑线·粗笔反复描边·空白草稿纸" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-294"><strong>294</strong> · 一小团黑线·粗笔反复描边·空白草稿纸</a><br><sub>从照片里只留下一枚极小的黑白私人符号，空白占掉绝大部分画面。</sub></td>
-    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-295"><img src="./assets/roster/295.jpg" alt="XXD Panel 295 · 暖拙符号" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-295"><strong>295</strong> · 暖拙符号</a><br><sub>把照片主体收成一个圆润、略失衡、暖而有点笨的私人小标志。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-295"><img src="./assets/roster/295.jpg" alt="XXD Panel 295 · 圆钝小符号·干笔平涂·果酱瓶纸标" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-295"><strong>295</strong> · 圆钝小符号·干笔平涂·果酱瓶纸标</a><br><sub>把照片主体收成一个圆润、略失衡、暖而有点笨的私人小标志。</sub></td>
   </tr>
   <tr>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-296"><img src="./assets/roster/296.jpg" alt="XXD Panel 296 · 手势痕迹" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-296"><strong>296</strong> · 手势痕迹</a><br><sub>把照片主体收成一笔有速度和方向的炭笔或墨迹痕迹。</sub></td>
@@ -643,7 +643,7 @@ for n in 001 062 350; do npx skills add https://github.com/nevertoday/xxd-panel-
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-306"><img src="./assets/roster/306.jpg" alt="XXD Panel 306 · 白线彩块·丝网套印·工坊围裙" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-306"><strong>306</strong> · 白线彩块·丝网套印·工坊围裙</a><br><sub>保留原照片，在大片空白的纸面上只留下一个很小的民艺剪影。</sub></td>
   </tr>
   <tr>
-    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-307"><img src="./assets/roster/307.jpg" alt="XXD Panel 307 · 生活小记" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-307"><strong>307</strong> · 生活小记</a><br><sub>保留原照片，把一个被记住的瞬间收成一个温暖的生活小符号。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-307"><img src="./assets/roster/307.jpg" alt="XXD Panel 307 · 彩块小印记·蜡笔干刷·器物养护卡" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-307"><strong>307</strong> · 彩块小印记·蜡笔干刷·器物养护卡</a><br><sub>保留原照片，把一个被记住的瞬间收成一个温暖的生活小符号。</sub></td>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-308"><img src="./assets/roster/308.jpg" alt="XXD Panel 308 · 纸剪徽章" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-308"><strong>308</strong> · 纸剪徽章</a><br><sub>保留原照片，把主体剪成一枚像从某个地方带回来的纸质文化徽章。</sub></td>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-309"><img src="./assets/roster/309.jpg" alt="XXD Panel 309 · 概念小标" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-309"><strong>309</strong> · 概念小标</a><br><sub>保留原照片，把主体收成一枚只动一处、第二眼才看出新意思的小徽章。</sub></td>
   </tr>
@@ -660,7 +660,7 @@ for n in 001 062 350; do npx skills add https://github.com/nevertoday/xxd-panel-
   <tr>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-316"><img src="./assets/roster/316.jpg" alt="XXD Panel 316 · 毛毡小立体·极简符号化·旅行冰箱贴" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-316"><strong>316</strong> · 毛毡小立体·极简符号化·旅行冰箱贴</a><br><sub>保留原照片，把主体收成一枚像毛毡或软陶手工捏出来的小收藏雕塑。</sub></td>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-317"><img src="./assets/roster/317.jpg" alt="XXD Panel 317 · 粗边小徽记·手工丝网印·木柄印章盒" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-317"><strong>317</strong> · 粗边小徽记·手工丝网印·木柄印章盒</a><br><sub>保留原照片，把主体收成一个圆润、略笨、像长期用过的民艺小图腾。</sub></td>
-    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-318"><img src="./assets/roster/318.jpg" alt="XXD Panel 318 · 生活印记" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-318"><strong>318</strong> · 生活印记</a><br><sub>保留原照片，把一段生活的气质收成一个温暖的绘本风小标志。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-318"><img src="./assets/roster/318.jpg" alt="XXD Panel 318 · 彩铅小风景·粗纸平涂·面包房纸袋" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-318"><strong>318</strong> · 彩铅小风景·粗纸平涂·面包房纸袋</a><br><sub>保留原照片，把一段生活的气质收成一个温暖的绘本风小标志。</sub></td>
   </tr>
   <tr>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-319"><img src="./assets/roster/319.jpg" alt="XXD Panel 319 · 诗性记号" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-319"><strong>319</strong> · 诗性记号</a><br><sub>保留原照片，在白纸上留下一个诗意的小符号，外加一点轻轻的第二层意思。</sub></td>
@@ -679,7 +679,7 @@ for n in 001 062 350; do npx skills add https://github.com/nevertoday/xxd-panel-
   </tr>
   <tr>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-328"><img src="./assets/roster/328.jpg" alt="XXD Panel 328 · 粗字简画·专色丝网印刷·旅行贴纸" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-328"><strong>328</strong> · 粗字简画·专色丝网印刷·旅行贴纸</a><br><sub>保留原照片，把主体收成一枚像模切贴纸的复古小志徽章。</sub></td>
-    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-329"><img src="./assets/roster/329.jpg" alt="XXD Panel 329 · 余裕细线" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-329"><strong>329</strong> · 余裕细线</a><br><sub>保留原照片，用一根轻轻摇晃的细线画出一个安静的余裕小图标。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-329"><img src="./assets/roster/329.jpg" alt="XXD Panel 329 · 淡彩歪线小景·极简符号提炼·茶席怀纸" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-329"><strong>329</strong> · 淡彩歪线小景·极简符号提炼·茶席怀纸</a><br><sub>保留原照片，用一根轻轻摇晃的细线画出一个安静的余裕小图标。</sub></td>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-330"><img src="./assets/roster/330.jpg" alt="XXD Panel 330 · 私人珍藏" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-330"><strong>330</strong> · 私人珍藏</a><br><sub>保留原照片，在手帐角落留下一枚只属于某个人的私人小印记。</sub></td>
   </tr>
   <tr>
@@ -695,7 +695,7 @@ for n in 001 062 350; do npx skills add https://github.com/nevertoday/xxd-panel-
   <tr>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-337"><img src="./assets/roster/337.jpg" alt="XXD Panel 337 · 脏灰黑剪影·低保真像素·旧网页快照" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-337"><strong>337</strong> · 脏灰黑剪影·低保真像素·旧网页快照</a><br><sub>把照片主体收成标本框里一块像从旧互联网挖出来的低保真像素残片。</sub></td>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-338"><img src="./assets/roster/338.jpg" alt="XXD Panel 338 · 黑块一点彩·低保真栅格·旧系统弹窗" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-338"><strong>338</strong> · 黑块一点彩·低保真栅格·旧系统弹窗</a><br><sub>把照片主体收成一枚强剪影、弱信息、只留一个异常点的栅格残徽。</sub></td>
-    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-339"><img src="./assets/roster/339.jpg" alt="XXD Panel 339 · 未来圣物" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-339"><strong>339</strong> · 未来圣物</a><br><sub>把照片的气质收成一枚被时间磨损过的未来浅浮雕纪念章。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-339"><img src="./assets/roster/339.jpg" alt="XXD Panel 339 · 黑底暗金圆盘·金属浅浮雕·神殿铭文碑" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-339"><strong>339</strong> · 黑底暗金圆盘·金属浅浮雕·神殿铭文碑</a><br><sub>把照片的气质收成一枚被时间磨损过的未来浅浮雕纪念章。</sub></td>
   </tr>
   <tr>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-340"><img src="./assets/roster/340.jpg" alt="XXD Panel 340 · 黑墨小徽记·极简负空间·棉纸小吊牌" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-340"><strong>340</strong> · 黑墨小徽记·极简负空间·棉纸小吊牌</a><br><sub>把照片收成一枚极小的黑白记号，周围几乎全是空白。</sub></td>
@@ -725,7 +725,7 @@ for n in 001 062 350; do npx skills add https://github.com/nevertoday/xxd-panel-
 
 <table>
   <tr>
-    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-351"><img src="./assets/roster/351.jpg" alt="XXD Panel 351 · 马克笔大字" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-351"><strong>351</strong> · 马克笔大字</a><br><sub>把照片的隐喻写成一行歪扭的马克笔大字，让主体变成小涂鸦闯进字里。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-351"><img src="./assets/roster/351.jpg" alt="XXD Panel 351 · 歪扭粗黑大字·稚拙简笔画·市集小横幅" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-351"><strong>351</strong> · 歪扭粗黑大字·稚拙简笔画·市集小横幅</a><br><sub>把照片的隐喻写成一行歪扭的马克笔大字，让主体变成小涂鸦闯进字里。</sub></td>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-352"><img src="./assets/roster/352.jpg" alt="XXD Panel 352 · 蓬松大云朵·软铅笔线描·书店书签" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-352"><strong>352</strong> · 蓬松大云朵·软铅笔线描·书店书签</a><br><sub>把照片主体和身边几样小东西画成大云下面一个安静的黑线小景。</sub></td>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-353"><img src="./assets/roster/353.jpg" alt="XXD Panel 353 · 点描光锥" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-353"><strong>353</strong> · 点描光锥</a><br><sub>把照片主体压成地上的刻线小剪影，头顶升起一束巨大的点描光锥。</sub></td>
   </tr>
