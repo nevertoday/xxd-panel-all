@@ -583,7 +583,7 @@ for n in 001 062 350; do npx skills add https://github.com/nevertoday/xxd-panel-
   <tr>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-275"><img src="./assets/roster/275.jpg" alt="XXD Panel 275 · 朴拙徽章" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-275"><strong>275</strong> · 朴拙徽章</a><br><sub>把照片主体收成一枚圆润、略笨、像印在旧绘本里的手工小徽章。</sub></td>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-276"><img src="./assets/roster/276.jpg" alt="XXD Panel 276 · 铅灰辅助线·复合投影·档案测绘稿" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-276"><strong>276</strong> · 铅灰辅助线·复合投影·档案测绘稿</a><br><sub>把照片里的结构拆开，叠成一份极细线条的未完成空间研究。</sub></td>
-    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-277"><img src="./assets/roster/277.jpg" alt="XXD Panel 277 · 几何标识" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-277"><strong>277</strong> · 几何标识</a><br><sub>把照片主体收成一个用几何剪影和扁平色块拼成的现代主义小符号。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-277"><img src="./assets/roster/277.jpg" alt="XXD Panel 277 · 浮空小色块·几何化概括·品牌商标稿" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-277"><strong>277</strong> · 浮空小色块·几何化概括·品牌商标稿</a><br><sub>把照片主体收成一个用几何剪影和扁平色块拼成的现代主义小符号。</sub></td>
   </tr>
   <tr>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-278"><img src="./assets/roster/278.jpg" alt="XXD Panel 278 · 文化剪影" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-278"><strong>278</strong> · 文化剪影</a><br><sub>把照片主体剪成一枚几何色块拼成、带丝网印刷感的剪纸小印章。</sub></td>
@@ -668,7 +668,7 @@ for n in 001 062 350; do npx skills add https://github.com/nevertoday/xxd-panel-
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-321"><img src="./assets/roster/321.jpg" alt="XXD Panel 321 · 星芒孤景·木刻版画·旧纸书签" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-321"><strong>321</strong> · 星芒孤景·木刻版画·旧纸书签</a><br><sub>保留原照片，把主体墨印成旧植物手册或民俗图鉴里的一枚小图。</sub></td>
   </tr>
   <tr>
-    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-322"><img src="./assets/roster/322.jpg" alt="XXD Panel 322 · 几何构成" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-322"><strong>322</strong> · 几何构成</a><br><sub>保留原照片，把主体重组成一枚先好看、再认得出的中世纪现代几何符号。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-322"><img src="./assets/roster/322.jpg" alt="XXD Panel 322 · 彩块小风景·丝网印刷·行李箱贴标" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-322"><strong>322</strong> · 彩块小风景·丝网印刷·行李箱贴标</a><br><sub>保留原照片，把主体重组成一枚先好看、再认得出的中世纪现代几何符号。</sub></td>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-323"><img src="./assets/roster/323.jpg" alt="XXD Panel 323 · 白线徽记" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-323"><strong>323</strong> · 白线徽记</a><br><sub>保留原照片，把主体用一根白色单线画在有质感的底上，像一家小店的标识。</sub></td>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-324"><img src="./assets/roster/324.jpg" alt="XXD Panel 324 · 微物心象" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-324"><strong>324</strong> · 微物心象</a><br><sub>保留原照片，把一份很大的情绪收进一个像护符般的微小物件里。</sub></td>
   </tr>
@@ -704,7 +704,7 @@ for n in 001 062 350; do npx skills add https://github.com/nevertoday/xxd-panel-
   </tr>
   <tr>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-343"><img src="./assets/roster/343.jpg" alt="XXD Panel 343 · 淡彩像素岛·错位柔影·微缩展牌" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-343"><strong>343</strong> · 淡彩像素岛·错位柔影·微缩展牌</a><br><sub>把照片主体收成一块居中悬浮、右下带柔影的淡彩像素小画。</sub></td>
-    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-344"><img src="./assets/roster/344.jpg" alt="XXD Panel 344 · 微缩地台" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-344"><strong>344</strong> · 微缩地台</a><br><sub>把照片主体连同脚下一小片地面，做成立在圆角地台上的微缩模型。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-344"><img src="./assets/roster/344.jpg" alt="XXD Panel 344 · 圆角方地台·等距俯视建模·盲盒小场景" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-344"><strong>344</strong> · 圆角方地台·等距俯视建模·盲盒小场景</a><br><sub>把照片主体连同脚下一小片地面，做成立在圆角地台上的微缩模型。</sub></td>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-345"><img src="./assets/roster/345.jpg" alt="XXD Panel 345 · 暗底剪影" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-345"><strong>345</strong> · 暗底剪影</a><br><sub>把照片主体和身边几样东西压成平涂剪影，叠成一簇立在深色底上。</sub></td>
   </tr>
   <tr>
@@ -805,7 +805,7 @@ for n in 001 062 350; do npx skills add https://github.com/nevertoday/xxd-panel-
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-398"><img src="./assets/roster/398.jpg" alt="XXD Panel 398 · 橙红大标题·线稿错位叠压·漫画便利贴" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-398"><strong>398</strong> · 橙红大标题·线稿错位叠压·漫画便利贴</a><br><sub>照片留在上方，下方用蜡笔把主体画成一幕松弛小剧场。</sub></td>
   </tr>
   <tr>
-    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-399"><img src="./assets/roster/399.jpg" alt="XXD Panel 399 · 稚墨点彩" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-399"><strong>399</strong> · 稚墨点彩</a><br><sub>上半保留照片，下半用颤动墨线和一色点彩重画成绘本插画。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-399"><img src="./assets/roster/399.jpg" alt="XXD Panel 399 · 抖动黑轮廓·彩铅排线·旅行写生稿" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-399"><strong>399</strong> · 抖动黑轮廓·彩铅排线·旅行写生稿</a><br><sub>上半保留照片，下半用颤动墨线和一色点彩重画成绘本插画。</sub></td>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-400"><img src="./assets/roster/400.jpg" alt="XXD Panel 400 · 左栏单色巨字·瑞士网格·美术馆展签" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-400"><strong>400</strong> · 左栏单色巨字·瑞士网格·美术馆展签</a><br><sub>把照片主体收成单色剪影，排进竖向巨字与细线网格。</sub></td>
   </tr>
 </table>
@@ -832,7 +832,7 @@ for n in 001 062 350; do npx skills add https://github.com/nevertoday/xxd-panel-
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-409"><img src="./assets/roster/409.jpg" alt="XXD Panel 409 · 锯齿黑印章·马克笔平涂·游园门票" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-409"><strong>409</strong> · 锯齿黑印章·马克笔平涂·游园门票</a><br><sub>照片留在上半幅，下半幅把主体画成粗线暖色涂鸦。</sub></td>
   </tr>
   <tr>
-    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-410"><img src="./assets/roster/410.jpg" alt="XXD Panel 410 · 憨脸列队" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-410"><strong>410</strong> · 憨脸列队</a><br><sub>把照片里的主体和物件变成露出憨脸的角色，并肩列队。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-410"><img src="./assets/roster/410.jpg" alt="XXD Panel 410 · 并肩套壳玩偶·异质嫁接·扭蛋说明纸" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-410"><strong>410</strong> · 并肩套壳玩偶·异质嫁接·扭蛋说明纸</a><br><sub>把照片里的主体和物件变成露出憨脸的角色，并肩列队。</sub></td>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-411"><img src="./assets/roster/411.jpg" alt="XXD Panel 411 · 懒笔心声" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-411"><strong>411</strong> · 懒笔心声</a><br><sub>把照片里的主体画成松弛的马克笔涂鸦，再配一句自嘲心声。</sub></td>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-412"><img src="./assets/roster/412.jpg" alt="XXD Panel 412 · 引线小标签·等粗单线描·展馆导览牌" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-412"><strong>412</strong> · 引线小标签·等粗单线描·展馆导览牌</a><br><sub>把照片主体化为圆润的黑线插画，配上醒目的标题与导览标签。</sub></td>
   </tr>
@@ -849,7 +849,7 @@ for n in 001 062 350; do npx skills add https://github.com/nevertoday/xxd-panel-
   <tr>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-419"><img src="./assets/roster/419.jpg" alt="XXD Panel 419 · 暖字旅图" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-419"><strong>419</strong> · 暖字旅图</a><br><sub>把照片远景嵌进巨型窄字，让主体越过字形成为旅行编辑海报。</sub></td>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-420"><img src="./assets/roster/420.jpg" alt="XXD Panel 420 · 粉彩巨白字·双色调映射·赛事票根" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-420"><strong>420</strong> · 粉彩巨白字·双色调映射·赛事票根</a><br><sub>照片主体融入粉彩双色场域，巨字与花体弧线围绕成赛事票根海报。</sub></td>
-    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-421"><img src="./assets/roster/421.jpg" alt="XXD Panel 421 · 薄带回旋" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-421"><strong>421</strong> · 薄带回旋</a><br><sub>把照片主体化作沿中轴盘旋的透光薄带装置。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-421"><img src="./assets/roster/421.jpg" alt="XXD Panel 421 · 盘旋薄彩带·亚克力透叠·香氛陈列卡" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-421"><strong>421</strong> · 盘旋薄彩带·亚克力透叠·香氛陈列卡</a><br><sub>把照片主体化作沿中轴盘旋的透光薄带装置。</sub></td>
   </tr>
   <tr>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-422"><img src="./assets/roster/422.jpg" alt="XXD Panel 422 · 颤线白团" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-422"><strong>422</strong> · 颤线白团</a><br><sub>把照片里的物件和人物画成围绕白色块面的憨萌漫画群像。</sub></td>
@@ -916,7 +916,7 @@ for n in 001 062 350; do npx skills add https://github.com/nevertoday/xxd-panel-
   <tr>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-454"><img src="./assets/roster/454.jpg" alt="XXD Panel 454 · 虚点象形" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-454"><strong>454</strong> · 虚点象形</a><br><sub>把照片里的主体、动作和物件收成单色象形，沿虚点折线串成路线。</sub></td>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-455"><img src="./assets/roster/455.jpg" alt="XXD Panel 455 · 蓝线棋盘格·有序抖动混色·桌面小图标" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-455"><strong>455</strong> · 蓝线棋盘格·有序抖动混色·桌面小图标</a><br><sub>把照片主体收成冷白屏上的早期电脑位图，棋盘格代替明暗，中轴压一块网格。</sub></td>
-    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-456"><img src="./assets/roster/456.jpg" alt="XXD Panel 456 · 白剪影色块" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-456"><strong>456</strong> · 白剪影色块</a><br><sub>把主体压成纯白负形，用暖调几何色块配成期刊封面。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-456"><img src="./assets/roster/456.jpg" alt="XXD Panel 456 · 纯白大剪影·硬边平涂·文库本封皮" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-456"><strong>456</strong> · 纯白大剪影·硬边平涂·文库本封皮</a><br><sub>把主体压成纯白负形，用暖调几何色块配成期刊封面。</sub></td>
   </tr>
   <tr>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-457"><img src="./assets/roster/457.jpg" alt="XXD Panel 457 · 剖视分格" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-457"><strong>457</strong> · 剖视分格</a><br><sub>把主体和典型物件收成对称白形，在单色色场里切成格。</sub></td>
@@ -954,7 +954,7 @@ for n in 001 062 350; do npx skills add https://github.com/nevertoday/xxd-panel-
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-477"><img src="./assets/roster/477.jpg" alt="XXD Panel 477 · 一串圆角框·无阴影平涂·打勾核对单" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-477"><strong>477</strong> · 一串圆角框·无阴影平涂·打勾核对单</a><br><sub>把照片拆成暖白底上的圆角几何分镜，用一根回环细线串起，底配勾选图注表。</sub></td>
   </tr>
   <tr>
-    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-478"><img src="./assets/roster/478.jpg" alt="XXD Panel 478 · 扁笔框格" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-478"><strong>478</strong> · 扁笔框格</a><br><sub>把照片主体与动势收成单色扁笔主形，嵌进浅暖底上的细线框格徽章。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-478"><img src="./assets/roster/478.jpg" alt="XXD Panel 478 · 星标细线框·硬边单色平涂·香薰蜡烛盒" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-478"><strong>478</strong> · 星标细线框·硬边单色平涂·香薰蜡烛盒</a><br><sub>把照片主体与动势收成单色扁笔主形，嵌进浅暖底上的细线框格徽章。</sub></td>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-479"><img src="./assets/roster/479.jpg" alt="XXD Panel 479 · 标尺色块" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-479"><strong>479</strong> · 标尺色块</a><br><sub>把照片主体收成暖白底上的鲜亮硬边色块，用标尺带、锚点框和角度弧切分标注。</sub></td>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-480"><img src="./assets/roster/480.jpg" alt="XXD Panel 480 · 几何剪贴页" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-480"><strong>480</strong> · 几何剪贴页</a><br><sub>把照片主体收成暖白底上无轮廓平涂的几何剪贴，配对角展签式书页排字。</sub></td>
   </tr>
