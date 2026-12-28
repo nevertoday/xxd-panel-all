@@ -250,7 +250,7 @@ for n in 001 062 350; do npx skills add https://github.com/nevertoday/xxd-panel-
   <tr>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-096"><img src="./assets/roster/096.jpg" alt="XXD Panel 096 · 黑墨印彩纸·钢笔排线·电台通联卡" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-096"><strong>096</strong> · 黑墨印彩纸·钢笔排线·电台通联卡</a><br><sub>把照片变成一张像真的被打字、复印、寄出过的老式 QSL 通信卡。</sub></td>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-097"><img src="./assets/roster/097.jpg" alt="XXD Panel 097 · 歪字配黑线·双色专色印刷·老式邮购单" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-097"><strong>097</strong> · 歪字配黑线·双色专色印刷·老式邮购单</a><br><sub>把照片压缩成一张有用、有点好笑、像老说明卡的双色图解。</sub></td>
-    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-098"><img src="./assets/roster/098.jpg" alt="XXD Panel 098 · 稚拙水彩书" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-098"><strong>098</strong> · 稚拙水彩书</a><br><sub>把照片重新讲成一页明亮、松弛、故意不完美的绘本插画。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-098"><img src="./assets/roster/098.jpg" alt="XXD Panel 098 · 清亮水彩块·松散墨线勾边·手绘同学录" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-098"><strong>098</strong> · 清亮水彩块·松散墨线勾边·手绘同学录</a><br><sub>把照片重新讲成一页明亮、松弛、故意不完美的绘本插画。</sub></td>
   </tr>
   <tr>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-099"><img src="./assets/roster/099.jpg" alt="XXD Panel 099 · 网点大粗字·粗黑线平涂·精酿罐身标" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-099"><strong>099</strong> · 网点大粗字·粗黑线平涂·精酿罐身标</a><br><sub>把照片里的主角设计成一个好记的吉祥物，配一行超大字做背景。</sub></td>
@@ -280,7 +280,7 @@ for n in 001 062 350; do npx skills add https://github.com/nevertoday/xxd-panel-
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-109"><img src="./assets/roster/109.jpg" alt="XXD Panel 109 · 柔彩大方块·几何拼贴构成·硬壳笔记本" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-109"><strong>109</strong> · 柔彩大方块·几何拼贴构成·硬壳笔记本</a><br><sub>把照片拆成几块完整的大方块，再用柔和的颜色拼回一个好认的形象。</sub></td>
   </tr>
   <tr>
-    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-110"><img src="./assets/roster/110.jpg" alt="XXD Panel 110 · 日系生活场景图鉴" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-110"><strong>110</strong> · 日系生活场景图鉴</a><br><sub>把照片里值得记住的小物，整理成一张有路线、有留白的生活地图。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-110"><img src="./assets/roster/110.jpg" alt="XXD Panel 110 · 实景切片·亚克力包边·游记路线图" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-110"><strong>110</strong> · 实景切片·亚克力包边·游记路线图</a><br><sub>把照片里值得记住的小物，整理成一张有路线、有留白的生活地图。</sub></td>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-111"><img src="./assets/roster/111.jpg" alt="XXD Panel 111 · 毛边棉麻片·粗线平针绣·布艺小挂画" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-111"><strong>111</strong> · 毛边棉麻片·粗线平针绣·布艺小挂画</a><br><sub>把照片里最值得记住的关系，缝成一枚有温度的布艺拼贴。</sub></td>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-112"><img src="./assets/roster/112.jpg" alt="XXD Panel 112 · 毛边横条色块·粉蜡笔手绘·手工纸卡片" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-112"><strong>112</strong> · 毛边横条色块·粉蜡笔手绘·手工纸卡片</a><br><sub>让一条不规整的纸面色块，托住一枚安静、带一点金光的小小记忆。</sub></td>
   </tr>
@@ -297,7 +297,7 @@ for n in 001 062 350; do npx skills add https://github.com/nevertoday/xxd-panel-
   <tr>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-119"><img src="./assets/roster/119.jpg" alt="XXD Panel 119 · 碎布拼静物·明线平针缝·亚麻抽绳袋" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-119"><strong>119</strong> · 碎布拼静物·明线平针缝·亚麻抽绳袋</a><br><sub>让少数几块布片和针迹，留下照片里最温暖的那一点记忆。</sub></td>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-120"><img src="./assets/roster/120.jpg" alt="XXD Panel 120 · 出头辅助线·建筑透视手绘·方案草图本" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-120"><strong>120</strong> · 出头辅助线·建筑透视手绘·方案草图本</a><br><sub>把照片里的空间记忆，变成一张留白充分的建筑概念草图。</sub></td>
-    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-121"><img src="./assets/roster/121.jpg" alt="XXD Panel 121 · 生活涂鸦编排志" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-121"><strong>121</strong> · 生活涂鸦编排志</a><br><sub>把日常照片里的一点情绪，画成留白充足、图文搭配聪明的生活插画。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-121"><img src="./assets/roster/121.jpg" alt="XXD Panel 121 · 粗蜡笔彩涂·图文错位排版·对折问候卡" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-121"><strong>121</strong> · 粗蜡笔彩涂·图文错位排版·对折问候卡</a><br><sub>把日常照片里的一点情绪，画成留白充足、图文搭配聪明的生活插画。</sub></td>
   </tr>
   <tr>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-122"><img src="./assets/roster/122.jpg" alt="XXD Panel 122 · 红笔斜写字·单色半色调·影印演出单" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-122"><strong>122</strong> · 红笔斜写字·单色半色调·影印演出单</a><br><sub>把照片的主体变成黑灰网点印出来的小图，旁边只留一行红色手写。</sub></td>
@@ -316,7 +316,7 @@ for n in 001 062 350; do npx skills add https://github.com/nevertoday/xxd-panel-
   </tr>
   <tr>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-131"><img src="./assets/roster/131.jpg" alt="XXD Panel 131 · 粗黑圈边照·实拍剪贴·宿舍软木板" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-131"><strong>131</strong> · 粗黑圈边照·实拍剪贴·宿舍软木板</a><br><sub>把照片剪成一小簇碎片贴在白纸上，再随手画上黑框和几个涂鸦。</sub></td>
-    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-132"><img src="./assets/roster/132.jpg" alt="XXD Panel 132 · 钢笔淡彩旅行志" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-132"><strong>132</strong> · 钢笔淡彩旅行志</a><br><sub>用带手抖的钢笔线和几笔暖色淡彩，把照片画成一张邮戳大小的城市速写。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-132"><img src="./assets/roster/132.jpg" alt="XXD Panel 132 · 半页空白小景·钢笔淡彩·旅店晚安卡" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-132"><strong>132</strong> · 半页空白小景·钢笔淡彩·旅店晚安卡</a><br><sub>用带手抖的钢笔线和几笔暖色淡彩，把照片画成一张邮戳大小的城市速写。</sub></td>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-133"><img src="./assets/roster/133.jpg" alt="XXD Panel 133 · 淡彩交叠圆·点刻版画·香水试香卡" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-133"><strong>133</strong> · 淡彩交叠圆·点刻版画·香水试香卡</a><br><sub>用几层同色半透明形状层层套印照片主体，叠得越多颜色越深，再用细点刻出体积。</sub></td>
   </tr>
   <tr>
@@ -335,7 +335,7 @@ for n in 001 062 350; do npx skills add https://github.com/nevertoday/xxd-panel-
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-142"><img src="./assets/roster/142.jpg" alt="XXD Panel 142 · 破框大字母·字体蒙版·展馆大垂幔" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-142"><strong>142</strong> · 破框大字母·字体蒙版·展馆大垂幔</a><br><sub>从照片里提炼一个词，把主体嵌进拉长延展的字形里，让字和图合成一体。</sub></td>
   </tr>
   <tr>
-    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-143"><img src="./assets/roster/143.jpg" alt="XXD Panel 143 · 文字造型视觉诗" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-143"><strong>143</strong> · 文字造型视觉诗</a><br><sub>用从照片里提炼的文字拼出主体的轮廓和明暗，远看是图，近看全是字。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-143"><img src="./assets/roster/143.jpg" alt="XXD Panel 143 · 彩词叠轮廓·文字图形化·玻璃框画" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-143"><strong>143</strong> · 彩词叠轮廓·文字图形化·玻璃框画</a><br><sub>用从照片里提炼的文字拼出主体的轮廓和明暗，远看是图，近看全是字。</sub></td>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-144"><img src="./assets/roster/144.jpg" alt="XXD Panel 144 · 单色大圆·正负形反白·咖啡杯垫" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-144"><strong>144</strong> · 单色大圆·正负形反白·咖啡杯垫</a><br><sub>用细线描和一块几何色块重画照片主体，进入色块处反白，越出边框处变回线条。</sub></td>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-145"><img src="./assets/roster/145.jpg" alt="XXD Panel 145 · 斑驳衬线大字·雕版排线·老式酒标" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-145"><strong>145</strong> · 斑驳衬线大字·雕版排线·老式酒标</a><br><sub>用雕版式排线、点描和网点，把照片印成一幅几种专色套印的复古小景。</sub></td>
   </tr>
@@ -362,7 +362,7 @@ for n in 001 062 350; do npx skills add https://github.com/nevertoday/xxd-panel-
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-153"><img src="./assets/roster/153.jpg" alt="XXD Panel 153 · 绿墨星星短句·单色线描·方格拍纸簿" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-153"><strong>153</strong> · 绿墨星星短句·单色线描·方格拍纸簿</a><br><sub>像用一支绿色水笔在方格纸上随手画下照片里的主角。</sub></td>
   </tr>
   <tr>
-    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-154"><img src="./assets/roster/154.jpg" alt="XXD Panel 154 · 复古像素留白志" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-154"><strong>154</strong> · 复古像素留白志</a><br><sub>把照片主角做成一枚 16-bit 风格的复古像素小图，留出大片空白。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-154"><img src="./assets/roster/154.jpg" alt="XXD Panel 154 · 方格小景物·有限色板像素·游戏结局幕" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-154"><strong>154</strong> · 方格小景物·有限色板像素·游戏结局幕</a><br><sub>把照片主角做成一枚 16-bit 风格的复古像素小图，留出大片空白。</sub></td>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-155"><img src="./assets/roster/155.jpg" alt="XXD Panel 155 · 漂浮的街角·钢笔淡彩·建筑方案图" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-155"><strong>155</strong> · 漂浮的街角·钢笔淡彩·建筑方案图</a><br><sub>把照片画成一张一点透视的钢笔线稿，再轻轻铺一层极淡的水彩。</sub></td>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-156"><img src="./assets/roster/156.jpg" alt="XXD Panel 156 · 双色粗墨块·错版套印·诗集封底" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-156"><strong>156</strong> · 双色粗墨块·错版套印·诗集封底</a><br><sub>只用两种油墨，把照片主角印成一张带点套印错位的 Risograph 风小插画。</sub></td>
   </tr>
@@ -379,7 +379,7 @@ for n in 001 062 350; do npx skills add https://github.com/nevertoday/xxd-panel-
   <tr>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-163"><img src="./assets/roster/163.jpg" alt="XXD Panel 163 · 方寸小剪影·扁平色块概括·棉布防尘袋" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-163"><strong>163</strong> · 方寸小剪影·扁平色块概括·棉布防尘袋</a><br><sub>用几块干净的纯色色块，把照片主角压成一枚放在正中央的小图章。</sub></td>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-164"><img src="./assets/roster/164.jpg" alt="XXD Panel 164 · 淡墨浮山·建筑制图线描·造园手卷" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-164"><strong>164</strong> · 淡墨浮山·建筑制图线描·造园手卷</a><br><sub>把照片化成一幅淡墨山水里的微缩建筑小景，线条像建筑师的手稿，只点一点橙色。</sub></td>
-    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-165"><img src="./assets/roster/165.jpg" alt="XXD Panel 165 · 中央撕纸揭景志" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-165"><strong>165</strong> · 中央撕纸揭景志</a><br><sub>在一张浅色纸正中撕开一道裂缝，照片主角用几何色块从缝里露出来。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-165"><img src="./assets/roster/165.jpg" alt="XXD Panel 165 · 正中竖裂缝·几何色块拼贴·开窗纸艺匣" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-165"><strong>165</strong> · 正中竖裂缝·几何色块拼贴·开窗纸艺匣</a><br><sub>在一张浅色纸正中撕开一道裂缝，照片主角用几何色块从缝里露出来。</sub></td>
   </tr>
   <tr>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-166"><img src="./assets/roster/166.jpg" alt="XXD Panel 166 · 米白切面方台·等距轴测视角·建筑沙盘" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-166"><strong>166</strong> · 米白切面方台·等距轴测视角·建筑沙盘</a><br><sub>把照片主角做成一座等距视角的微缩模型，层层浮起，像一块低浮雕。</sub></td>
@@ -398,7 +398,7 @@ for n in 001 062 350; do npx skills add https://github.com/nevertoday/xxd-panel-
   </tr>
   <tr>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-175"><img src="./assets/roster/175.jpg" alt="XXD Panel 175 · 琥珀光小景·多层浅浮雕·纸艺壁饰" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-175"><strong>175</strong> · 琥珀光小景·多层浅浮雕·纸艺壁饰</a><br><sub>把照片做成一小件层叠的象牙色纸雕，纸层之间透出暖暖的琥珀光。</sub></td>
-    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-176"><img src="./assets/roster/176.jpg" alt="XXD Panel 176 · 工笔阵盘微立体志" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-176"><strong>176</strong> · 工笔阵盘微立体志</a><br><sub>让照片主角坐镇一座工笔细线画成的精密阵盘中心，层层浮起，越往外越疏。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-176"><img src="./assets/roster/176.jpg" alt="XXD Panel 176 · 细金线套环·工笔线描·彩绘怀表盘" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-176"><strong>176</strong> · 细金线套环·工笔线描·彩绘怀表盘</a><br><sub>让照片主角坐镇一座工笔细线画成的精密阵盘中心，层层浮起，越往外越疏。</sub></td>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-177"><img src="./assets/roster/177.jpg" alt="XXD Panel 177 · 蓝绿花枝圆景·套色版画·旅途书签" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-177"><strong>177</strong> · 蓝绿花枝圆景·套色版画·旅途书签</a><br><sub>把照片的核心压进一座小小的异形版画岛，用墨藏青、灰橄榄绿和一点朱砂橙刻出来。</sub></td>
   </tr>
   <tr>
