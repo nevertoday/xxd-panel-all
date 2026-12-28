@@ -118,7 +118,7 @@ for n in 001 062 350; do npx skills add https://github.com/nevertoday/xxd-panel-
   <tr>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-022"><img src="./assets/roster/022.jpg" alt="XXD Panel 022 · 彩点越界" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-022"><strong>022</strong> · 彩点越界</a><br><sub>让照片主体用流畅线稿从一块纯黑矩形里越界而出，只在最关键的一处点上颜色。</sub></td>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-023"><img src="./assets/roster/023.jpg" alt="XXD Panel 023 · 花窗叠枝影·漫射柔焦·园林影壁" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-023"><strong>023</strong> · 花窗叠枝影·漫射柔焦·园林影壁</a><br><sub>把照片放进一扇按主体挑选的中式窗里，像阳光透过窗棂落在一面浅色墙上。</sub></td>
-    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-024"><img src="./assets/roster/024.jpg" alt="XXD Panel 024 · 情绪窗口" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-024"><strong>024</strong> · 情绪窗口</a><br><sub>让照片里真实的物象穿过一扇窄长的浅色几何窗口，做成一张极简的高级商业海报。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-024"><img src="./assets/roster/024.jpg" alt="XXD Panel 024 · 浅色窄长条·破框构图·品牌型录" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-024"><strong>024</strong> · 浅色窄长条·破框构图·品牌型录</a><br><sub>让照片里真实的物象穿过一扇窄长的浅色几何窗口，做成一张极简的高级商业海报。</sub></td>
   </tr>
   <tr>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-025"><img src="./assets/roster/025.jpg" alt="XXD Panel 025 · 隐形意象" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-025"><strong>025</strong> · 隐形意象</a><br><sub>把照片做成一张一眼看见主体、第二眼才发现藏着另一幅画面的莫兰迪丝网版画。</sub></td>
@@ -137,7 +137,7 @@ for n in 001 062 350; do npx skills add https://github.com/nevertoday/xxd-panel-
   </tr>
   <tr>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-034"><img src="./assets/roster/034.jpg" alt="XXD Panel 034 · 断墨橡皮章·专色套印·田野采集标签" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-034"><strong>034</strong> · 断墨橡皮章·专色套印·田野采集标签</a><br><sub>把照片提炼成一枚小小的多色橡皮章，配上一段安静的田野注释。</sub></td>
-    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-035"><img src="./assets/roster/035.jpg" alt="XXD Panel 035 · 积木重构" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-035"><strong>035</strong> · 积木重构</a><br><sub>把照片主体搭成一件明艳、一眼能认出来的像素积木收藏品。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-035"><img src="./assets/roster/035.jpg" alt="XXD Panel 035 · 明艳塑料砖·体素拼搭·潮玩收藏盒" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-035"><strong>035</strong> · 明艳塑料砖·体素拼搭·潮玩收藏盒</a><br><sub>把照片主体搭成一件明艳、一眼能认出来的像素积木收藏品。</sub></td>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-036"><img src="./assets/roster/036.jpg" alt="XXD Panel 036 · 流线绘本" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-036"><strong>036</strong> · 流线绘本</a><br><sub>用几根连续细线画出照片里的关系，让透明的色彩在纸上慢慢流动。</sub></td>
   </tr>
   <tr>
