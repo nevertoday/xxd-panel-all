@@ -136,7 +136,7 @@ for n in 001 062 350; do npx skills add https://github.com/nevertoday/xxd-panel-
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-033"><img src="./assets/roster/033.jpg" alt="XXD Panel 033 · 鮮やかコラージュ手帳" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-033"><strong>033</strong> · 鮮やかコラージュ手帳</a><br><sub>一枚の写真を、鮮やかで濃密、層のはっきりした現代の雑誌カバー・コラージュにします。</sub></td>
   </tr>
   <tr>
-    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-034"><img src="./assets/roster/034.jpg" alt="XXD Panel 034 · 旅のスタンプ印" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-034"><strong>034</strong> · 旅のスタンプ印</a><br><sub>写真を小さな多色ゴム版スタンプにまとめ、静かなフィールドノートを添えます。</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-034"><img src="./assets/roster/034.jpg" alt="XXD Panel 034 · かすれた消しゴムはんこ・特色の重ね刷り・採集ラベル" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-034"><strong>034</strong> · かすれた消しゴムはんこ・特色の重ね刷り・採集ラベル</a><br><sub>写真を1つの小さな多色消しゴムはんこに落とし込み、フィールドノートのような静かな注釈を添えます。</sub></td>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-035"><img src="./assets/roster/035.jpg" alt="XXD Panel 035 · ブロック再構築" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-035"><strong>035</strong> · ブロック再構築</a><br><sub>写真の主役を、鮮やかで一目でわかるボクセルブロックのコレクティブルに組み直します。</sub></td>
     <td width="33%" valign="top"><a href="https://github.com/nevertoday/xxd-panel-036"><img src="./assets/roster/036.jpg" alt="XXD Panel 036 · 流線の絵本" width="100%"></a><br><a href="https://github.com/nevertoday/xxd-panel-036"><strong>036</strong> · 流線の絵本</a><br><sub>写真の中の関係を数本の連続した細い線で描き、透明な色を紙の上でゆっくり流します。</sub></td>
   </tr>

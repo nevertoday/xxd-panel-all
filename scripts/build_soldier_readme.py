@@ -670,7 +670,7 @@ def render_meta(directory: Path, profile: dict) -> dict[Path, str]:
     text = yaml.read_text()
     short = '  short_description: ' + json.dumps(profile['short_description'], ensure_ascii=False)
     prompt = '  default_prompt: ' + json.dumps(
-        f'Use $xxd-panel-{nnn} to turn my photo into {profile["en"]["name"]} artwork.', ensure_ascii=False)
+        f'Use $xxd-panel-{nnn} to turn my photo into {profile["en"]["name"].split(" · ")[0]} artwork.', ensure_ascii=False)
     text = re.sub(r'^  short_description:.*$', lambda _: short, text, count=1, flags=re.M)
     out[yaml] = re.sub(r'^  default_prompt:.*$', lambda _: prompt, text, count=1, flags=re.M)
     return out
